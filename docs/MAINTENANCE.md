@@ -61,5 +61,11 @@ Icon sources:
 - Leaf (web/PWA): https://github.com/lgg/leaf/blob/HEAD/leaf-icon-192.png
 - SAI (Split APKs Installer): https://github.com/Aefyr/SAI/blob/HEAD/app/src/normal/res/mipmap-xxxhdpi/icon.png
 - scrcpy: https://github.com/Genymobile/scrcpy/blob/HEAD/app/data/scrcpy.png
+- sing-box (SFA): https://github.com/SagerNet/sing-box-for-android/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- Tailscale: https://github.com/tailscale/tailscale-android/blob/HEAD/android/src/main/res/mipmap-xhdpi/ic_launcher.webp
+- Hiddify: https://github.com/hiddify/hiddify-app/blob/HEAD/android/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
+- Outline Client: https://github.com/OutlineFoundation/outline-apps/blob/HEAD/client/capacitor/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- Orbot: https://github.com/guardianproject/orbot-android/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
+- KingInstaller: https://github.com/fcaronte/KingInstaller/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
 
 Recommended Apps cross-check (lgg/my-devices-setup): add applicable Android apps and Leaf PWA; existing entries not duplicated. WINGS V included per owner approval; Guardian privacy caveat retained. Desktop/iOS-only apps and generic developer web apps excluded. No account or purchase details copied.
