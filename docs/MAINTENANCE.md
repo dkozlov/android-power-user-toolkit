@@ -34,5 +34,11 @@ Icon sources:
 - AdAway: https://github.com/AdAway/AdAway/blob/HEAD/app/src/main/res/mipmap-hdpi/icon.png
 - Hail: https://github.com/aistra0528/Hail/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
 - LibChecker: https://github.com/LibChecker/LibChecker/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
+- Moonlight: https://github.com/moonlight-stream/moonlight-android/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- MagicDesk: https://github.com/mekhontsev/magicdesk/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- Syncthing-Fork: https://github.com/researchxxl/syncthing-android/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- Round Sync: https://github.com/newhinton/Round-Sync/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- App Manager: https://github.com/MuntashirAkon/AppManager/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- Neo Backup: https://github.com/NeoApplications/Neo-Backup/blob/HEAD/src/main/res/mipmap-xhdpi/ic_launcher.png
 
 Recommended Apps cross-check (lgg/my-devices-setup): add applicable Android apps and Leaf PWA; existing entries not duplicated. WINGS V remains deferred pending privacy review. Desktop/iOS-only apps and generic developer web apps excluded. No account or purchase details copied.
