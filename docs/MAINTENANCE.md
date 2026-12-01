@@ -10,7 +10,7 @@ python -m http.server 8000 --directory docs
 
 Open http://localhost:8000. Commit both READMEs and docs/catalog.js together. No custom GitHub Actions workflow. Publishing: Settings → Pages → Deploy from a branch → master → /docs → Save. GitHub performs its built-in Pages deployment. URL: https://lgg.github.io/android-power-user-toolkit/ once enabled.
 
-The site mirrors all app table entries, including Shizuku in two categories. Upstream metadata review is not device compatibility testing. WINGS V needs a separate privacy/security review; P2 generic apps deferred; Round Sync maintenance infrequent; Syncthing-Fork uses researchxxl instead of archived nel0x.
+The site mirrors all app table entries, including Shizuku in two categories. Upstream metadata review is not device compatibility testing. WINGS V is listed per owner approval; Guardian capabilities are noted; P2 generic apps deferred; Round Sync maintenance infrequent; Syncthing-Fork uses researchxxl instead of archived nel0x.
 
 ## UI and icons
 
@@ -46,4 +46,4 @@ Icon sources:
 - RKNHardering: https://github.com/xtclovver/RKNHardering/blob/HEAD/fastlane/metadata/android/en-US/images/icon.png
 - ByeByeDPI / ByeDPI for Android: https://github.com/romanvht/ByeByeDPI/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
 
-Recommended Apps cross-check (lgg/my-devices-setup): add applicable Android apps and Leaf PWA; existing entries not duplicated. WINGS V remains deferred pending privacy review. Desktop/iOS-only apps and generic developer web apps excluded. No account or purchase details copied.
+Recommended Apps cross-check (lgg/my-devices-setup): add applicable Android apps and Leaf PWA; existing entries not duplicated. WINGS V included per owner approval; Guardian privacy caveat retained. Desktop/iOS-only apps and generic developer web apps excluded. No account or purchase details copied.

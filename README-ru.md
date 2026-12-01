@@ -92,8 +92,7 @@
 | **Hail** | Заморозка приложений через Shizuku/root/device-owner. Может отключать уведомления. | [GitHub](https://github.com/aistra0528/Hail) | [GitHub Releases](https://github.com/aistra0528/Hail/releases) |
 | **Neo Backup** | Резервное копирование приложений и данных с root. Проверяйте копии и совместимость перед восстановлением. | [GitHub](https://github.com/NeoApplications/Neo-Backup) | [GitHub Releases](https://github.com/NeoApplications/Neo-Backup/releases) |
 | **LibChecker** | Просмотр компонентов, нативных библиотек и SDK приложений; дополнение к App Manager. | [GitHub](https://github.com/LibChecker/LibChecker) | [GitHub Releases](https://github.com/LibChecker/LibChecker/releases) |
-| **Chronotif** | Локальная панель уведомлений и экран блокировки в стиле iPhone; проверьте разрешения и ограничения устройства. | [Оригинал](https://github.com/nagarete/chronotif) · [Форк](https://github.com/lgg/chronotif) | [Релизы проекта](https://github.com/lgg/chronotif/releases) |
-| **Redmi Lock Screen** | Экспериментальная кастомизация экрана блокировки Redmi/HyperOS в стиле iOS; тестовые пререлизы, не замена системной защиты. | [GitHub](https://github.com/lgg/redmi-ioslike-lock-screen) | [GitHub Releases](https://github.com/lgg/redmi-ioslike-lock-screen/releases) |
+| **Chronotif** | Privacy-first форк lgg проекта nagarete/chronotif: панель уведомлений и опциональный экран блокировки Android 11+. Сбор анонимной статистики и автоматическая установка обновлений по умолчанию выключены (opt-in). Форк может отставать от оригинала. | [Privacy-first форк](https://github.com/lgg/chronotif) | [Релизы форка](https://github.com/lgg/chronotif/releases) |
 
 ## Клавиатуры, ввод и remapping
 
@@ -156,6 +155,7 @@
 | **WireGuard (official)** | Официальный клиент WireGuard; нужен собственный конфиг туннеля. | [GitHub](https://github.com/WireGuard/wireguard-android) · [Официальный источник](https://git.zx2c4.com/wireguard-android/) | [Google Play](https://play.google.com/store/apps/details?id=com.wireguard.android) |
 | **Orbot** | Маршрутизация через Tor для приложений или устройства; VPN-режим конфликтует с другими VPN. | [GitHub](https://github.com/guardianproject/orbot-android) · [Официальный источник](https://orbot.app/) | [GitHub Releases](https://github.com/guardianproject/orbot-android/releases) |
 | **OneXray** | Открытый Xray-клиент с подписками, маршрутизацией и JSON-конфигами; нужен собственный сервер/конфиг. | [GitHub](https://github.com/YuanDevTeam/OneXray) | [GitHub Releases](https://github.com/YuanDevTeam/OneXray/releases) |
+| **WINGS V** | Открытый клиент Xray/VLESS, WireGuard, AmneziaWG и VK TURN; маршрутизация по приложениям, профили, плитки быстрых настроек и раздача VPN. При использовании Guardian учитывайте телеметрию и удалённое управление. | [GitHub](https://github.com/WINGS-N/WINGSV) | [GitHub Releases](https://github.com/WINGS-N/WINGSV/releases) |
 
 ### Локальный обход DPI / блокировок
 

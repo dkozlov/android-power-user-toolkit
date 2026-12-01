@@ -92,8 +92,7 @@ See the [full Android-to-Android wireless secondary display guide](guides/androi
 | **Hail** | Freeze or disable apps using supported Shizuku/root/device-owner modes. May stop notifications. | [GitHub](https://github.com/aistra0528/Hail) | [GitHub Releases](https://github.com/aistra0528/Hail/releases) |
 | **Neo Backup** | Root-based app/data backup and restore. Verify backups and compatibility before restoring. | [GitHub](https://github.com/NeoApplications/Neo-Backup) | [GitHub Releases](https://github.com/NeoApplications/Neo-Backup/releases) |
 | **LibChecker** | Inspect app components, native libraries and SDKs; companion to App Manager. | [GitHub](https://github.com/LibChecker/LibChecker) | [GitHub Releases](https://github.com/LibChecker/LibChecker/releases) |
-| **Chronotif** | Local-first iPhone-style notification panel and lock-screen experience; review notification/accessibility permissions and device limitations. | [Original](https://github.com/nagarete/chronotif) · [Fork](https://github.com/lgg/chronotif) | [Project releases](https://github.com/lgg/chronotif/releases) |
-| **Redmi Lock Screen** | Experimental iOS-style lock-screen customization for Redmi/HyperOS; owner-test prereleases, not a validated security replacement. | [GitHub](https://github.com/lgg/redmi-ioslike-lock-screen) | [GitHub Releases](https://github.com/lgg/redmi-ioslike-lock-screen/releases) |
+| **Chronotif** | Privacy-first lgg fork of nagarete/chronotif: notification panel and optional lock screen for Android 11+. Anonymous usage data and automatic update installation are off by default (opt-in). The fork may lag upstream. | [Privacy-first fork](https://github.com/lgg/chronotif) | [Fork releases](https://github.com/lgg/chronotif/releases) |
 
 ## Keyboard, input & remapping
 
@@ -156,6 +155,7 @@ See the [full Android-to-Android wireless secondary display guide](guides/androi
 | **WireGuard (official)** | Reference WireGuard client; bring your own tunnel configuration. | [GitHub](https://github.com/WireGuard/wireguard-android) · [Official source](https://git.zx2c4.com/wireguard-android/) | [Google Play](https://play.google.com/store/apps/details?id=com.wireguard.android) |
 | **Orbot** | Tor routing for selected apps or device traffic; local VPN mode can conflict with other VPNs. | [GitHub](https://github.com/guardianproject/orbot-android) · [Official source](https://orbot.app/) | [GitHub Releases](https://github.com/guardianproject/orbot-android/releases) |
 | **OneXray** | Open-source Xray-core proxy client with subscriptions, routing and custom JSON configs; bring your own server/config. | [GitHub](https://github.com/YuanDevTeam/OneXray) | [GitHub Releases](https://github.com/YuanDevTeam/OneXray/releases) |
+| **WINGS V** | Open-source Xray/VLESS, WireGuard, AmneziaWG and VK TURN client with per-app routing, profiles, Quick Settings tiles and VPN tethering. Review telemetry and remote-control capabilities when using Guardian. | [GitHub](https://github.com/WINGS-N/WINGSV) | [GitHub Releases](https://github.com/WINGS-N/WINGSV/releases) |
 
 ### Local DPI / censorship bypass
 

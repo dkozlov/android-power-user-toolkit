@@ -200,15 +200,9 @@ globalThis.ANDROID_CATALOG = {
         },
         {
           "name": "Chronotif",
-          "description": "Local-first iPhone-style notification panel and lock-screen experience; review notification/accessibility permissions and device limitations.",
-          "source": "[Original](https://github.com/nagarete/chronotif) · [Fork](https://github.com/lgg/chronotif)",
-          "install": "[Project releases](https://github.com/lgg/chronotif/releases)"
-        },
-        {
-          "name": "Redmi Lock Screen",
-          "description": "Experimental iOS-style lock-screen customization for Redmi/HyperOS; owner-test prereleases, not a validated security replacement.",
-          "source": "[GitHub](https://github.com/lgg/redmi-ioslike-lock-screen)",
-          "install": "[GitHub Releases](https://github.com/lgg/redmi-ioslike-lock-screen/releases)"
+          "description": "Privacy-first lgg fork of nagarete/chronotif: notification panel and optional lock screen for Android 11+. Anonymous usage data and automatic update installation are off by default (opt-in). The fork may lag upstream.",
+          "source": "[Privacy-first fork](https://github.com/lgg/chronotif)",
+          "install": "[Fork releases](https://github.com/lgg/chronotif/releases)"
         }
       ]
     },
@@ -440,6 +434,12 @@ globalThis.ANDROID_CATALOG = {
           "description": "Open-source Xray-core proxy client with subscriptions, routing and custom JSON configs; bring your own server/config.",
           "source": "[GitHub](https://github.com/YuanDevTeam/OneXray)",
           "install": "[GitHub Releases](https://github.com/YuanDevTeam/OneXray/releases)"
+        },
+        {
+          "name": "WINGS V",
+          "description": "Open-source Xray/VLESS, WireGuard, AmneziaWG and VK TURN client with per-app routing, profiles, Quick Settings tiles and VPN tethering. Review telemetry and remote-control capabilities when using Guardian.",
+          "source": "[GitHub](https://github.com/WINGS-N/WINGSV)",
+          "install": "[GitHub Releases](https://github.com/WINGS-N/WINGSV/releases)"
         },
         {
           "name": "⭐ Recommended — ByeByeDPI / ByeDPI for Android",
@@ -880,15 +880,9 @@ globalThis.ANDROID_CATALOG = {
         },
         {
           "name": "Chronotif",
-          "description": "Локальная панель уведомлений и экран блокировки в стиле iPhone; проверьте разрешения и ограничения устройства.",
-          "source": "[Оригинал](https://github.com/nagarete/chronotif) · [Форк](https://github.com/lgg/chronotif)",
-          "install": "[Релизы проекта](https://github.com/lgg/chronotif/releases)"
-        },
-        {
-          "name": "Redmi Lock Screen",
-          "description": "Экспериментальная кастомизация экрана блокировки Redmi/HyperOS в стиле iOS; тестовые пререлизы, не замена системной защиты.",
-          "source": "[GitHub](https://github.com/lgg/redmi-ioslike-lock-screen)",
-          "install": "[GitHub Releases](https://github.com/lgg/redmi-ioslike-lock-screen/releases)"
+          "description": "Privacy-first форк lgg проекта nagarete/chronotif: панель уведомлений и опциональный экран блокировки Android 11+. Сбор анонимной статистики и автоматическая установка обновлений по умолчанию выключены (opt-in). Форк может отставать от оригинала.",
+          "source": "[Privacy-first форк](https://github.com/lgg/chronotif)",
+          "install": "[Релизы форка](https://github.com/lgg/chronotif/releases)"
         }
       ]
     },
@@ -1120,6 +1114,12 @@ globalThis.ANDROID_CATALOG = {
           "description": "Открытый Xray-клиент с подписками, маршрутизацией и JSON-конфигами; нужен собственный сервер/конфиг.",
           "source": "[GitHub](https://github.com/YuanDevTeam/OneXray)",
           "install": "[GitHub Releases](https://github.com/YuanDevTeam/OneXray/releases)"
+        },
+        {
+          "name": "WINGS V",
+          "description": "Открытый клиент Xray/VLESS, WireGuard, AmneziaWG и VK TURN; маршрутизация по приложениям, профили, плитки быстрых настроек и раздача VPN. При использовании Guardian учитывайте телеметрию и удалённое управление.",
+          "source": "[GitHub](https://github.com/WINGS-N/WINGSV)",
+          "install": "[GitHub Releases](https://github.com/WINGS-N/WINGSV/releases)"
         },
         {
           "name": "⭐ Рекомендуем — ByeByeDPI / ByeDPI for Android",
