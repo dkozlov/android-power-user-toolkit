@@ -24,5 +24,15 @@ Icon sources:
 - OneXray: https://github.com/YuanDevTeam/OneXray/blob/main/assets/app_icon/blue.png
 - Install with Options: https://github.com/zacharee/InstallWithOptions/blob/main/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
 - Chronotif: https://github.com/lgg/chronotif/blob/main/website/public/apple-touch-icon.png
+- Canta: https://github.com/samolego/Canta/blob/HEAD/androidApp/src/main/res/mipmap-xhdpi/ic_launcher.png
+- Activity Launcher: https://github.com/ActivityLauncher/ActivityLauncher/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- Rethink DNS + Firewall + VPN: https://github.com/celzero/rethink-app/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- PCAPdroid: https://github.com/emanuele-f/PCAPdroid/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- SD Maid 2/SE: https://github.com/d4rken-org/sdmaid-se/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- aShell You: https://github.com/DP-Hridayan/aShellYou/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- WG Tunnel: https://github.com/wgtunnel/android/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
+- AdAway: https://github.com/AdAway/AdAway/blob/HEAD/app/src/main/res/mipmap-hdpi/icon.png
+- Hail: https://github.com/aistra0528/Hail/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- LibChecker: https://github.com/LibChecker/LibChecker/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
 
 Recommended Apps cross-check (lgg/my-devices-setup): add applicable Android apps and Leaf PWA; existing entries not duplicated. WINGS V remains deferred pending privacy review. Desktop/iOS-only apps and generic developer web apps excluded. No account or purchase details copied.
