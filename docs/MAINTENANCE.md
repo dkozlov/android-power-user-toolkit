@@ -71,5 +71,8 @@ Icon sources:
 - Chameleon Ultra GUI (CU GUI): https://github.com/GameTec-live/ChameleonUltraGUI/blob/HEAD/chameleonultragui/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
 - Lichess: https://github.com/lichess-org/mobile/blob/HEAD/android/app/src/main/ic_launcher-playstore.png
 - YouTube ReVanced / ReVanced Manager: https://github.com/ReVanced/revanced-manager/blob/HEAD/assets/revanced-logo/revanced-logo.svg
+- Aurora Store: https://github.com/AuroraOSS/AuroraStore/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- Firefox: https://github.com/mozilla-mobile/firefox-android/blob/HEAD/fenix/app/src/release/res/mipmap-xhdpi/ic_launcher.webp
+- VLC: https://github.com/videolan/vlc-android/blob/HEAD/application/vlc-android/res/mipmap-xhdpi/ic_launcher.png
 
 Recommended Apps cross-check (lgg/my-devices-setup): add applicable Android apps and Leaf PWA; existing entries not duplicated. WINGS V included per owner approval; Guardian privacy caveat retained. Desktop/iOS-only apps and generic developer web apps excluded. No account or purchase details copied.
