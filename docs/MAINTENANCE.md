@@ -54,5 +54,12 @@ Icon sources:
 - Plektra: https://github.com/pkb-rocks/plektra/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
 - TypeQ25: https://github.com/sriharshaKanukuntla/TypeQ25/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
 - KeymapKit: https://github.com/mahmutaunal/KeymapKit/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- Easer: https://github.com/renyuneyun/Easer/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- ShizukuAutoTask: https://github.com/ITAnt/ShizukuAutoTask/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- Termux Launcher (PickleHik3): https://github.com/PickleHik3/termux-launcher/blob/HEAD/fastlane/metadata/android/en-US/images/icon.png
+- LADB: https://github.com/tytydraco/LADB/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- Leaf (web/PWA): https://github.com/lgg/leaf/blob/HEAD/leaf-icon-192.png
+- SAI (Split APKs Installer): https://github.com/Aefyr/SAI/blob/HEAD/app/src/normal/res/mipmap-xxxhdpi/icon.png
+- scrcpy: https://github.com/Genymobile/scrcpy/blob/HEAD/app/data/scrcpy.png
 
 Recommended Apps cross-check (lgg/my-devices-setup): add applicable Android apps and Leaf PWA; existing entries not duplicated. WINGS V included per owner approval; Guardian privacy caveat retained. Desktop/iOS-only apps and generic developer web apps excluded. No account or purchase details copied.
