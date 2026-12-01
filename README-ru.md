@@ -17,6 +17,7 @@
 </p>
 
 <p align="center">
+  <a href="https://lgg.github.io/android-power-user-toolkit/">Каталог приложений</a> ·
   <a href="README.md">English version</a> ·
   <a href="#гайды">Гайды</a>
 </p>
@@ -51,6 +52,7 @@
 | **Moonlight** | Open-source клиент Sunshine/GameStream. В этой подборке используется на **принимающем Android-устройстве**, чтобы видеть и управлять виртуальным дисплеем основного Android-девайса. | [GitHub](https://github.com/moonlight-stream/moonlight-android) | [Google Play](https://play.google.com/store/apps/details?id=com.limelight) · [GitHub Releases](https://github.com/moonlight-stream/moonlight-android/releases) |
 | **MagicDesk** | Android workstation и multi-display manager. Ключевая возможность — **перенос уже запущенных Android tasks между дисплеями**, что позволяет обходить ограничения фирменных desktop mode, перехватывающих обычный запуск приложений. | [GitHub](https://github.com/mekhontsev/magicdesk) | [GitHub Releases](https://github.com/mekhontsev/magicdesk/releases/latest) |
 | **Shizuku** | Даёт совместимым приложениям доступ к привилегированным Android API через ADB/root без необходимости давать каждому приложению полноценный root. Нужен для полного функционала нескольких инструментов из этой подборки. | [GitHub](https://github.com/RikkaApps/Shizuku) · [Официальная документация](https://shizuku.rikka.app/) | [Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) · [GitHub Releases](https://github.com/RikkaApps/Shizuku/releases) |
+| **scrcpy** | Управление Android с ПК через USB/Wi-Fi; требуется ADB, без root. | [GitHub](https://github.com/Genymobile/scrcpy) | [GitHub Releases](https://github.com/Genymobile/scrcpy/releases) |
 
 Полный гайд: [Android → Android беспроводной второй экран](guides/android-wireless-secondary-display-ru.md).
 
@@ -59,6 +61,9 @@
 | Инструмент | Для чего нужен | Исходники / официальный сайт | Установка |
 | --- | --- | --- | --- |
 | **LocalSend** | Быстрая зашифрованная локальная передача файлов и текста между Android, iOS, Windows, macOS и Linux. Облако и интернет не нужны, если устройства находятся в одной LAN. Отличная AirDrop-подобная утилита для смешанного парка устройств. | [GitHub](https://github.com/localsend/localsend) · [Официальный сайт](https://localsend.org/) | [Google Play](https://play.google.com/store/apps/details?id=org.localsend.localsend_app) |
+| **KDE Connect** | Передача файлов, уведомлений, управление медиа и вводом; буфер зависит от версии Android. | [GitHub](https://github.com/KDE/kdeconnect-android) · [Официальный источник](https://invent.kde.org/network/kdeconnect-android) | [F-Droid](https://f-droid.org/packages/org.kde.kdeconnect_tp/) |
+| **Syncthing-Fork** | Постоянная P2P-синхронизация папок. Поддерживаемый форк researchxxl вместо архивного nel0x; проверьте настройки батареи. | [GitHub](https://github.com/researchxxl/syncthing-android) | [F-Droid](https://f-droid.org/packages/com.github.catfriend1.syncthingfork/) |
+| **Round Sync** | Синхронизация папок через rclone. Учитывайте учётные данные и фоновые ограничения; обновления редкие. | [GitHub](https://github.com/newhinton/Round-Sync) · [Официальный источник](https://roundsync.com/) | [GitHub Releases](https://github.com/newhinton/Round-Sync/releases) |
 
 ## Магазины приложений и управление пакетами
 
@@ -67,6 +72,8 @@
 | **F-Droid** | Репозиторий и клиент для свободных/open-source Android-приложений. Полезен для FOSS-софта, которого нет в Google Play, и для community/reproducible builds. | [Официальный сайт](https://f-droid.org/) · [исходники клиента](https://gitlab.com/fdroid/fdroidclient) | [Официальная загрузка](https://f-droid.org/) |
 | **SAI (Split APKs Installer)** | Устанавливает и экспортирует split APK bundles (`.apks`) из Android App Bundle, есть root и rootless способы установки. Upstream сейчас скорее maintenance-only, поэтому это полезный специализированный/legacy инструмент, а не активно развивающийся проект. | [GitHub](https://github.com/Aefyr/SAI) | [F-Droid](https://f-droid.org/packages/com.aefyr.sai.fdroid/) · [Google Play](https://play.google.com/store/apps/details?id=com.aefyr.sai) |
 | **App Manager** | Очень мощный менеджер приложений: components, permissions, trackers, manifest, установка APK/APKS/APKM/XAPK, backup, debloat, logcat и множество ADB/root-assisted операций. | [GitHub](https://github.com/MuntashirAkon/AppManager) · [Документация](https://muntashirakon.github.io/AppManager/) | [F-Droid](https://f-droid.org/packages/io.github.muntashirakon.AppManager/) · [GitHub Releases](https://github.com/MuntashirAkon/AppManager/releases) |
+| **Obtainium** | Установка и обновление APK из релизов разработчиков; опционально Shizuku. Проверяйте источник и подпись. | [GitHub](https://github.com/ImranR98/Obtainium) · [Официальный источник](https://obtainium.imranr.dev/) | [GitHub Releases](https://github.com/ImranR98/Obtainium/releases) |
+| **Aurora Store** | Независимый открытый клиент Google Play; не связан с Google. Изменения API могут нарушать загрузки. | [Официальный источник](https://gitlab.com/AuroraOSS/AuroraStore) | [F-Droid](https://f-droid.org/packages/com.aurora.store/) |
 
 ## Системные настройки и power-user доступ
 
@@ -76,6 +83,13 @@
 | **Hidden Settings** | Открывает экраны Android-настроек, activities, диагностику и страницы производителя, до которых трудно или невозможно добраться через обычное меню Settings. Есть создание ярлыков и часть действий через Shizuku/root. | [Официальный сайт](https://www.ceyhanapps.com/) | [Google Play](https://play.google.com/store/apps/details?id=com.ceyhan.sets) |
 | **SetEdit (Settings Database Editor)** | Прямой редактор таблиц Android Settings database. Полезен для параметров, которые OEM не показывает в обычном UI. **Используйте осторожно:** неправильные значения могут сломать поведение системы; запись в SECURE/GLOBAL на некоторых Android/ROM требует ADB-разрешения или root. | Закрытые исходники / официальная дистрибуция через Google Play | [Google Play](https://play.google.com/store/apps/details?id=by4a.setedit22) |
 | **Shizuku** | Мост к привилегированным API, который используют многие продвинутые Android-утилиты без полноценного root. | [GitHub](https://github.com/RikkaApps/Shizuku) · [Официальная документация](https://shizuku.rikka.app/) | [Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) · [GitHub Releases](https://github.com/RikkaApps/Shizuku/releases) |
+| **Canta** | Удаление лишних пакетов без полного root через Shizuku. Сначала проверьте риски и восстановление. | [GitHub](https://github.com/samolego/Canta) | [GitHub Releases](https://github.com/samolego/Canta/releases) |
+| **Activity Launcher** | Поиск доступных Android Activity и создание ярлыков; не все Activity доступны для внешнего запуска. | [GitHub](https://github.com/ActivityLauncher/ActivityLauncher) | [GitHub Releases](https://github.com/ActivityLauncher/ActivityLauncher/releases) |
+| **Shelter** | Изоляция, второй экземпляр и заморозка приложений через рабочий профиль Android. | [GitHub](https://github.com/PeterCxy/Shelter) · [Официальный источник](https://gitea.angry.im/PeterCxy/Shelter) | [F-Droid](https://f-droid.org/packages/net.typeblog.shelter/) |
+| **SD Maid 2/SE** | Анализ памяти, очистка остатков и дублей; опционально Shizuku/root, часть функций платная. | [GitHub](https://github.com/d4rken-org/sdmaid-se) | [Google Play](https://play.google.com/store/apps/details?id=eu.darken.sdmse) |
+| **Hail** | Заморозка приложений через Shizuku/root/device-owner. Может отключать уведомления. | [GitHub](https://github.com/aistra0528/Hail) | [GitHub Releases](https://github.com/aistra0528/Hail/releases) |
+| **Neo Backup** | Резервное копирование приложений и данных с root. Проверяйте копии и совместимость перед восстановлением. | [GitHub](https://github.com/NeoApplications/Neo-Backup) | [GitHub Releases](https://github.com/NeoApplications/Neo-Backup/releases) |
+| **LibChecker** | Просмотр компонентов, нативных библиотек и SDK приложений; дополнение к App Manager. | [GitHub](https://github.com/LibChecker/LibChecker) | [GitHub Releases](https://github.com/LibChecker/LibChecker/releases) |
 
 ## Клавиатуры, ввод и remapping
 
@@ -103,6 +117,10 @@
 | **Termux** | Полноценный terminal + Linux package environment на Android. Полезен для SSH, скриптов, Git, Python, локальных сервисов и CLI-инструментов без отдельной Linux-системы. | [GitHub](https://github.com/termux/termux-app) | [F-Droid](https://f-droid.org/packages/com.termux/) · [GitHub Releases](https://github.com/termux/termux-app/releases) |
 | **Termux Launcher (PickleHik3)** | Независимый terminal-first Android launcher/форк на базе Termux: нативные sessions/windows, рекурсивные split panes и floating panes, layouts, восстановление workspace, улучшенная работа touch/mouse с TUI, scrollback copy mode и keyboard-first shortcuts. Особенно интересен для планшета и desktop-like работы в терминале. **Экспериментальный личный проект:** автор прямо пишет, что проект vibe-coded, и просит security review. Edition `com.termux` заменяет официальный Termux; Nix и VAJ editions могут ставиться рядом. | [GitHub](https://github.com/PickleHik3/termux-launcher) · [Документация](https://picklehik3.github.io/termux-launcher-site/) | [GitHub Releases](https://github.com/PickleHik3/termux-launcher/releases) |
 | **ZArchiver** | Мощный архиватор/файловая утилита с поддержкой 7z, ZIP, RAR и множества других форматов, включая создание, распаковку и просмотр архивов. | [Официальный сайт](https://zdevs.ru/ru/) | [Google Play](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver) |
+| **aShell You** | ADB shell на Android через Shizuku/ADB; привилегии зависят от режима. | [GitHub](https://github.com/DP-Hridayan/aShellYou) · [Официальный источник](https://ashellyou.com/) | [GitHub Releases](https://github.com/DP-Hridayan/aShellYou/releases) |
+| **LADB** | Локальный ADB shell через Wireless Debugging на Android 11+; совместимость зависит от прошивки. | [GitHub](https://github.com/tytydraco/LADB) | [Google Play](https://play.google.com/store/apps/details?id=com.draco.ladb) |
+| **Termux:API** | Доступ к функциям Android из скриптов Termux через приложение и пакет termux-api; используйте совместимые каналы подписи. | [GitHub](https://github.com/termux/termux-api) | [F-Droid](https://f-droid.org/packages/com.termux.api/) |
+| **Termux:Widget** | Запуск скриптов Termux с виджетов и ярлыков; используйте совместимый канал подписи. | [GitHub](https://github.com/termux/termux-widget) | [F-Droid](https://f-droid.org/packages/com.termux.widget/) |
 
 > **Termius vs Termux Launcher:** Termius — прежде всего клиент для удалённых серверов; Termux Launcher даёт локальное Termux/Linux-окружение плюс нативные panes/layouts. Для чистого SSH-администрирования проще Termius; для локальных CLI-инструментов и desktop-like multi-pane терминала на Android интереснее Termux Launcher.
 
@@ -129,6 +147,9 @@
 | **Happ — Proxy Utility** | Proxy-клиент на Xray-core с routing и поддержкой VLESS Reality, VMess, Trojan, Shadowsocks, SOCKS и Hysteria2. Проект сам серверы не предоставляет — нужен свой конфиг/подписка. | [GitHub](https://github.com/Happ-proxy/happ-android) · [Официальный сайт](https://happ.su/) | [Google Play](https://play.google.com/store/apps/details?id=com.happproxy) · [GitHub APK](https://github.com/Happ-proxy/happ-android/releases/latest) |
 | **Hiddify** | Open-source мультиплатформенный клиент на sing-box: TUN mode, auto node selection, remote profiles и поддержка VLESS/VMess/Reality/Hysteria2/TUIC/SSH/WireGuard и популярных форматов подписок. | [GitHub](https://github.com/hiddify/hiddify-app) · [Официальный сайт](https://hiddify.com/) | [Google Play](https://play.google.com/store/apps/details?id=app.hiddify.com) · [GitHub Releases](https://github.com/hiddify/hiddify-app/releases/latest) |
 | **Outline Client** | Open-source клиент для Outline Server, при этом **полностью совместим и с обычными Shadowsocks-серверами**. Хороший простой вариант для Shadowsocks-oriented схемы клиент/сервер. | [GitHub](https://github.com/OutlineFoundation/outline-apps) · [Официальный сайт](https://getoutline.org/) | [Google Play](https://play.google.com/store/apps/details?id=org.outline.android.client) · [официальный прямой APK](https://developer.getoutline.org/download-links/) |
+| **WG Tunnel** | Клиент WireGuard/AmneziaWG с маршрутизацией по приложениям и автоматическим управлением; занимает VPN-слот. | [GitHub](https://github.com/wgtunnel/android) · [Официальный источник](https://wgtunnel.com/) | [GitHub Releases](https://github.com/wgtunnel/android/releases) |
+| **WireGuard (official)** | Официальный клиент WireGuard; нужен собственный конфиг туннеля. | [GitHub](https://github.com/WireGuard/wireguard-android) · [Официальный источник](https://git.zx2c4.com/wireguard-android/) | [Google Play](https://play.google.com/store/apps/details?id=com.wireguard.android) |
+| **Orbot** | Маршрутизация через Tor для приложений или устройства; VPN-режим конфликтует с другими VPN. | [GitHub](https://github.com/guardianproject/orbot-android) · [Официальный источник](https://orbot.app/) | [GitHub Releases](https://github.com/guardianproject/orbot-android/releases) |
 
 ### Локальный обход DPI / блокировок
 
@@ -141,6 +162,15 @@
 | Инструмент | Для чего нужен | Исходники / официальный сайт | Установка |
 | --- | --- | --- | --- |
 | **RKNHardering** | Проверяет Android-устройство на признаки, по которым приложения могут обнаружить VPN/proxy: интерфейсы, маршруты, DNS, несовпадения публичного IP, локальные proxy, установленные VPN-приложения и другие сигналы. Полезен, чтобы понять, что другое приложение потенциально может узнать о вашем сетевом окружении. | [GitHub](https://github.com/xtclovver/RKNHardering) | [GitHub Releases](https://github.com/xtclovver/RKNHardering/releases/latest) · [F-Droid](https://f-droid.org/packages/com.notcvnt.rknhardering/) |
+
+### Файрвол и блокировка трекеров
+
+| Инструмент | Для чего нужен | Исходники / официальный сайт | Установка |
+| --- | --- | --- | --- |
+| **Rethink DNS + Firewall + VPN** | DNS, файрвол, монитор соединений и маршрутизация через WireGuard; занимает VPN-слот. | [GitHub](https://github.com/celzero/rethink-app) · [Официальный источник](https://rethinkfirewall.com/) | [GitHub Releases](https://github.com/celzero/rethink-app/releases) |
+| **PCAPdroid** | Монитор соединений и PCAP без root с привязкой к приложениям; локальный VPN конфликтует с другими VPN. | [GitHub](https://github.com/emanuele-f/PCAPdroid) · [Официальный источник](https://emanuele-f.github.io/PCAPdroid/) | [GitHub Releases](https://github.com/emanuele-f/PCAPdroid/releases) |
+| **TrackerControl** | Просмотр и блокировка трекеров через локальный VPN; не заменяет удалённый VPN. | [GitHub](https://github.com/TrackerControl/tracker-control-android) · [Официальный источник](https://trackercontrol.org/) | [GitHub Releases](https://github.com/TrackerControl/tracker-control-android/releases) |
+| **AdAway** | Блокировка рекламы через hosts с root или локальный VPN; второй режим занимает VPN-слот. | [GitHub](https://github.com/AdAway/AdAway) · [Официальный источник](https://adaway.org/) | [GitHub Releases](https://github.com/AdAway/AdAway/releases) |
 
 > RKNHardering — это **диагностический инструмент**, а не VPN и не гарантия того, что конфигурация «не детектируется». Проект отдельно маркирует подтверждённые проверки и сведения из сообщества/исследований, поэтому не стоит воспринимать каждый сигнал как безусловный факт без чтения upstream-документации.
 

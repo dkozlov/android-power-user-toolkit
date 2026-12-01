@@ -17,6 +17,7 @@
 </p>
 
 <p align="center">
+  <a href="https://lgg.github.io/android-power-user-toolkit/">Browse the catalog</a> ·
   <a href="README-ru.md">Русская версия</a> ·
   <a href="#guides">Guides</a>
 </p>
@@ -51,6 +52,7 @@ This repository contains both:
 | **Moonlight** | Open-source Sunshine/GameStream client. In this toolkit it is used on the **receiver Android device** to view and control the virtual display created on the host Android device. | [GitHub](https://github.com/moonlight-stream/moonlight-android) | [Google Play](https://play.google.com/store/apps/details?id=com.limelight) · [GitHub Releases](https://github.com/moonlight-stream/moonlight-android/releases) |
 | **MagicDesk** | Android workstation and multi-display manager. Crucially, it can **move already-running Android tasks between displays**, which can work around vendor desktop modes that intercept ordinary app launches. | [GitHub](https://github.com/mekhontsev/magicdesk) | [GitHub Releases](https://github.com/mekhontsev/magicdesk/releases/latest) |
 | **Shizuku** | Gives supported apps access to privileged Android system APIs through ADB/root without granting the apps full root. Required for the full feature set of several tools in this repository. | [GitHub](https://github.com/RikkaApps/Shizuku) · [Official docs](https://shizuku.rikka.app/) | [Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) · [GitHub Releases](https://github.com/RikkaApps/Shizuku/releases) |
+| **scrcpy** | Mirror and control Android from a desktop via USB/Wi-Fi; ADB required, no root. | [GitHub](https://github.com/Genymobile/scrcpy) | [GitHub Releases](https://github.com/Genymobile/scrcpy/releases) |
 
 See the [full Android-to-Android wireless secondary display guide](guides/android-wireless-secondary-display.md).
 
@@ -59,6 +61,9 @@ See the [full Android-to-Android wireless secondary display guide](guides/androi
 | Tool | What it is useful for | Source / official site | Install |
 | --- | --- | --- | --- |
 | **LocalSend** | Fast encrypted local file/message transfer between Android, iOS, Windows, macOS and Linux. No cloud account or internet connection is required when devices are on the same LAN. Excellent AirDrop-style utility across mixed platforms. | [GitHub](https://github.com/localsend/localsend) · [Official site](https://localsend.org/) | [Google Play](https://play.google.com/store/apps/details?id=org.localsend.localsend_app) |
+| **KDE Connect** | Files, notifications, media control and remote input across devices; clipboard behavior varies by Android version. | [GitHub](https://github.com/KDE/kdeconnect-android) · [Official source](https://invent.kde.org/network/kdeconnect-android) | [F-Droid](https://f-droid.org/packages/org.kde.kdeconnect_tp/) |
+| **Syncthing-Fork** | Continuous P2P folder sync. Use maintained researchxxl fork, not archived nel0x; check battery settings. | [GitHub](https://github.com/researchxxl/syncthing-android) | [F-Droid](https://f-droid.org/packages/com.github.catfriend1.syncthingfork/) |
+| **Round Sync** | Cloud and local folder sync via rclone. Review credentials and background restrictions; upstream updates are infrequent. | [GitHub](https://github.com/newhinton/Round-Sync) · [Official source](https://roundsync.com/) | [GitHub Releases](https://github.com/newhinton/Round-Sync/releases) |
 
 ## App stores & package management
 
@@ -67,6 +72,8 @@ See the [full Android-to-Android wireless secondary display guide](guides/androi
 | **F-Droid** | Free/open-source Android app repository and client. Useful for installing FOSS apps that are unavailable on Google Play and for getting reproducible/community-built packages. | [Official site](https://f-droid.org/) · [client source](https://gitlab.com/fdroid/fdroidclient) | [Official download](https://f-droid.org/) |
 | **SAI (Split APKs Installer)** | Installs and exports split APK bundles (`.apks`) produced from Android App Bundles, with rooted and rootless install methods. Upstream is maintenance-only, so treat it as a useful legacy/special-purpose tool rather than an actively expanding project. | [GitHub](https://github.com/Aefyr/SAI) | [F-Droid](https://f-droid.org/packages/com.aefyr.sai.fdroid/) · [Google Play](https://play.google.com/store/apps/details?id=com.aefyr.sai) |
 | **App Manager** | Deep package/app inspection and management: components, permissions, trackers, manifests, APK/APKS/APKM/XAPK install, backups, debloating, logcat and many ADB/root-assisted operations. | [GitHub](https://github.com/MuntashirAkon/AppManager) · [Docs](https://muntashirakon.github.io/AppManager/) | [F-Droid](https://f-droid.org/packages/io.github.muntashirakon.AppManager/) · [GitHub Releases](https://github.com/MuntashirAkon/AppManager/releases) |
+| **Obtainium** | Install and update APKs from upstream releases; optional Shizuku integration. Verify source and signing continuity. | [GitHub](https://github.com/ImranR98/Obtainium) · [Official source](https://obtainium.imranr.dev/) | [GitHub Releases](https://github.com/ImranR98/Obtainium/releases) |
+| **Aurora Store** | Independent open-source Google Play frontend; not affiliated with Google. API changes can break downloads. | [Official source](https://gitlab.com/AuroraOSS/AuroraStore) | [F-Droid](https://f-droid.org/packages/com.aurora.store/) |
 
 ## System settings & power-user access
 
@@ -76,6 +83,13 @@ See the [full Android-to-Android wireless secondary display guide](guides/androi
 | **Hidden Settings** | Opens Android settings screens, activities, diagnostics and manufacturer-specific pages that are difficult or impossible to reach through the normal Settings UI. Also supports shortcuts and some Shizuku/root-assisted actions. | [Official site](https://www.ceyhanapps.com/) | [Google Play](https://play.google.com/store/apps/details?id=com.ceyhan.sets) |
 | **SetEdit (Settings Database Editor)** | Direct editor for Android Settings database tables. Useful for exposing/tweaking values OEM UIs do not surface. **Use carefully:** bad values can break device behavior; SECURE/GLOBAL writes may require ADB-granted permissions or root depending on Android/ROM. | Closed source / official distribution is Google Play | [Google Play](https://play.google.com/store/apps/details?id=by4a.setedit22) |
 | **Shizuku** | Privileged API bridge used by many advanced Android utilities without requiring each app to run as root. | [GitHub](https://github.com/RikkaApps/Shizuku) · [Official docs](https://shizuku.rikka.app/) | [Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) · [GitHub Releases](https://github.com/RikkaApps/Shizuku/releases) |
+| **Canta** | Debloat Android without full root using Shizuku. Review removal risks and restore options first. | [GitHub](https://github.com/samolego/Canta) | [GitHub Releases](https://github.com/samolego/Canta/releases) |
+| **Activity Launcher** | Find exposed Android activities and create launcher shortcuts; not every activity is externally accessible. | [GitHub](https://github.com/ActivityLauncher/ActivityLauncher) | [GitHub Releases](https://github.com/ActivityLauncher/ActivityLauncher/releases) |
+| **Shelter** | App isolation, second instances and freezing using Android work profile; requires work-profile support. | [GitHub](https://github.com/PeterCxy/Shelter) · [Official source](https://gitea.angry.im/PeterCxy/Shelter) | [F-Droid](https://f-droid.org/packages/net.typeblog.shelter/) |
+| **SD Maid 2/SE** | Storage analysis, leftovers and duplicate cleanup; optional Shizuku/root, some features paid. | [GitHub](https://github.com/d4rken-org/sdmaid-se) | [Google Play](https://play.google.com/store/apps/details?id=eu.darken.sdmse) |
+| **Hail** | Freeze or disable apps using supported Shizuku/root/device-owner modes. May stop notifications. | [GitHub](https://github.com/aistra0528/Hail) | [GitHub Releases](https://github.com/aistra0528/Hail/releases) |
+| **Neo Backup** | Root-based app/data backup and restore. Verify backups and compatibility before restoring. | [GitHub](https://github.com/NeoApplications/Neo-Backup) | [GitHub Releases](https://github.com/NeoApplications/Neo-Backup/releases) |
+| **LibChecker** | Inspect app components, native libraries and SDKs; companion to App Manager. | [GitHub](https://github.com/LibChecker/LibChecker) | [GitHub Releases](https://github.com/LibChecker/LibChecker/releases) |
 
 ## Keyboard, input & remapping
 
@@ -103,6 +117,10 @@ See the [full Android-to-Android wireless secondary display guide](guides/androi
 | **Termux** | Full terminal and Linux package environment on Android. Useful for SSH, scripting, Git, Python, local services and command-line tooling without a traditional Linux installation. | [GitHub](https://github.com/termux/termux-app) | [F-Droid](https://f-droid.org/packages/com.termux/) · [GitHub Releases](https://github.com/termux/termux-app/releases) |
 | **Termux Launcher (PickleHik3)** | Independent Termux-based terminal-first Android launcher/fork with native sessions/windows, recursive split and floating panes, layouts, workspace restore, TUI-tuned touch/mouse behavior, scrollback copy mode and keyboard-first shortcuts. Especially interesting for tablets and desktop-like terminal workflows. **Experimental/personal project:** its README says it is vibe-coded and explicitly asks for security review. The `com.termux` edition replaces official Termux; the Nix and VAJ editions can install side-by-side. | [GitHub](https://github.com/PickleHik3/termux-launcher) · [Docs](https://picklehik3.github.io/termux-launcher-site/) | [GitHub Releases](https://github.com/PickleHik3/termux-launcher/releases) |
 | **ZArchiver** | Powerful archive/file utility supporting 7z, ZIP, RAR and many other formats, including creation/extraction and archive browsing. | [Official site](https://zdevs.ru/en/) | [Google Play](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver) |
+| **aShell You** | On-device ADB shell using supported Shizuku/ADB modes; privileges depend on connection mode. | [GitHub](https://github.com/DP-Hridayan/aShellYou) · [Official source](https://ashellyou.com/) | [GitHub Releases](https://github.com/DP-Hridayan/aShellYou/releases) |
+| **LADB** | Local ADB shell via Wireless Debugging on Android 11+; OEM compatibility varies. | [GitHub](https://github.com/tytydraco/LADB) | [Google Play](https://play.google.com/store/apps/details?id=com.draco.ladb) |
+| **Termux:API** | Expose Android features to Termux scripts via companion app and termux-api package; match signing channels. | [GitHub](https://github.com/termux/termux-api) | [F-Droid](https://f-droid.org/packages/com.termux.api/) |
+| **Termux:Widget** | Run Termux scripts via home-screen widgets and shortcuts; match Termux signing channel. | [GitHub](https://github.com/termux/termux-widget) | [F-Droid](https://f-droid.org/packages/com.termux.widget/) |
 
 > **Termius vs Termux Launcher:** Termius is primarily a remote-server client; Termux Launcher gives you a local Termux/Linux environment plus native panes/layouts. For SSH-only server administration, Termius is simpler; for local CLI tools and a desktop-like multi-pane terminal on Android, Termux Launcher is the more relevant experiment.
 
@@ -129,6 +147,9 @@ See the [full Android-to-Android wireless secondary display guide](guides/androi
 | **Happ — Proxy Utility** | Xray-core proxy client with routing and VLESS Reality, VMess, Trojan, Shadowsocks, SOCKS and Hysteria2. The project explicitly does not provide servers; bring your own config/subscription. | [GitHub](https://github.com/Happ-proxy/happ-android) · [Official site](https://happ.su/) | [Google Play](https://play.google.com/store/apps/details?id=com.happproxy) · [GitHub APK](https://github.com/Happ-proxy/happ-android/releases/latest) |
 | **Hiddify** | Open-source multi-platform client based on sing-box, with TUN mode, automatic node selection, remote profiles and broad support for VLESS/VMess/Reality/Hysteria2/TUIC/SSH/WireGuard and common subscription formats. | [GitHub](https://github.com/hiddify/hiddify-app) · [Official site](https://hiddify.com/) | [Google Play](https://play.google.com/store/apps/details?id=app.hiddify.com) · [GitHub Releases](https://github.com/hiddify/hiddify-app/releases/latest) |
 | **Outline Client** | Open-source client designed for Outline Server and also **fully compatible with standard Shadowsocks servers**. Good when you want a straightforward Shadowsocks-oriented client/server workflow. | [GitHub](https://github.com/OutlineFoundation/outline-apps) · [Official site](https://getoutline.org/) | [Google Play](https://play.google.com/store/apps/details?id=org.outline.android.client) · [official direct APK](https://developer.getoutline.org/download-links/) |
+| **WG Tunnel** | WireGuard/AmneziaWG client with per-app routing and automatic tunnel controls; occupies VPN slot. | [GitHub](https://github.com/wgtunnel/android) · [Official source](https://wgtunnel.com/) | [GitHub Releases](https://github.com/wgtunnel/android/releases) |
+| **WireGuard (official)** | Reference WireGuard client; bring your own tunnel configuration. | [GitHub](https://github.com/WireGuard/wireguard-android) · [Official source](https://git.zx2c4.com/wireguard-android/) | [Google Play](https://play.google.com/store/apps/details?id=com.wireguard.android) |
+| **Orbot** | Tor routing for selected apps or device traffic; local VPN mode can conflict with other VPNs. | [GitHub](https://github.com/guardianproject/orbot-android) · [Official source](https://orbot.app/) | [GitHub Releases](https://github.com/guardianproject/orbot-android/releases) |
 
 ### Local DPI / censorship bypass
 
@@ -141,6 +162,15 @@ See the [full Android-to-Android wireless secondary display guide](guides/androi
 | Tool | What it is useful for | Source / official site | Install |
 | --- | --- | --- | --- |
 | **RKNHardering** | Audits an Android device for VPN/proxy detection signals: interfaces, routes, DNS, public-IP mismatches, local proxies, installed VPN apps and other indicators. Useful for understanding what another app may be able to infer about your VPN/proxy setup. | [GitHub](https://github.com/xtclovver/RKNHardering) | [GitHub Releases](https://github.com/xtclovver/RKNHardering/releases/latest) · [F-Droid](https://f-droid.org/packages/com.notcvnt.rknhardering/) |
+
+### Firewall & tracker blocking
+
+| Tool | What it is useful for | Source / official site | Install |
+| --- | --- | --- | --- |
+| **Rethink DNS + Firewall + VPN** | DNS, firewall, connection monitor and WireGuard proxy routing; uses Android VPN slot. | [GitHub](https://github.com/celzero/rethink-app) · [Official source](https://rethinkfirewall.com/) | [GitHub Releases](https://github.com/celzero/rethink-app/releases) |
+| **PCAPdroid** | No-root connection monitoring and PCAP export with app attribution; local VPN conflicts with other VPNs. | [GitHub](https://github.com/emanuele-f/PCAPdroid) · [Official source](https://emanuele-f.github.io/PCAPdroid/) | [GitHub Releases](https://github.com/emanuele-f/PCAPdroid/releases) |
+| **TrackerControl** | Inspect and block trackers using local VPN; does not replace a remote VPN. | [GitHub](https://github.com/TrackerControl/tracker-control-android) · [Official source](https://trackercontrol.org/) | [GitHub Releases](https://github.com/TrackerControl/tracker-control-android/releases) |
+| **AdAway** | Block ads with root-based hosts or local VPN; latter occupies VPN slot. | [GitHub](https://github.com/AdAway/AdAway) · [Official source](https://adaway.org/) | [GitHub Releases](https://github.com/AdAway/AdAway/releases) |
 
 > RKNHardering is a **diagnostic tool**, not a VPN and not a guarantee that a setup is undetectable. The project documents both confirmed checks and community/research findings, so read its confidence labels and upstream documentation before treating a result as definitive.
 
