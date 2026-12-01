@@ -67,5 +67,9 @@ Icon sources:
 - Outline Client: https://github.com/OutlineFoundation/outline-apps/blob/HEAD/client/capacitor/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
 - Orbot: https://github.com/guardianproject/orbot-android/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
 - KingInstaller: https://github.com/fcaronte/KingInstaller/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
+- MIFARE Classic Tool (MCT): https://github.com/ikarus23/MifareClassicTool/blob/HEAD/Mifare Classic Tool/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- Chameleon Ultra GUI (CU GUI): https://github.com/GameTec-live/ChameleonUltraGUI/blob/HEAD/chameleonultragui/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- Lichess: https://github.com/lichess-org/mobile/blob/HEAD/android/app/src/main/ic_launcher-playstore.png
+- YouTube ReVanced / ReVanced Manager: https://github.com/ReVanced/revanced-manager/blob/HEAD/assets/revanced-logo/revanced-logo.svg
 
 Recommended Apps cross-check (lgg/my-devices-setup): add applicable Android apps and Leaf PWA; existing entries not duplicated. WINGS V included per owner approval; Guardian privacy caveat retained. Desktop/iOS-only apps and generic developer web apps excluded. No account or purchase details copied.
