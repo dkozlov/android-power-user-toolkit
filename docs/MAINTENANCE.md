@@ -74,5 +74,13 @@ Icon sources:
 - Aurora Store: https://github.com/AuroraOSS/AuroraStore/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
 - Firefox: https://github.com/mozilla-mobile/firefox-android/blob/HEAD/fenix/app/src/release/res/mipmap-xhdpi/ic_launcher.webp
 - VLC: https://github.com/videolan/vlc-android/blob/HEAD/application/vlc-android/res/mipmap-xhdpi/ic_launcher.png
+- F-Droid: https://github.com/f-droid/fdroidclient/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- ReVanced GmsCore: https://github.com/ReVanced/GmsCore/blob/HEAD/play-services-core/src/main/res/mipmap-xhdpi/ic_app_settings.png
+- microG Services (upstream): https://github.com/microg/GmsCore/blob/HEAD/play-services-core/src/main/res/mipmap-xhdpi/ic_app_settings.png
+- RFID Tools (RRG): https://github.com/RfidResearchGroup/RFIDtools/blob/HEAD/apprts/src/main/res/drawable-hdpi/rfid.png
+- Termux:API: https://github.com/termux/termux-api/blob/HEAD/app/src/main/res/drawable/ic_launcher.xml (converted from original Android vector; adaptive background retained where applicable)
+- Termux:Widget: https://github.com/termux/termux-widget/blob/HEAD/app/src/main/res/drawable/ic_launcher.xml (converted from original Android vector; adaptive background retained where applicable)
+- CenturyPlay: https://github.com/g8row/centuryplay/blob/HEAD/app/src/main/res/drawable/ic_launcher_foreground.xml (converted from original Android vector; adaptive background retained where applicable)
+- PCR532: https://github.com/touzi/PCR532/blob/HEAD/android/app/src/main/res/drawable/ic_launcher_foreground.xml (converted from original Android vector; adaptive background retained where applicable)
 
 Recommended Apps cross-check (lgg/my-devices-setup): add applicable Android apps and Leaf PWA; existing entries not duplicated. WINGS V included per owner approval; Guardian privacy caveat retained. Desktop/iOS-only apps and generic developer web apps excluded. No account or purchase details copied.
