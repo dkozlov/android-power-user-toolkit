@@ -11,3 +11,18 @@ python -m http.server 8000 --directory docs
 Open http://localhost:8000. Commit both READMEs and docs/catalog.js together. No custom GitHub Actions workflow. Publishing: Settings → Pages → Deploy from a branch → master → /docs → Save. GitHub performs its built-in Pages deployment. URL: https://lgg.github.io/android-power-user-toolkit/ once enabled.
 
 The site mirrors all app table entries, including Shizuku in two categories. Upstream metadata review is not device compatibility testing. WINGS V needs a separate privacy/security review; P2 generic apps deferred; Round Sync maintenance infrequent; Syncthing-Fork uses researchxxl instead of archived nel0x.
+
+## UI and icons
+
+Apps and guides are generated from both README files. The app/guide views are addressable via #apps and #guides. Keep the two-column desktop grid (one column on phones) and expandable description behavior. Local icons are embedded in docs/icons.js; apps without a verified official asset show a deterministic initials tile. Do not fetch third-party icons on visitor devices. Third-party icons remain subject to their respective rights and are not licensed by this repository's CC BY-NC license.
+
+Icon sources:
+- Obtainium: https://github.com/ImranR98/Obtainium/blob/main/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- Shizuku: https://github.com/RikkaApps/Shizuku/blob/master/manager/src/main/res/mipmap-xhdpi/ic_launcher.png
+- LocalSend: https://github.com/localsend/localsend/blob/main/app/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- Key Mapper: https://github.com/keymapperorg/KeyMapper/blob/develop/base/src/main/res/mipmap-xhdpi/ic_launcher.png
+- OneXray: https://github.com/YuanDevTeam/OneXray/blob/main/assets/app_icon/blue.png
+- Install with Options: https://github.com/zacharee/InstallWithOptions/blob/main/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
+- Chronotif: https://github.com/lgg/chronotif/blob/main/website/public/apple-touch-icon.png
+
+Recommended Apps cross-check (lgg/my-devices-setup): add applicable Android apps and Leaf PWA; existing entries not duplicated. WINGS V remains deferred pending privacy review. Desktop/iOS-only apps and generic developer web apps excluded. No account or purchase details copied.

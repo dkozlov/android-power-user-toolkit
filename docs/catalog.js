@@ -50,6 +50,12 @@ globalThis.ANDROID_CATALOG = {
           "description": "Mirror and control Android from a desktop via USB/Wi-Fi; ADB required, no root.",
           "source": "[GitHub](https://github.com/Genymobile/scrcpy)",
           "install": "[GitHub Releases](https://github.com/Genymobile/scrcpy/releases)"
+        },
+        {
+          "name": "Chrome Remote Desktop",
+          "description": "Access your computer from Android; requires host setup and Google account.",
+          "source": "[Official site](https://remotedesktop.google.com/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=com.google.chromeremotedesktop)"
         }
       ]
     },
@@ -114,6 +120,12 @@ globalThis.ANDROID_CATALOG = {
           "description": "Independent open-source Google Play frontend; not affiliated with Google. API changes can break downloads.",
           "source": "[Official source](https://gitlab.com/AuroraOSS/AuroraStore)",
           "install": "[F-Droid](https://f-droid.org/packages/com.aurora.store/)"
+        },
+        {
+          "name": "Install with Options",
+          "description": "Advanced APK installation through Shizuku, including supported test-only and older-target options; verify APK trust.",
+          "source": "[GitHub](https://github.com/zacharee/InstallWithOptions)",
+          "install": "[GitHub Releases](https://github.com/zacharee/InstallWithOptions/releases)"
         }
       ]
     },
@@ -185,6 +197,18 @@ globalThis.ANDROID_CATALOG = {
           "description": "Inspect app components, native libraries and SDKs; companion to App Manager.",
           "source": "[GitHub](https://github.com/LibChecker/LibChecker)",
           "install": "[GitHub Releases](https://github.com/LibChecker/LibChecker/releases)"
+        },
+        {
+          "name": "Chronotif",
+          "description": "Local-first iPhone-style notification panel and lock-screen experience; review notification/accessibility permissions and device limitations.",
+          "source": "[Original](https://github.com/nagarete/chronotif) · [Fork](https://github.com/lgg/chronotif)",
+          "install": "[Project releases](https://github.com/lgg/chronotif/releases)"
+        },
+        {
+          "name": "Redmi Lock Screen",
+          "description": "Experimental iOS-style lock-screen customization for Redmi/HyperOS; owner-test prereleases, not a validated security replacement.",
+          "source": "[GitHub](https://github.com/lgg/redmi-ioslike-lock-screen)",
+          "install": "[GitHub Releases](https://github.com/lgg/redmi-ioslike-lock-screen/releases)"
         }
       ]
     },
@@ -321,6 +345,12 @@ globalThis.ANDROID_CATALOG = {
           "description": "Run Termux scripts via home-screen widgets and shortcuts; match Termux signing channel.",
           "source": "[GitHub](https://github.com/termux/termux-widget)",
           "install": "[F-Droid](https://f-droid.org/packages/com.termux.widget/)"
+        },
+        {
+          "name": "Leaf (web/PWA)",
+          "description": "Offline-capable Markdown and plain-text editor; installable web app on Android, not a native APK.",
+          "source": "[Fork](https://github.com/lgg/leaf)",
+          "install": "[Web editor](https://lgg.github.io/leaf/editor.html)"
         }
       ]
     },
@@ -404,6 +434,12 @@ globalThis.ANDROID_CATALOG = {
           "description": "Tor routing for selected apps or device traffic; local VPN mode can conflict with other VPNs.",
           "source": "[GitHub](https://github.com/guardianproject/orbot-android) · [Official source](https://orbot.app/)",
           "install": "[GitHub Releases](https://github.com/guardianproject/orbot-android/releases)"
+        },
+        {
+          "name": "OneXray",
+          "description": "Open-source Xray-core proxy client with subscriptions, routing and custom JSON configs; bring your own server/config.",
+          "source": "[GitHub](https://github.com/YuanDevTeam/OneXray)",
+          "install": "[GitHub Releases](https://github.com/YuanDevTeam/OneXray/releases)"
         },
         {
           "name": "⭐ Recommended — ByeByeDPI / ByeDPI for Android",
@@ -516,6 +552,24 @@ globalThis.ANDROID_CATALOG = {
           "description": "Streams PC audio to Android, uses an Android phone as a PC microphone, or sends Android audio to another device. Supports Wi-Fi and USB and is useful for low-latency improvised audio routing.",
           "source": "[Official site](https://audiorelay.net/)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.azefsw.audioconnect) · [Desktop downloads](https://audiorelay.net/downloads)"
+        },
+        {
+          "name": "CenturyPlay",
+          "description": "Stream Android system audio to AirPlay speakers; capture and receiver compatibility depend on device and Android version.",
+          "source": "[Original](https://github.com/g8row/centuryplay) · [Fork](https://github.com/lgg/centuryplay)",
+          "install": "[Project / releases](https://github.com/g8row/centuryplay/releases)"
+        },
+        {
+          "name": "Cider",
+          "description": "Commercial alternative Apple Music client; Android beta access may require a purchase/account. Legacy v1 source is not current Android code.",
+          "source": "[Official site](https://cider.sh/)",
+          "install": "[Android download](https://cider.sh/downloads/android)"
+        },
+        {
+          "name": "VLC",
+          "description": "Open-source media player for local media and network streams, including unusual formats; Android and Android TV.",
+          "source": "[Official site](https://www.videolan.org/vlc/download-android.html)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=org.videolan.vlc) · [Official APK](https://download.videolan.org/pub/videolan/vlc-android/last/)"
         }
       ]
     },
@@ -600,6 +654,29 @@ globalThis.ANDROID_CATALOG = {
           "install": "[Google Play](https://play.google.com/store/apps/details?id=org.lichess.mobileV2)"
         }
       ]
+    },
+    {
+      "name": "Browsers",
+      "items": [
+        {
+          "name": "Google Chrome",
+          "description": "Chromium browser with cross-device sync; desktop extensions are not available in standard Chrome for Android.",
+          "source": "[Official site](https://www.google.com/chrome/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=com.android.chrome)"
+        },
+        {
+          "name": "Firefox",
+          "description": "Open-source browser with Android-compatible extensions, privacy controls and sync.",
+          "source": "[Official site](https://www.mozilla.org/firefox/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=org.mozilla.firefox)"
+        },
+        {
+          "name": "Comet",
+          "description": "AI-assisted browser with built-in ad blocking; cloud assistant features may process browsing data. Review permissions.",
+          "source": "[Official site](https://www.perplexity.ai/comet)",
+          "install": "[Android download](https://www.perplexity.ai/comet)"
+        }
+      ]
     }
   ],
   "ru": [
@@ -653,6 +730,12 @@ globalThis.ANDROID_CATALOG = {
           "description": "Управление Android с ПК через USB/Wi-Fi; требуется ADB, без root.",
           "source": "[GitHub](https://github.com/Genymobile/scrcpy)",
           "install": "[GitHub Releases](https://github.com/Genymobile/scrcpy/releases)"
+        },
+        {
+          "name": "Chrome Remote Desktop",
+          "description": "Удалённый доступ к компьютеру с Android; нужны настройка хоста и аккаунт Google.",
+          "source": "[Официальный сайт](https://remotedesktop.google.com/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=com.google.chromeremotedesktop)"
         }
       ]
     },
@@ -717,6 +800,12 @@ globalThis.ANDROID_CATALOG = {
           "description": "Независимый открытый клиент Google Play; не связан с Google. Изменения API могут нарушать загрузки.",
           "source": "[Официальный источник](https://gitlab.com/AuroraOSS/AuroraStore)",
           "install": "[F-Droid](https://f-droid.org/packages/com.aurora.store/)"
+        },
+        {
+          "name": "Install with Options",
+          "description": "Расширенная установка APK через Shizuku, включая поддерживаемые test-only и старые target SDK; проверяйте источник APK.",
+          "source": "[GitHub](https://github.com/zacharee/InstallWithOptions)",
+          "install": "[GitHub Releases](https://github.com/zacharee/InstallWithOptions/releases)"
         }
       ]
     },
@@ -788,6 +877,18 @@ globalThis.ANDROID_CATALOG = {
           "description": "Просмотр компонентов, нативных библиотек и SDK приложений; дополнение к App Manager.",
           "source": "[GitHub](https://github.com/LibChecker/LibChecker)",
           "install": "[GitHub Releases](https://github.com/LibChecker/LibChecker/releases)"
+        },
+        {
+          "name": "Chronotif",
+          "description": "Локальная панель уведомлений и экран блокировки в стиле iPhone; проверьте разрешения и ограничения устройства.",
+          "source": "[Оригинал](https://github.com/nagarete/chronotif) · [Форк](https://github.com/lgg/chronotif)",
+          "install": "[Релизы проекта](https://github.com/lgg/chronotif/releases)"
+        },
+        {
+          "name": "Redmi Lock Screen",
+          "description": "Экспериментальная кастомизация экрана блокировки Redmi/HyperOS в стиле iOS; тестовые пререлизы, не замена системной защиты.",
+          "source": "[GitHub](https://github.com/lgg/redmi-ioslike-lock-screen)",
+          "install": "[GitHub Releases](https://github.com/lgg/redmi-ioslike-lock-screen/releases)"
         }
       ]
     },
@@ -924,6 +1025,12 @@ globalThis.ANDROID_CATALOG = {
           "description": "Запуск скриптов Termux с виджетов и ярлыков; используйте совместимый канал подписи.",
           "source": "[GitHub](https://github.com/termux/termux-widget)",
           "install": "[F-Droid](https://f-droid.org/packages/com.termux.widget/)"
+        },
+        {
+          "name": "Leaf (web/PWA)",
+          "description": "Офлайн-редактор Markdown и текста; устанавливаемое веб-приложение на Android, не нативный APK.",
+          "source": "[Форк](https://github.com/lgg/leaf)",
+          "install": "[Веб-редактор](https://lgg.github.io/leaf/editor.html)"
         }
       ]
     },
@@ -1007,6 +1114,12 @@ globalThis.ANDROID_CATALOG = {
           "description": "Маршрутизация через Tor для приложений или устройства; VPN-режим конфликтует с другими VPN.",
           "source": "[GitHub](https://github.com/guardianproject/orbot-android) · [Официальный источник](https://orbot.app/)",
           "install": "[GitHub Releases](https://github.com/guardianproject/orbot-android/releases)"
+        },
+        {
+          "name": "OneXray",
+          "description": "Открытый Xray-клиент с подписками, маршрутизацией и JSON-конфигами; нужен собственный сервер/конфиг.",
+          "source": "[GitHub](https://github.com/YuanDevTeam/OneXray)",
+          "install": "[GitHub Releases](https://github.com/YuanDevTeam/OneXray/releases)"
         },
         {
           "name": "⭐ Рекомендуем — ByeByeDPI / ByeDPI for Android",
@@ -1119,6 +1232,24 @@ globalThis.ANDROID_CATALOG = {
           "description": "Передаёт звук ПК на Android, позволяет использовать Android-телефон как микрофон для ПК или отправлять Android-аудио на другое устройство. Работает по Wi-Fi и USB и удобен для самодельной low-latency аудиомаршрутизации.",
           "source": "[Официальный сайт](https://audiorelay.net/)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.azefsw.audioconnect) · [Desktop downloads](https://audiorelay.net/downloads)"
+        },
+        {
+          "name": "CenturyPlay",
+          "description": "Передача системного звука Android на AirPlay-колонки; захват и совместимость зависят от устройства и версии Android.",
+          "source": "[Оригинал](https://github.com/g8row/centuryplay) · [Форк](https://github.com/lgg/centuryplay)",
+          "install": "[Проект / релизы](https://github.com/g8row/centuryplay/releases)"
+        },
+        {
+          "name": "Cider",
+          "description": "Коммерческий альтернативный клиент Apple Music; для Android-беты может требоваться покупка/аккаунт. Исходники v1 не относятся к текущему Android-клиенту.",
+          "source": "[Официальный сайт](https://cider.sh/)",
+          "install": "[Скачать для Android](https://cider.sh/downloads/android)"
+        },
+        {
+          "name": "VLC",
+          "description": "Открытый медиаплеер для локальных файлов и сетевых потоков, включая редкие форматы; Android и Android TV.",
+          "source": "[Официальный сайт](https://www.videolan.org/vlc/download-android.html)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=org.videolan.vlc) · [Официальный APK](https://download.videolan.org/pub/videolan/vlc-android/last/)"
         }
       ]
     },
@@ -1203,6 +1334,45 @@ globalThis.ANDROID_CATALOG = {
           "install": "[Google Play](https://play.google.com/store/apps/details?id=org.lichess.mobileV2)"
         }
       ]
+    },
+    {
+      "name": "Браузеры",
+      "items": [
+        {
+          "name": "Google Chrome",
+          "description": "Браузер Chromium с синхронизацией; десктопные расширения в стандартном Chrome для Android недоступны.",
+          "source": "[Официальный сайт](https://www.google.com/chrome/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=com.android.chrome)"
+        },
+        {
+          "name": "Firefox",
+          "description": "Открытый браузер с поддерживаемыми на Android расширениями, настройками приватности и синхронизацией.",
+          "source": "[Официальный сайт](https://www.mozilla.org/firefox/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=org.mozilla.firefox)"
+        },
+        {
+          "name": "Comet",
+          "description": "Браузер с ИИ-помощником и блокировкой рекламы; облачные функции могут обрабатывать данные просмотра. Проверьте разрешения.",
+          "source": "[Официальный сайт](https://www.perplexity.ai/comet)",
+          "install": "[Скачать для Android](https://www.perplexity.ai/comet)"
+        }
+      ]
     }
-  ]
+  ],
+  "guides": {
+    "en": [
+      {
+        "name": "Use another Android device as a real wireless secondary display",
+        "path": "guides/android-wireless-secondary-display.md",
+        "description": "Creates an independent Android virtual display, streams it to another phone/tablet with touch input, and can keep working alongside vendor desktop/PC modes. Includes the Lenovo PC Mode workaround and the Shizuku/MediaTek issue we hit in testing."
+      }
+    ],
+    "ru": [
+      {
+        "name": "Использовать другое Android-устройство как настоящий беспроводной второй экран",
+        "path": "guides/android-wireless-secondary-display-ru.md",
+        "description": "Создаёт независимый Android virtual display, стримит его на другой телефон/планшет с тач-управлением и может работать одновременно с фирменными desktop/PC mode. Включает найденный workaround для Lenovo PC Mode и проблему Shizuku/MediaTek, с которой мы столкнулись."
+      }
+    ]
+  }
 };

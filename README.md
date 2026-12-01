@@ -53,6 +53,7 @@ This repository contains both:
 | **MagicDesk** | Android workstation and multi-display manager. Crucially, it can **move already-running Android tasks between displays**, which can work around vendor desktop modes that intercept ordinary app launches. | [GitHub](https://github.com/mekhontsev/magicdesk) | [GitHub Releases](https://github.com/mekhontsev/magicdesk/releases/latest) |
 | **Shizuku** | Gives supported apps access to privileged Android system APIs through ADB/root without granting the apps full root. Required for the full feature set of several tools in this repository. | [GitHub](https://github.com/RikkaApps/Shizuku) · [Official docs](https://shizuku.rikka.app/) | [Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) · [GitHub Releases](https://github.com/RikkaApps/Shizuku/releases) |
 | **scrcpy** | Mirror and control Android from a desktop via USB/Wi-Fi; ADB required, no root. | [GitHub](https://github.com/Genymobile/scrcpy) | [GitHub Releases](https://github.com/Genymobile/scrcpy/releases) |
+| **Chrome Remote Desktop** | Access your computer from Android; requires host setup and Google account. | [Official site](https://remotedesktop.google.com/) | [Google Play](https://play.google.com/store/apps/details?id=com.google.chromeremotedesktop) |
 
 See the [full Android-to-Android wireless secondary display guide](guides/android-wireless-secondary-display.md).
 
@@ -74,6 +75,7 @@ See the [full Android-to-Android wireless secondary display guide](guides/androi
 | **App Manager** | Deep package/app inspection and management: components, permissions, trackers, manifests, APK/APKS/APKM/XAPK install, backups, debloating, logcat and many ADB/root-assisted operations. | [GitHub](https://github.com/MuntashirAkon/AppManager) · [Docs](https://muntashirakon.github.io/AppManager/) | [F-Droid](https://f-droid.org/packages/io.github.muntashirakon.AppManager/) · [GitHub Releases](https://github.com/MuntashirAkon/AppManager/releases) |
 | **Obtainium** | Install and update APKs from upstream releases; optional Shizuku integration. Verify source and signing continuity. | [GitHub](https://github.com/ImranR98/Obtainium) · [Official source](https://obtainium.imranr.dev/) | [GitHub Releases](https://github.com/ImranR98/Obtainium/releases) |
 | **Aurora Store** | Independent open-source Google Play frontend; not affiliated with Google. API changes can break downloads. | [Official source](https://gitlab.com/AuroraOSS/AuroraStore) | [F-Droid](https://f-droid.org/packages/com.aurora.store/) |
+| **Install with Options** | Advanced APK installation through Shizuku, including supported test-only and older-target options; verify APK trust. | [GitHub](https://github.com/zacharee/InstallWithOptions) | [GitHub Releases](https://github.com/zacharee/InstallWithOptions/releases) |
 
 ## System settings & power-user access
 
@@ -90,6 +92,8 @@ See the [full Android-to-Android wireless secondary display guide](guides/androi
 | **Hail** | Freeze or disable apps using supported Shizuku/root/device-owner modes. May stop notifications. | [GitHub](https://github.com/aistra0528/Hail) | [GitHub Releases](https://github.com/aistra0528/Hail/releases) |
 | **Neo Backup** | Root-based app/data backup and restore. Verify backups and compatibility before restoring. | [GitHub](https://github.com/NeoApplications/Neo-Backup) | [GitHub Releases](https://github.com/NeoApplications/Neo-Backup/releases) |
 | **LibChecker** | Inspect app components, native libraries and SDKs; companion to App Manager. | [GitHub](https://github.com/LibChecker/LibChecker) | [GitHub Releases](https://github.com/LibChecker/LibChecker/releases) |
+| **Chronotif** | Local-first iPhone-style notification panel and lock-screen experience; review notification/accessibility permissions and device limitations. | [Original](https://github.com/nagarete/chronotif) · [Fork](https://github.com/lgg/chronotif) | [Project releases](https://github.com/lgg/chronotif/releases) |
+| **Redmi Lock Screen** | Experimental iOS-style lock-screen customization for Redmi/HyperOS; owner-test prereleases, not a validated security replacement. | [GitHub](https://github.com/lgg/redmi-ioslike-lock-screen) | [GitHub Releases](https://github.com/lgg/redmi-ioslike-lock-screen/releases) |
 
 ## Keyboard, input & remapping
 
@@ -121,6 +125,7 @@ See the [full Android-to-Android wireless secondary display guide](guides/androi
 | **LADB** | Local ADB shell via Wireless Debugging on Android 11+; OEM compatibility varies. | [GitHub](https://github.com/tytydraco/LADB) | [Google Play](https://play.google.com/store/apps/details?id=com.draco.ladb) |
 | **Termux:API** | Expose Android features to Termux scripts via companion app and termux-api package; match signing channels. | [GitHub](https://github.com/termux/termux-api) | [F-Droid](https://f-droid.org/packages/com.termux.api/) |
 | **Termux:Widget** | Run Termux scripts via home-screen widgets and shortcuts; match Termux signing channel. | [GitHub](https://github.com/termux/termux-widget) | [F-Droid](https://f-droid.org/packages/com.termux.widget/) |
+| **Leaf (web/PWA)** | Offline-capable Markdown and plain-text editor; installable web app on Android, not a native APK. | [Fork](https://github.com/lgg/leaf) | [Web editor](https://lgg.github.io/leaf/editor.html) |
 
 > **Termius vs Termux Launcher:** Termius is primarily a remote-server client; Termux Launcher gives you a local Termux/Linux environment plus native panes/layouts. For SSH-only server administration, Termius is simpler; for local CLI tools and a desktop-like multi-pane terminal on Android, Termux Launcher is the more relevant experiment.
 
@@ -150,6 +155,7 @@ See the [full Android-to-Android wireless secondary display guide](guides/androi
 | **WG Tunnel** | WireGuard/AmneziaWG client with per-app routing and automatic tunnel controls; occupies VPN slot. | [GitHub](https://github.com/wgtunnel/android) · [Official source](https://wgtunnel.com/) | [GitHub Releases](https://github.com/wgtunnel/android/releases) |
 | **WireGuard (official)** | Reference WireGuard client; bring your own tunnel configuration. | [GitHub](https://github.com/WireGuard/wireguard-android) · [Official source](https://git.zx2c4.com/wireguard-android/) | [Google Play](https://play.google.com/store/apps/details?id=com.wireguard.android) |
 | **Orbot** | Tor routing for selected apps or device traffic; local VPN mode can conflict with other VPNs. | [GitHub](https://github.com/guardianproject/orbot-android) · [Official source](https://orbot.app/) | [GitHub Releases](https://github.com/guardianproject/orbot-android/releases) |
+| **OneXray** | Open-source Xray-core proxy client with subscriptions, routing and custom JSON configs; bring your own server/config. | [GitHub](https://github.com/YuanDevTeam/OneXray) | [GitHub Releases](https://github.com/YuanDevTeam/OneXray/releases) |
 
 ### Local DPI / censorship bypass
 
@@ -198,6 +204,9 @@ Android Auto behavior for sideloaded/non-standard apps is **version-sensitive**.
 | **AirMusic Pro** | Full paid version of AirMusic. Streams audio from almost any Android app to AirPlay/AirPlay 2, Sonos, Chromecast, DLNA, HEOS, Roku, Fire TV and other receivers over the local network. It is a **one-time purchase**, with no AirMusic account or subscription required. The Android app itself is not published as open source; an official Magisk module exists for optional root-based audio capture. | [Official site](https://www.airmusic.app/) · [official Magisk module](https://github.com/Magisk-Modules-Repo/airmusic) | [Google Play — Pro](https://play.google.com/store/apps/details?id=app.airmusic.pro) |
 | **AirMusic Trial** | Free trial for checking whether AirMusic works with your exact Android apps, phone and receivers **before buying Pro**. It has the same basic streaming purpose, but after 10 minutes of playback it adds test signals; restarting AirMusic starts another 10-minute test period. | [Official site](https://www.airmusic.app/) | [Google Play — Trial](https://play.google.com/store/apps/details?id=app.airmusic.trial) |
 | **AudioRelay** | Streams PC audio to Android, uses an Android phone as a PC microphone, or sends Android audio to another device. Supports Wi-Fi and USB and is useful for low-latency improvised audio routing. | [Official site](https://audiorelay.net/) | [Google Play](https://play.google.com/store/apps/details?id=com.azefsw.audioconnect) · [Desktop downloads](https://audiorelay.net/downloads) |
+| **CenturyPlay** | Stream Android system audio to AirPlay speakers; capture and receiver compatibility depend on device and Android version. | [Original](https://github.com/g8row/centuryplay) · [Fork](https://github.com/lgg/centuryplay) | [Project / releases](https://github.com/g8row/centuryplay/releases) |
+| **Cider** | Commercial alternative Apple Music client; Android beta access may require a purchase/account. Legacy v1 source is not current Android code. | [Official site](https://cider.sh/) | [Android download](https://cider.sh/downloads/android) |
+| **VLC** | Open-source media player for local media and network streams, including unusual formats; Android and Android TV. | [Official site](https://www.videolan.org/vlc/download-android.html) | [Google Play](https://play.google.com/store/apps/details?id=org.videolan.vlc) · [Official APK](https://download.videolan.org/pub/videolan/vlc-android/last/) |
 
 ## NFC & RFID
 
@@ -224,6 +233,14 @@ Only use RFID/NFC read/write tools on cards, tags and systems you own or are exp
 | Tool | What it is useful for | Source / official site | Install |
 | --- | --- | --- | --- |
 | **Lichess** | Fully free/libre open-source chess platform with online play, puzzles, analysis, studies, tournaments and Stockfish. A strong no-subscription alternative for people who do not need Chess.com's paid ecosystem. | [GitHub](https://github.com/lichess-org/mobile) · [Official site](https://lichess.org/) | [Google Play](https://play.google.com/store/apps/details?id=org.lichess.mobileV2) |
+
+## Browsers
+
+| Tool | What it is useful for | Source / official site | Install |
+| --- | --- | --- | --- |
+| **Google Chrome** | Chromium browser with cross-device sync; desktop extensions are not available in standard Chrome for Android. | [Official site](https://www.google.com/chrome/) | [Google Play](https://play.google.com/store/apps/details?id=com.android.chrome) |
+| **Firefox** | Open-source browser with Android-compatible extensions, privacy controls and sync. | [Official site](https://www.mozilla.org/firefox/) | [Google Play](https://play.google.com/store/apps/details?id=org.mozilla.firefox) |
+| **Comet** | AI-assisted browser with built-in ad blocking; cloud assistant features may process browsing data. Review permissions. | [Official site](https://www.perplexity.ai/comet) | [Android download](https://www.perplexity.ai/comet) |
 
 ## Community knowledge bases
 

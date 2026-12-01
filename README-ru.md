@@ -53,6 +53,7 @@
 | **MagicDesk** | Android workstation и multi-display manager. Ключевая возможность — **перенос уже запущенных Android tasks между дисплеями**, что позволяет обходить ограничения фирменных desktop mode, перехватывающих обычный запуск приложений. | [GitHub](https://github.com/mekhontsev/magicdesk) | [GitHub Releases](https://github.com/mekhontsev/magicdesk/releases/latest) |
 | **Shizuku** | Даёт совместимым приложениям доступ к привилегированным Android API через ADB/root без необходимости давать каждому приложению полноценный root. Нужен для полного функционала нескольких инструментов из этой подборки. | [GitHub](https://github.com/RikkaApps/Shizuku) · [Официальная документация](https://shizuku.rikka.app/) | [Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) · [GitHub Releases](https://github.com/RikkaApps/Shizuku/releases) |
 | **scrcpy** | Управление Android с ПК через USB/Wi-Fi; требуется ADB, без root. | [GitHub](https://github.com/Genymobile/scrcpy) | [GitHub Releases](https://github.com/Genymobile/scrcpy/releases) |
+| **Chrome Remote Desktop** | Удалённый доступ к компьютеру с Android; нужны настройка хоста и аккаунт Google. | [Официальный сайт](https://remotedesktop.google.com/) | [Google Play](https://play.google.com/store/apps/details?id=com.google.chromeremotedesktop) |
 
 Полный гайд: [Android → Android беспроводной второй экран](guides/android-wireless-secondary-display-ru.md).
 
@@ -74,6 +75,7 @@
 | **App Manager** | Очень мощный менеджер приложений: components, permissions, trackers, manifest, установка APK/APKS/APKM/XAPK, backup, debloat, logcat и множество ADB/root-assisted операций. | [GitHub](https://github.com/MuntashirAkon/AppManager) · [Документация](https://muntashirakon.github.io/AppManager/) | [F-Droid](https://f-droid.org/packages/io.github.muntashirakon.AppManager/) · [GitHub Releases](https://github.com/MuntashirAkon/AppManager/releases) |
 | **Obtainium** | Установка и обновление APK из релизов разработчиков; опционально Shizuku. Проверяйте источник и подпись. | [GitHub](https://github.com/ImranR98/Obtainium) · [Официальный источник](https://obtainium.imranr.dev/) | [GitHub Releases](https://github.com/ImranR98/Obtainium/releases) |
 | **Aurora Store** | Независимый открытый клиент Google Play; не связан с Google. Изменения API могут нарушать загрузки. | [Официальный источник](https://gitlab.com/AuroraOSS/AuroraStore) | [F-Droid](https://f-droid.org/packages/com.aurora.store/) |
+| **Install with Options** | Расширенная установка APK через Shizuku, включая поддерживаемые test-only и старые target SDK; проверяйте источник APK. | [GitHub](https://github.com/zacharee/InstallWithOptions) | [GitHub Releases](https://github.com/zacharee/InstallWithOptions/releases) |
 
 ## Системные настройки и power-user доступ
 
@@ -90,6 +92,8 @@
 | **Hail** | Заморозка приложений через Shizuku/root/device-owner. Может отключать уведомления. | [GitHub](https://github.com/aistra0528/Hail) | [GitHub Releases](https://github.com/aistra0528/Hail/releases) |
 | **Neo Backup** | Резервное копирование приложений и данных с root. Проверяйте копии и совместимость перед восстановлением. | [GitHub](https://github.com/NeoApplications/Neo-Backup) | [GitHub Releases](https://github.com/NeoApplications/Neo-Backup/releases) |
 | **LibChecker** | Просмотр компонентов, нативных библиотек и SDK приложений; дополнение к App Manager. | [GitHub](https://github.com/LibChecker/LibChecker) | [GitHub Releases](https://github.com/LibChecker/LibChecker/releases) |
+| **Chronotif** | Локальная панель уведомлений и экран блокировки в стиле iPhone; проверьте разрешения и ограничения устройства. | [Оригинал](https://github.com/nagarete/chronotif) · [Форк](https://github.com/lgg/chronotif) | [Релизы проекта](https://github.com/lgg/chronotif/releases) |
+| **Redmi Lock Screen** | Экспериментальная кастомизация экрана блокировки Redmi/HyperOS в стиле iOS; тестовые пререлизы, не замена системной защиты. | [GitHub](https://github.com/lgg/redmi-ioslike-lock-screen) | [GitHub Releases](https://github.com/lgg/redmi-ioslike-lock-screen/releases) |
 
 ## Клавиатуры, ввод и remapping
 
@@ -121,6 +125,7 @@
 | **LADB** | Локальный ADB shell через Wireless Debugging на Android 11+; совместимость зависит от прошивки. | [GitHub](https://github.com/tytydraco/LADB) | [Google Play](https://play.google.com/store/apps/details?id=com.draco.ladb) |
 | **Termux:API** | Доступ к функциям Android из скриптов Termux через приложение и пакет termux-api; используйте совместимые каналы подписи. | [GitHub](https://github.com/termux/termux-api) | [F-Droid](https://f-droid.org/packages/com.termux.api/) |
 | **Termux:Widget** | Запуск скриптов Termux с виджетов и ярлыков; используйте совместимый канал подписи. | [GitHub](https://github.com/termux/termux-widget) | [F-Droid](https://f-droid.org/packages/com.termux.widget/) |
+| **Leaf (web/PWA)** | Офлайн-редактор Markdown и текста; устанавливаемое веб-приложение на Android, не нативный APK. | [Форк](https://github.com/lgg/leaf) | [Веб-редактор](https://lgg.github.io/leaf/editor.html) |
 
 > **Termius vs Termux Launcher:** Termius — прежде всего клиент для удалённых серверов; Termux Launcher даёт локальное Termux/Linux-окружение плюс нативные panes/layouts. Для чистого SSH-администрирования проще Termius; для локальных CLI-инструментов и desktop-like multi-pane терминала на Android интереснее Termux Launcher.
 
@@ -150,6 +155,7 @@
 | **WG Tunnel** | Клиент WireGuard/AmneziaWG с маршрутизацией по приложениям и автоматическим управлением; занимает VPN-слот. | [GitHub](https://github.com/wgtunnel/android) · [Официальный источник](https://wgtunnel.com/) | [GitHub Releases](https://github.com/wgtunnel/android/releases) |
 | **WireGuard (official)** | Официальный клиент WireGuard; нужен собственный конфиг туннеля. | [GitHub](https://github.com/WireGuard/wireguard-android) · [Официальный источник](https://git.zx2c4.com/wireguard-android/) | [Google Play](https://play.google.com/store/apps/details?id=com.wireguard.android) |
 | **Orbot** | Маршрутизация через Tor для приложений или устройства; VPN-режим конфликтует с другими VPN. | [GitHub](https://github.com/guardianproject/orbot-android) · [Официальный источник](https://orbot.app/) | [GitHub Releases](https://github.com/guardianproject/orbot-android/releases) |
+| **OneXray** | Открытый Xray-клиент с подписками, маршрутизацией и JSON-конфигами; нужен собственный сервер/конфиг. | [GitHub](https://github.com/YuanDevTeam/OneXray) | [GitHub Releases](https://github.com/YuanDevTeam/OneXray/releases) |
 
 ### Локальный обход DPI / блокировок
 
@@ -198,6 +204,9 @@
 | **AirMusic Pro** | Полная платная версия AirMusic. Передаёт звук почти из любого Android-приложения на AirPlay/AirPlay 2, Sonos, Chromecast, DLNA, HEOS, Roku, Fire TV и другие receivers по локальной сети. Это **разовая покупка**, без отдельного аккаунта AirMusic и без подписки. Само Android-приложение не публикуется как open source; отдельно есть официальный Magisk-модуль для опционального root-захвата аудио. | [Официальный сайт](https://www.airmusic.app/) · [официальный Magisk-модуль](https://github.com/Magisk-Modules-Repo/airmusic) | [Google Play — Pro](https://play.google.com/store/apps/details?id=app.airmusic.pro) |
 | **AirMusic Trial** | Бесплатная trial-версия, чтобы **до покупки Pro** проверить совместимость AirMusic с конкретным телефоном, приложениями и колонками/ресиверами. По назначению это тот же стриминг, но после 10 минут воспроизведения в звук добавляются тестовые сигналы; после перезапуска AirMusic начинается новый 10-минутный тестовый период. | [Официальный сайт](https://www.airmusic.app/) | [Google Play — Trial](https://play.google.com/store/apps/details?id=app.airmusic.trial) |
 | **AudioRelay** | Передаёт звук ПК на Android, позволяет использовать Android-телефон как микрофон для ПК или отправлять Android-аудио на другое устройство. Работает по Wi-Fi и USB и удобен для самодельной low-latency аудиомаршрутизации. | [Официальный сайт](https://audiorelay.net/) | [Google Play](https://play.google.com/store/apps/details?id=com.azefsw.audioconnect) · [Desktop downloads](https://audiorelay.net/downloads) |
+| **CenturyPlay** | Передача системного звука Android на AirPlay-колонки; захват и совместимость зависят от устройства и версии Android. | [Оригинал](https://github.com/g8row/centuryplay) · [Форк](https://github.com/lgg/centuryplay) | [Проект / релизы](https://github.com/g8row/centuryplay/releases) |
+| **Cider** | Коммерческий альтернативный клиент Apple Music; для Android-беты может требоваться покупка/аккаунт. Исходники v1 не относятся к текущему Android-клиенту. | [Официальный сайт](https://cider.sh/) | [Скачать для Android](https://cider.sh/downloads/android) |
+| **VLC** | Открытый медиаплеер для локальных файлов и сетевых потоков, включая редкие форматы; Android и Android TV. | [Официальный сайт](https://www.videolan.org/vlc/download-android.html) | [Google Play](https://play.google.com/store/apps/details?id=org.videolan.vlc) · [Официальный APK](https://download.videolan.org/pub/videolan/vlc-android/last/) |
 
 ## NFC и RFID
 
@@ -224,6 +233,14 @@
 | Инструмент | Для чего нужен | Исходники / официальный сайт | Установка |
 | --- | --- | --- | --- |
 | **Lichess** | Полностью бесплатная/libre open-source шахматная платформа: онлайн-игры, puzzles, анализ, studies, турниры и Stockfish. Сильная альтернатива без подписки для тех, кому не нужна платная экосистема Chess.com. | [GitHub](https://github.com/lichess-org/mobile) · [Официальный сайт](https://lichess.org/) | [Google Play](https://play.google.com/store/apps/details?id=org.lichess.mobileV2) |
+
+## Браузеры
+
+| Инструмент | Для чего нужен | Исходники / официальный сайт | Установка |
+| --- | --- | --- | --- |
+| **Google Chrome** | Браузер Chromium с синхронизацией; десктопные расширения в стандартном Chrome для Android недоступны. | [Официальный сайт](https://www.google.com/chrome/) | [Google Play](https://play.google.com/store/apps/details?id=com.android.chrome) |
+| **Firefox** | Открытый браузер с поддерживаемыми на Android расширениями, настройками приватности и синхронизацией. | [Официальный сайт](https://www.mozilla.org/firefox/) | [Google Play](https://play.google.com/store/apps/details?id=org.mozilla.firefox) |
+| **Comet** | Браузер с ИИ-помощником и блокировкой рекламы; облачные функции могут обрабатывать данные просмотра. Проверьте разрешения. | [Официальный сайт](https://www.perplexity.ai/comet) | [Скачать для Android](https://www.perplexity.ai/comet) |
 
 ## Полезные сообщества и базы знаний
 
