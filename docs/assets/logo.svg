@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Android Power User Toolkit">
+  <rect x="10" y="10" width="180" height="180" rx="42" fill="#15392B"/>
+  <rect x="11" y="11" width="178" height="178" rx="41" fill="none" stroke="#76E4A5" stroke-opacity=".22" stroke-width="2"/>
+  <g fill="none" stroke="#76E4A5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 92a44 44 0 0 1 88 0H56ZM70 53 60 39m70 14 10-14"/>
+    <rect x="56" y="108" width="88" height="51" rx="10"/>
+    <path d="m75 125 11 9-11 9m26 0h24"/>
+  </g>
+  <g fill="#76E4A5"><circle cx="82" cy="76" r="4.5"/><circle cx="118" cy="76" r="4.5"/></g>
+</svg>

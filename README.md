@@ -1,8 +1,27 @@
 # Android Power User Toolkit
 
-[Русская версия](README-ru.md)
+<p align="center">
+  <img src="docs/assets/logo.svg" alt="Android Power User Toolkit logo" width="200"/>
+</p>
 
-A curated collection of Android tools, apps, fixes, workarounds, and practical step-by-step guides for power users.
+<p align="center">
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey" alt="License: CC BY-NC 4.0"/>
+  </a>
+  <a href="https://github.com/lgg/android-power-user-toolkit/commits/master">
+    <img src="https://img.shields.io/github/last-commit/lgg/android-power-user-toolkit" alt="Last Commit"/>
+  </a>
+  <a href="#contributing">
+    <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs Welcome"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="README-ru.md">Русская версия</a> ·
+  <a href="#guides">Guides</a>
+</p>
+
+> A curated collection of Android tools, apps, fixes, workarounds, and practical step-by-step guides for power users.
 
 > Last manually audited: **2026-10-01**
 
