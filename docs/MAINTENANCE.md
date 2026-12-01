@@ -40,5 +40,10 @@ Icon sources:
 - Round Sync: https://github.com/newhinton/Round-Sync/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
 - App Manager: https://github.com/MuntashirAkon/AppManager/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
 - Neo Backup: https://github.com/NeoApplications/Neo-Backup/blob/HEAD/src/main/res/mipmap-xhdpi/ic_launcher.png
+- Termux: https://github.com/termux/termux-app/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+- WireGuard (official): https://github.com/WireGuard/wireguard-android/blob/HEAD/ui/src/main/res/mipmap-xhdpi/ic_launcher.png
+- TrackerControl: https://github.com/TrackerControl/tracker-control-android/blob/HEAD/fastlane/metadata/android/en-US/images/icon.png
+- RKNHardering: https://github.com/xtclovver/RKNHardering/blob/HEAD/fastlane/metadata/android/en-US/images/icon.png
+- ByeByeDPI / ByeDPI for Android: https://github.com/romanvht/ByeByeDPI/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
 
 Recommended Apps cross-check (lgg/my-devices-setup): add applicable Android apps and Leaf PWA; existing entries not duplicated. WINGS V remains deferred pending privacy review. Desktop/iOS-only apps and generic developer web apps excluded. No account or purchase details copied.
