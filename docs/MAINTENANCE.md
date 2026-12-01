@@ -45,5 +45,14 @@ Icon sources:
 - TrackerControl: https://github.com/TrackerControl/tracker-control-android/blob/HEAD/fastlane/metadata/android/en-US/images/icon.png
 - RKNHardering: https://github.com/xtclovver/RKNHardering/blob/HEAD/fastlane/metadata/android/en-US/images/icon.png
 - ByeByeDPI / ByeDPI for Android: https://github.com/romanvht/ByeByeDPI/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
+- WINGS V: https://github.com/WINGS-N/WINGSV/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
+- Mirror — Screen Mirroring Manager: https://github.com/jqssun/android-display-mirror/blob/HEAD/fastlane/metadata/android/en-US/images/icon.png
+- Extend — Display Manager for Android: https://github.com/jqssun/android-display-extend/blob/HEAD/fastlane/metadata/android/en-US/images/icon.png
+- KDE Connect: https://github.com/KDE/kdeconnect-android/blob/HEAD/src/main/res/mipmap-xhdpi/ic_launcher.png
+- Shelter: https://github.com/PeterCxy/Shelter/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher_egg.png
+- Pastiera: https://github.com/palsoftware/pastiera/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
+- Plektra: https://github.com/pkb-rocks/plektra/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
+- TypeQ25: https://github.com/sriharshaKanukuntla/TypeQ25/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.webp
+- KeymapKit: https://github.com/mahmutaunal/KeymapKit/blob/HEAD/app/src/main/res/mipmap-xhdpi/ic_launcher.png
 
 Recommended Apps cross-check (lgg/my-devices-setup): add applicable Android apps and Leaf PWA; existing entries not duplicated. WINGS V included per owner approval; Guardian privacy caveat retained. Desktop/iOS-only apps and generic developer web apps excluded. No account or purchase details copied.
