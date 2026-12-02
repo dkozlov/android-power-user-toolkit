@@ -120,3 +120,8 @@ The remaining cards retain initials until an authentic icon can be copied locall
 - MTools BLE: https://play.google.com/store/apps/details?id=com.mtoolstec.mtoolsLite&hl=en (store icon: https://play-lh.googleusercontent.com/2Tef_3OVhmSNnxzllvnhZfL8LVpOOx_iu8rVMa0sUjIUrL-K3fCpu__wkBNAz2_-P9bii887CWDiTvot75qmew=w240-h480-rw)
 - Google Chrome: https://play.google.com/store/apps/details?id=com.android.chrome&hl=en (store icon: https://play-lh.googleusercontent.com/gbkzfC3R1fXcGR4Uag1uRSN_123Tpo_KxhVZFLFCatmthFuO1bzPczUomFtxI42YYEQMJeAaZuIFVrTF58gZYg=w240-h480-rw)
 - Comet: https://play.google.com/store/apps/details?id=ai.perplexity.comet&hl=en (store icon: https://play-lh.googleusercontent.com/BlNHkzKeSb6wdZGKOHs6AUlnc5D3B9eRWdv31cw8vhaQtRlDC9Oyr5D9vh1_qntBlRIIa-jryhKXvt-f5N7M9x4=w240-h480-rw)
+
+
+### Catalog artwork follow-up
+- Cider: maintainer-supplied WebP artwork, resized from 512×512 to 64×64 for catalog use; not independently verified against current Android release.
+- YT Auto: https://github.com/begati/yt-auto/blob/master/app/src/main/res/drawable/ic_launcher_foreground.xml and https://github.com/begati/yt-auto/blob/master/app/src/main/res/drawable/ic_launcher_background.xml (converted adaptive vector to SVG).

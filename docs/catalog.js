@@ -507,10 +507,10 @@ globalThis.ANDROID_CATALOG = {
           "install": "[Legacy GitHub Releases](https://github.com/croccio/Android-Auto-Store/releases)"
         },
         {
-          "name": "CarTube",
-          "description": "Community YouTube-for-Android-Auto project intended for rootless setups. The public project is marked alpha and should be treated as highly Android-Auto-version-sensitive. **Video should only be used while safely parked.**",
-          "source": "[GitHub](https://github.com/Raperowy/CarTube)",
-          "install": "[Project repository](https://github.com/Raperowy/CarTube)"
+          "name": "YT Auto",
+          "description": "Open-source YouTube client for Android Auto with phone remote, history, subscriptions and playback settings. Android 10+. Compatibility depends on Android Auto version. Watch video only while safely parked.",
+          "source": "[GitHub](https://github.com/begati/yt-auto)",
+          "install": "[GitHub Releases](https://github.com/begati/yt-auto/releases/latest)"
         }
       ]
     },
@@ -1187,10 +1187,10 @@ globalThis.ANDROID_CATALOG = {
           "install": "[Legacy GitHub Releases](https://github.com/croccio/Android-Auto-Store/releases)"
         },
         {
-          "name": "CarTube",
-          "description": "Community-проект YouTube для Android Auto без root. Публичный проект помечен как alpha и сильно зависит от версии Android Auto. **Видео используйте только когда автомобиль безопасно припаркован.**",
-          "source": "[GitHub](https://github.com/Raperowy/CarTube)",
-          "install": "[Репозиторий проекта](https://github.com/Raperowy/CarTube)"
+          "name": "YT Auto",
+          "description": "Открытый клиент YouTube для Android Auto с управлением с телефона, историей, подписками и настройками воспроизведения. Android 10+. Совместимость зависит от версии Android Auto. Видео — только на безопасной стоянке.",
+          "source": "[GitHub](https://github.com/begati/yt-auto)",
+          "install": "[GitHub Releases](https://github.com/begati/yt-auto/releases/latest)"
         }
       ]
     },
