@@ -82,5 +82,10 @@ Icon sources:
 - Termux:Widget: https://github.com/termux/termux-widget/blob/HEAD/app/src/main/res/drawable/ic_launcher.xml (converted from original Android vector; adaptive background retained where applicable)
 - CenturyPlay: https://github.com/g8row/centuryplay/blob/HEAD/app/src/main/res/drawable/ic_launcher_foreground.xml (converted from original Android vector; adaptive background retained where applicable)
 - PCR532: https://github.com/touzi/PCR532/blob/HEAD/android/app/src/main/res/drawable/ic_launcher_foreground.xml (converted from original Android vector; adaptive background retained where applicable)
+- Fermata Auto / Fermata Media Player: https://github.com/AndreyPavlenko/Fermata/blob/HEAD/fermata/src/main/res/drawable-anydpi-v24/fermata_l.xml + https://github.com/AndreyPavlenko/Fermata/blob/HEAD/fermata/src/main/res/drawable/fermata_bg.xml (original foreground and gradient converted to SVG)
 
 Recommended Apps cross-check (lgg/my-devices-setup): add applicable Android apps and Leaf PWA; existing entries not duplicated. WINGS V included per owner approval; Guardian privacy caveat retained. Desktop/iOS-only apps and generic developer web apps excluded. No account or purchase details copied.
+
+## Missing icon maintenance
+
+The remaining cards retain initials until an authentic icon can be copied locally. `node scripts/import-store-icons.mjs` lists official Google Play/F-Droid sources; `node scripts/import-store-icons.mjs --apply` attempts an offline-site maintenance import (requires network access in the maintainer's environment). Optionally add `--only=App name`. Review the images and rights before committing; the script does not add external runtime requests. It was added because store pages can be inspected but image bytes could not be downloaded in the current connector environment. The importer has not been live-network tested. No CI.
