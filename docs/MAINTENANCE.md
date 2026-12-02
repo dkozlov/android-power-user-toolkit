@@ -125,3 +125,10 @@ The remaining cards retain initials until an authentic icon can be copied locall
 ### Catalog artwork follow-up
 - Cider: maintainer-supplied WebP artwork, resized from 512×512 to 64×64 for catalog use; not independently verified against current Android release.
 - YT Auto: https://github.com/begati/yt-auto/blob/master/app/src/main/res/drawable/ic_launcher_foreground.xml and https://github.com/begati/yt-auto/blob/master/app/src/main/res/drawable/ic_launcher_background.xml (converted adaptive vector to SVG).
+
+
+### Additional artwork and catalog maintenance
+- AirMusic Pro and Trial: shared maintainer-provided logo, resized to 64 × 64 WebP.
+- Happ — Proxy Utility: maintainer-provided logo, resized to 64 × 64 WebP.
+- AAAD (Android Auto Apps Downloader): https://github.com/shmykelsa/AAAD/blob/main/app/src/main/res/mipmap-xhdpi/ic_launcher.png (upstream icon).
+- AAStore retained as deprecated; AAAD is the suggested replacement. OpenTasker renamed to RuleDeck v1.0.0 (2026-11-26); the old and new repository roots returned 404 on 2026-12-02, although release notes were indexed. APK availability remains unverified.

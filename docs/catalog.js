@@ -269,10 +269,10 @@ globalThis.ANDROID_CATALOG = {
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.llamalab.automate)"
         },
         {
-          "name": "OpenTasker",
-          "description": "Modern local-first FOSS Tasker-style automation engine with profiles, contexts, tasks, flow control and a growing set of built-in actions. No account or cloud runtime; designed around explicit permission/capability gates.",
-          "source": "[GitHub](https://github.com/SysAdminDoc/OpenTasker)",
-          "install": "[GitHub Releases](https://github.com/SysAdminDoc/OpenTasker/releases)"
+          "name": "RuleDeck (formerly OpenTasker)",
+          "description": "Local-first FOSS Android automation. Renamed with a new package ID in v1.0.0; migrate via export/import. New repository also returned 404 when checked on 2026-12-02; download availability unconfirmed.",
+          "source": "[GitHub (new URL, availability unconfirmed)](https://github.com/SysAdminDoc/RuleDeck)",
+          "install": "[Releases (APK availability unconfirmed)](https://github.com/SysAdminDoc/RuleDeck/releases)"
         },
         {
           "name": "Automation (Jens Schröder)",
@@ -502,9 +502,15 @@ globalThis.ANDROID_CATALOG = {
         },
         {
           "name": "AAStore (Android Auto Store)",
-          "description": "Catalog/installer for third-party Android Auto apps. The original public GitHub project is explicitly **deprecated**, and modern Android Auto compatibility changes frequently. Treat it as a legacy option and verify current compatibility before relying on it.",
-          "source": "[Legacy GitHub project](https://github.com/croccio/Android-Auto-Store)",
-          "install": "[Legacy GitHub Releases](https://github.com/croccio/Android-Auto-Store/releases)"
+          "description": "**Deprecated.** Legacy installer for third-party Android Auto apps. Use AAAD instead; compatibility varies by Android Auto version.",
+          "source": "[Legacy GitHub](https://github.com/croccio/Android-Auto-Store)",
+          "install": "Not recommended; see AAAD"
+        },
+        {
+          "name": "AAAD (Android Auto Apps Downloader)",
+          "description": "Installer for third-party Android Auto apps outside Google Play. Free-tier limits apply; compatibility varies by Android Auto version.",
+          "source": "[GitHub](https://github.com/shmykelsa/AAAD)",
+          "install": "[GitHub Releases](https://github.com/shmykelsa/AAAD/releases/latest)"
         },
         {
           "name": "YT Auto",
@@ -949,10 +955,10 @@ globalThis.ANDROID_CATALOG = {
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.llamalab.automate)"
         },
         {
-          "name": "OpenTasker",
-          "description": "Современная local-first FOSS-альтернатива Tasker: profiles, contexts, tasks, flow control и растущий набор встроенных actions. Без аккаунта и cloud runtime, с явными permission/capability gates.",
-          "source": "[GitHub](https://github.com/SysAdminDoc/OpenTasker)",
-          "install": "[GitHub Releases](https://github.com/SysAdminDoc/OpenTasker/releases)"
+          "name": "RuleDeck (formerly OpenTasker)",
+          "description": "Локальная FOSS-автоматизация Android. С версии 1.0.0 новое имя и package ID; перенос через экспорт/импорт. Новый основной репозиторий при проверке 02.12.2026 тоже возвращал 404; доступность загрузок не подтверждена.",
+          "source": "[GitHub (новый адрес, доступность не подтверждена)](https://github.com/SysAdminDoc/RuleDeck)",
+          "install": "[Релизы (доступность APK не подтверждена)](https://github.com/SysAdminDoc/RuleDeck/releases)"
         },
         {
           "name": "Automation (Jens Schröder)",
@@ -1182,9 +1188,15 @@ globalThis.ANDROID_CATALOG = {
         },
         {
           "name": "AAStore (Android Auto Store)",
-          "description": "Каталог/установщик сторонних Android Auto-приложений. Оригинальный публичный GitHub-проект прямо помечен как **deprecated**, а совместимость с современными Android Auto постоянно меняется. Считайте его legacy-вариантом и проверяйте актуальную совместимость перед использованием.",
+          "description": "**Deprecated.** Устаревший установщик сторонних Android Auto-приложений. Вместо него используйте AAAD; совместимость зависит от версии Android Auto.",
           "source": "[Legacy GitHub](https://github.com/croccio/Android-Auto-Store)",
-          "install": "[Legacy GitHub Releases](https://github.com/croccio/Android-Auto-Store/releases)"
+          "install": "Не рекомендуется; см. AAAD"
+        },
+        {
+          "name": "AAAD (Android Auto Apps Downloader)",
+          "description": "Установка сторонних приложений для Android Auto вне Google Play. Есть ограничения бесплатной версии; совместимость зависит от версии Android Auto.",
+          "source": "[GitHub](https://github.com/shmykelsa/AAAD)",
+          "install": "[GitHub Releases](https://github.com/shmykelsa/AAAD/releases/latest)"
         },
         {
           "name": "YT Auto",
