@@ -1,6 +1,6 @@
 # Catalog website
 
-Edit both root README tables in matching order. Regenerate locally with Node.js, no dependencies:
+Edit both root README tables in matching order. Mark favorites using the localized ⭐ Recommended / ⭐ Рекомендуем prefix; the generator stably sorts favorites before other apps inside each category and validates bilingual favorite parity. Regenerate locally with Node.js, no dependencies:
 
 ```sh
 node scripts/generate-catalog.mjs
@@ -88,7 +88,7 @@ Recommended Apps cross-check (lgg/my-devices-setup): add applicable Android apps
 
 ## Missing icon maintenance
 
-The remaining cards retain initials until an authentic icon can be copied locally. `node scripts/import-store-icons.mjs` lists official Google Play/F-Droid sources; `node scripts/import-store-icons.mjs --apply` attempts an offline-site maintenance import (requires network access in the maintainer's environment). Optionally add `--only=App name`. Review the images and rights before committing; the script does not add external runtime requests. It was added because store pages can be inspected but image bytes could not be downloaded in the current connector environment. The importer has not been live-network tested. No CI.
+ExKeyMo and AAStore intentionally retain initials per maintainer decision. `node scripts/import-store-icons.mjs` lists official Google Play/F-Droid sources; `node scripts/import-store-icons.mjs --apply` attempts an offline-site maintenance import (requires network access in the maintainer's environment). Optionally add `--only=App name`. Review the images and rights before committing; the script does not add external runtime requests. It was added because store pages can be inspected but image bytes could not be downloaded in the current connector environment. The importer has not been live-network tested. No CI.
 
 
 ### Store icon import (2026-12-02)
@@ -131,4 +131,6 @@ The remaining cards retain initials until an authentic icon can be copied locall
 - AirMusic Pro and Trial: shared maintainer-provided logo, resized to 64 × 64 WebP.
 - Happ — Proxy Utility: maintainer-provided logo, resized to 64 × 64 WebP.
 - AAAD (Android Auto Apps Downloader): https://github.com/shmykelsa/AAAD/blob/main/app/src/main/res/mipmap-xhdpi/ic_launcher.png (upstream icon).
-- AAStore retained as deprecated; AAAD is the suggested replacement. OpenTasker renamed to RuleDeck v1.0.0 (2026-11-26); the old and new repository roots returned 404 on 2026-12-02, although release notes were indexed. APK availability remains unverified.
+- AAStore retained as deprecated; AAAD is the suggested replacement.
+
+- ShiroiKuma Jiyūsagyōban: https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban/blob/custom/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png and https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban/blob/custom/app/src/main/res/values/ic_launcher_background.xml (original adaptive icon layers composed locally as SVG).

@@ -4,10 +4,22 @@ globalThis.ANDROID_CATALOG = {
       "name": "Display, remote desktop & multi-screen",
       "items": [
         {
-          "name": "spacedesk",
+          "name": "⭐ Recommended — spacedesk",
           "description": "Turns an Android phone/tablet into an extra monitor for a Windows PC over Wi-Fi, LAN or USB, with touch/input support. Great when the **host is Windows**.",
           "source": "[Official site](https://www.spacedesk.net/)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=ph.spacedesk.beta)"
+        },
+        {
+          "name": "⭐ Recommended — MagicDesk",
+          "description": "Android workstation and multi-display manager. Crucially, it can **move already-running Android tasks between displays**, which can work around vendor desktop modes that intercept ordinary app launches.",
+          "source": "[GitHub](https://github.com/mekhontsev/magicdesk)",
+          "install": "[GitHub Releases](https://github.com/mekhontsev/magicdesk/releases/latest)"
+        },
+        {
+          "name": "⭐ Recommended — Shizuku",
+          "description": "Gives supported apps access to privileged Android system APIs through ADB/root without granting the apps full root. Required for the full feature set of several tools in this repository.",
+          "source": "[GitHub](https://github.com/RikkaApps/Shizuku) · [Official docs](https://shizuku.rikka.app/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) · [GitHub Releases](https://github.com/RikkaApps/Shizuku/releases)"
         },
         {
           "name": "SuperDisplay",
@@ -32,18 +44,6 @@ globalThis.ANDROID_CATALOG = {
           "description": "Open-source Sunshine/GameStream client. In this toolkit it is used on the **receiver Android device** to view and control the virtual display created on the host Android device.",
           "source": "[GitHub](https://github.com/moonlight-stream/moonlight-android)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.limelight) · [GitHub Releases](https://github.com/moonlight-stream/moonlight-android/releases)"
-        },
-        {
-          "name": "MagicDesk",
-          "description": "Android workstation and multi-display manager. Crucially, it can **move already-running Android tasks between displays**, which can work around vendor desktop modes that intercept ordinary app launches.",
-          "source": "[GitHub](https://github.com/mekhontsev/magicdesk)",
-          "install": "[GitHub Releases](https://github.com/mekhontsev/magicdesk/releases/latest)"
-        },
-        {
-          "name": "Shizuku",
-          "description": "Gives supported apps access to privileged Android system APIs through ADB/root without granting the apps full root. Required for the full feature set of several tools in this repository.",
-          "source": "[GitHub](https://github.com/RikkaApps/Shizuku) · [Official docs](https://shizuku.rikka.app/)",
-          "install": "[Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) · [GitHub Releases](https://github.com/RikkaApps/Shizuku/releases)"
         },
         {
           "name": "scrcpy",
@@ -92,6 +92,12 @@ globalThis.ANDROID_CATALOG = {
       "name": "App stores & package management",
       "items": [
         {
+          "name": "⭐ Recommended — Obtainium",
+          "description": "Install and update APKs from upstream releases; optional Shizuku integration. Verify source and signing continuity.",
+          "source": "[GitHub](https://github.com/ImranR98/Obtainium) · [Official source](https://obtainium.imranr.dev/)",
+          "install": "[GitHub Releases](https://github.com/ImranR98/Obtainium/releases)"
+        },
+        {
           "name": "F-Droid",
           "description": "Free/open-source Android app repository and client. Useful for installing FOSS apps that are unavailable on Google Play and for getting reproducible/community-built packages.",
           "source": "[Official site](https://f-droid.org/) · [client source](https://gitlab.com/fdroid/fdroidclient)",
@@ -108,12 +114,6 @@ globalThis.ANDROID_CATALOG = {
           "description": "Deep package/app inspection and management: components, permissions, trackers, manifests, APK/APKS/APKM/XAPK install, backups, debloating, logcat and many ADB/root-assisted operations.",
           "source": "[GitHub](https://github.com/MuntashirAkon/AppManager) · [Docs](https://muntashirakon.github.io/AppManager/)",
           "install": "[F-Droid](https://f-droid.org/packages/io.github.muntashirakon.AppManager/) · [GitHub Releases](https://github.com/MuntashirAkon/AppManager/releases)"
-        },
-        {
-          "name": "Obtainium",
-          "description": "Install and update APKs from upstream releases; optional Shizuku integration. Verify source and signing continuity.",
-          "source": "[GitHub](https://github.com/ImranR98/Obtainium) · [Official source](https://obtainium.imranr.dev/)",
-          "install": "[GitHub Releases](https://github.com/ImranR98/Obtainium/releases)"
         },
         {
           "name": "Aurora Store",
@@ -133,28 +133,34 @@ globalThis.ANDROID_CATALOG = {
       "name": "System settings & power-user access",
       "items": [
         {
+          "name": "⭐ Recommended — Hidden Settings",
+          "description": "Opens Android settings screens, activities, diagnostics and manufacturer-specific pages that are difficult or impossible to reach through the normal Settings UI. Also supports shortcuts and some Shizuku/root-assisted actions.",
+          "source": "[Official site](https://www.ceyhanapps.com/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=com.ceyhan.sets)"
+        },
+        {
+          "name": "⭐ Recommended — Shizuku",
+          "description": "Privileged API bridge used by many advanced Android utilities without requiring each app to run as root.",
+          "source": "[GitHub](https://github.com/RikkaApps/Shizuku) · [Official docs](https://shizuku.rikka.app/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) · [GitHub Releases](https://github.com/RikkaApps/Shizuku/releases)"
+        },
+        {
+          "name": "⭐ Recommended — Chronotif",
+          "description": "Privacy-first lgg fork of nagarete/chronotif: notification panel and optional lock screen for Android 11+. Anonymous usage data and automatic update installation are off by default (opt-in). The fork may lag upstream.",
+          "source": "[Privacy-first fork](https://github.com/lgg/chronotif)",
+          "install": "[Fork releases](https://github.com/lgg/chronotif/releases)"
+        },
+        {
           "name": "CPU X",
           "description": "Detailed device/system information and diagnostics: SoC/CPU, RAM, cameras, sensors, battery/current/temperature, network-speed monitoring and basic hardware tests.",
           "source": "[Developer site](https://adalve.com/)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.abs.cpu_z_advance)"
         },
         {
-          "name": "Hidden Settings",
-          "description": "Opens Android settings screens, activities, diagnostics and manufacturer-specific pages that are difficult or impossible to reach through the normal Settings UI. Also supports shortcuts and some Shizuku/root-assisted actions.",
-          "source": "[Official site](https://www.ceyhanapps.com/)",
-          "install": "[Google Play](https://play.google.com/store/apps/details?id=com.ceyhan.sets)"
-        },
-        {
           "name": "SetEdit (Settings Database Editor)",
           "description": "Direct editor for Android Settings database tables. Useful for exposing/tweaking values OEM UIs do not surface. **Use carefully:** bad values can break device behavior; SECURE/GLOBAL writes may require ADB-granted permissions or root depending on Android/ROM.",
           "source": "Closed source / official distribution is Google Play",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=by4a.setedit22)"
-        },
-        {
-          "name": "Shizuku",
-          "description": "Privileged API bridge used by many advanced Android utilities without requiring each app to run as root.",
-          "source": "[GitHub](https://github.com/RikkaApps/Shizuku) · [Official docs](https://shizuku.rikka.app/)",
-          "install": "[Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) · [GitHub Releases](https://github.com/RikkaApps/Shizuku/releases)"
         },
         {
           "name": "Canta",
@@ -197,12 +203,6 @@ globalThis.ANDROID_CATALOG = {
           "description": "Inspect app components, native libraries and SDKs; companion to App Manager.",
           "source": "[GitHub](https://github.com/LibChecker/LibChecker)",
           "install": "[GitHub Releases](https://github.com/LibChecker/LibChecker/releases)"
-        },
-        {
-          "name": "Chronotif",
-          "description": "Privacy-first lgg fork of nagarete/chronotif: notification panel and optional lock screen for Android 11+. Anonymous usage data and automatic update installation are off by default (opt-in). The fork may lag upstream.",
-          "source": "[Privacy-first fork](https://github.com/lgg/chronotif)",
-          "install": "[Fork releases](https://github.com/lgg/chronotif/releases)"
         }
       ]
     },
@@ -210,7 +210,7 @@ globalThis.ANDROID_CATALOG = {
       "name": "Keyboard, input & remapping",
       "items": [
         {
-          "name": "Key Mapper",
+          "name": "⭐ Recommended — Key Mapper",
           "description": "Open-source Android key/button remapper and automation tool for physical keyboards, mouse buttons, gamepads, volume/side buttons, headsets and on-screen buttons. Supports custom triggers, multi-step actions/macros, constraints and app-specific mappings; Expert Mode can use privileged/system-level access for deeper input handling.",
           "source": "[GitHub](https://github.com/keymapperorg/KeyMapper) · [Official site / docs](https://keymapper.app/)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=io.github.sds100.keymapper) · [F-Droid](https://f-droid.org/packages/io.github.sds100.keymapper/) · [GitHub Releases](https://github.com/keymapperorg/KeyMapper/releases)"
@@ -254,7 +254,7 @@ globalThis.ANDROID_CATALOG = {
       ]
     },
     {
-      "name": "Automation, terminal & file utilities",
+      "name": "Automation",
       "items": [
         {
           "name": "MacroDroid",
@@ -269,10 +269,10 @@ globalThis.ANDROID_CATALOG = {
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.llamalab.automate)"
         },
         {
-          "name": "RuleDeck (formerly OpenTasker)",
-          "description": "Local-first FOSS Android automation. Renamed with a new package ID in v1.0.0; migrate via export/import. New repository also returned 404 when checked on 2026-12-02; download availability unconfirmed.",
-          "source": "[GitHub (new URL, availability unconfirmed)](https://github.com/SysAdminDoc/RuleDeck)",
-          "install": "[Releases (APK availability unconfirmed)](https://github.com/SysAdminDoc/RuleDeck/releases)"
+          "name": "ShiroiKuma Jiyūsagyōban",
+          "description": "Open-source Tasker-style Android automation: triggers, tasks, actions, intents, projects, variables and shortcuts. Latest APK is arm64-v8a; uses a separate package ID.",
+          "source": "[GitHub](https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban)",
+          "install": "[GitHub Releases](https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban/releases/latest)"
         },
         {
           "name": "Automation (Jens Schröder)",
@@ -291,7 +291,12 @@ globalThis.ANDROID_CATALOG = {
           "description": "Open-source automation assistant that can execute tasks through either Shizuku/UiAutomation or AccessibilityService. Supports persistent and one-shot tasks, gesture recording and UI-tree inspection.",
           "source": "[GitHub](https://github.com/ITAnt/ShizukuAutoTask)",
           "install": "[Project download link](https://fir.xcxwo.com/tasker)"
-        },
+        }
+      ]
+    },
+    {
+      "name": "Terminals, ADB & SSH",
+      "items": [
         {
           "name": "Termius",
           "description": "Polished cross-platform SSH/Mosh/Telnet/SFTP client for remote hosts, with saved hosts/keys, port forwarding, built-in SFTP, multitabs and a mobile keyboard addon. A strong SSH-first option when you want server sessions without maintaining a local Linux environment on Android.",
@@ -309,12 +314,6 @@ globalThis.ANDROID_CATALOG = {
           "description": "Independent Termux-based terminal-first Android launcher/fork with native sessions/windows, recursive split and floating panes, layouts, workspace restore, TUI-tuned touch/mouse behavior, scrollback copy mode and keyboard-first shortcuts. Especially interesting for tablets and desktop-like terminal workflows. **Experimental/personal project:** its README says it is vibe-coded and explicitly asks for security review. The `com.termux` edition replaces official Termux; the Nix and VAJ editions can install side-by-side.",
           "source": "[GitHub](https://github.com/PickleHik3/termux-launcher) · [Docs](https://picklehik3.github.io/termux-launcher-site/)",
           "install": "[GitHub Releases](https://github.com/PickleHik3/termux-launcher/releases)"
-        },
-        {
-          "name": "ZArchiver",
-          "description": "Powerful archive/file utility supporting 7z, ZIP, RAR and many other formats, including creation/extraction and archive browsing.",
-          "source": "[Official site](https://zdevs.ru/en/)",
-          "install": "[Google Play](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver)"
         },
         {
           "name": "aShell You",
@@ -339,6 +338,17 @@ globalThis.ANDROID_CATALOG = {
           "description": "Run Termux scripts via home-screen widgets and shortcuts; match Termux signing channel.",
           "source": "[GitHub](https://github.com/termux/termux-widget)",
           "install": "[F-Droid](https://f-droid.org/packages/com.termux.widget/)"
+        }
+      ]
+    },
+    {
+      "name": "File utilities & editors",
+      "items": [
+        {
+          "name": "ZArchiver",
+          "description": "Powerful archive/file utility supporting 7z, ZIP, RAR and many other formats, including creation/extraction and archive browsing.",
+          "source": "[Official site](https://zdevs.ru/en/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver)"
         },
         {
           "name": "Leaf (web/PWA)",
@@ -356,6 +366,24 @@ globalThis.ANDROID_CATALOG = {
           "description": "Cross-platform Xray-based proxy client for importing your own configs/subscriptions. Supports modern V2Ray/Xray-style protocols; it does **not** sell/provide VPN servers itself.",
           "source": "[Official GitHub (roadmap/releases)](https://github.com/LXST-CODE/v2RayTun) · [Developer site](https://databridges.tech/)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.v2raytun.android) · [GitHub Releases](https://github.com/LXST-CODE/v2RayTun/releases)"
+        },
+        {
+          "name": "⭐ Recommended — Happ — Proxy Utility",
+          "description": "Xray-core proxy client with routing and VLESS Reality, VMess, Trojan, Shadowsocks, SOCKS and Hysteria2. The project explicitly does not provide servers; bring your own config/subscription.",
+          "source": "[GitHub](https://github.com/Happ-proxy/happ-android) · [Official site](https://happ.su/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=com.happproxy) · [GitHub APK](https://github.com/Happ-proxy/happ-android/releases/latest)"
+        },
+        {
+          "name": "⭐ Recommended — OneXray",
+          "description": "Open-source Xray-core proxy client with subscriptions, routing and custom JSON configs; bring your own server/config.",
+          "source": "[GitHub](https://github.com/YuanDevTeam/OneXray)",
+          "install": "[GitHub Releases](https://github.com/YuanDevTeam/OneXray/releases)"
+        },
+        {
+          "name": "⭐ Recommended — ByeByeDPI / ByeDPI for Android",
+          "description": "Runs ByeDPI locally and routes traffic through it to work around some DPI-based filtering. It uses Android's VPN interface for local traffic redirection but is **not a remote VPN service**: it does not encrypt traffic by itself or hide your public IP. Works without root and supports split tunneling.",
+          "source": "[Current project](https://github.com/romanvht/ByeByeDPI) · [original implementation](https://github.com/dovecoteescapee/ByeDPIAndroid) · [Official site](https://byebyedpi.xyz/)",
+          "install": "[GitHub Releases](https://github.com/romanvht/ByeByeDPI/releases/latest)"
         },
         {
           "name": "sing-box (SFA)",
@@ -394,12 +422,6 @@ globalThis.ANDROID_CATALOG = {
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.v2ray.client)"
         },
         {
-          "name": "Happ — Proxy Utility",
-          "description": "Xray-core proxy client with routing and VLESS Reality, VMess, Trojan, Shadowsocks, SOCKS and Hysteria2. The project explicitly does not provide servers; bring your own config/subscription.",
-          "source": "[GitHub](https://github.com/Happ-proxy/happ-android) · [Official site](https://happ.su/)",
-          "install": "[Google Play](https://play.google.com/store/apps/details?id=com.happproxy) · [GitHub APK](https://github.com/Happ-proxy/happ-android/releases/latest)"
-        },
-        {
           "name": "Hiddify",
           "description": "Open-source multi-platform client based on sing-box, with TUN mode, automatic node selection, remote profiles and broad support for VLESS/VMess/Reality/Hysteria2/TUIC/SSH/WireGuard and common subscription formats.",
           "source": "[GitHub](https://github.com/hiddify/hiddify-app) · [Official site](https://hiddify.com/)",
@@ -430,22 +452,10 @@ globalThis.ANDROID_CATALOG = {
           "install": "[GitHub Releases](https://github.com/guardianproject/orbot-android/releases)"
         },
         {
-          "name": "OneXray",
-          "description": "Open-source Xray-core proxy client with subscriptions, routing and custom JSON configs; bring your own server/config.",
-          "source": "[GitHub](https://github.com/YuanDevTeam/OneXray)",
-          "install": "[GitHub Releases](https://github.com/YuanDevTeam/OneXray/releases)"
-        },
-        {
           "name": "WINGS V",
           "description": "Open-source Xray/VLESS, WireGuard, AmneziaWG and VK TURN client with per-app routing, profiles, Quick Settings tiles and VPN tethering. Review telemetry and remote-control capabilities when using Guardian.",
           "source": "[GitHub](https://github.com/WINGS-N/WINGSV)",
           "install": "[GitHub Releases](https://github.com/WINGS-N/WINGSV/releases)"
-        },
-        {
-          "name": "⭐ Recommended — ByeByeDPI / ByeDPI for Android",
-          "description": "Runs ByeDPI locally and routes traffic through it to work around some DPI-based filtering. It uses Android's VPN interface for local traffic redirection but is **not a remote VPN service**: it does not encrypt traffic by itself or hide your public IP. Works without root and supports split tunneling.",
-          "source": "[Current project](https://github.com/romanvht/ByeByeDPI) · [original implementation](https://github.com/dovecoteescapee/ByeDPIAndroid) · [Official site](https://byebyedpi.xyz/)",
-          "install": "[GitHub Releases](https://github.com/romanvht/ByeByeDPI/releases/latest)"
         },
         {
           "name": "RKNHardering",
@@ -524,6 +534,12 @@ globalThis.ANDROID_CATALOG = {
       "name": "Media, audio & streaming",
       "items": [
         {
+          "name": "⭐ Recommended — CenturyPlay",
+          "description": "Stream Android system audio to AirPlay speakers; capture and receiver compatibility depend on device and Android version.",
+          "source": "[Original](https://github.com/g8row/centuryplay) · [Fork](https://github.com/lgg/centuryplay)",
+          "install": "[Project / releases](https://github.com/g8row/centuryplay/releases)"
+        },
+        {
           "name": "YouTube ReVanced / ReVanced Manager",
           "description": "Open-source patching platform for Android apps. Commonly used to build a customized YouTube client with selected patches. Use the official Manager and patch your own supported APK rather than downloading random pre-patched APKs.",
           "source": "[GitHub](https://github.com/ReVanced/revanced-manager) · [Official site](https://revanced.app/)",
@@ -558,12 +574,6 @@ globalThis.ANDROID_CATALOG = {
           "description": "Streams PC audio to Android, uses an Android phone as a PC microphone, or sends Android audio to another device. Supports Wi-Fi and USB and is useful for low-latency improvised audio routing.",
           "source": "[Official site](https://audiorelay.net/)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.azefsw.audioconnect) · [Desktop downloads](https://audiorelay.net/downloads)"
-        },
-        {
-          "name": "CenturyPlay",
-          "description": "Stream Android system audio to AirPlay speakers; capture and receiver compatibility depend on device and Android version.",
-          "source": "[Original](https://github.com/g8row/centuryplay) · [Fork](https://github.com/lgg/centuryplay)",
-          "install": "[Project / releases](https://github.com/g8row/centuryplay/releases)"
         },
         {
           "name": "Cider",
@@ -690,10 +700,22 @@ globalThis.ANDROID_CATALOG = {
       "name": "Дисплеи, remote desktop и multi-screen",
       "items": [
         {
-          "name": "spacedesk",
+          "name": "⭐ Рекомендуем — spacedesk",
           "description": "Превращает Android-телефон или планшет в дополнительный монитор для Windows по Wi-Fi, LAN или USB, с поддержкой touch/input. Отличный вариант, когда **хост — Windows**.",
           "source": "[Официальный сайт](https://www.spacedesk.net/)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=ph.spacedesk.beta)"
+        },
+        {
+          "name": "⭐ Рекомендуем — MagicDesk",
+          "description": "Android workstation и multi-display manager. Ключевая возможность — **перенос уже запущенных Android tasks между дисплеями**, что позволяет обходить ограничения фирменных desktop mode, перехватывающих обычный запуск приложений.",
+          "source": "[GitHub](https://github.com/mekhontsev/magicdesk)",
+          "install": "[GitHub Releases](https://github.com/mekhontsev/magicdesk/releases/latest)"
+        },
+        {
+          "name": "⭐ Рекомендуем — Shizuku",
+          "description": "Даёт совместимым приложениям доступ к привилегированным Android API через ADB/root без необходимости давать каждому приложению полноценный root. Нужен для полного функционала нескольких инструментов из этой подборки.",
+          "source": "[GitHub](https://github.com/RikkaApps/Shizuku) · [Официальная документация](https://shizuku.rikka.app/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) · [GitHub Releases](https://github.com/RikkaApps/Shizuku/releases)"
         },
         {
           "name": "SuperDisplay",
@@ -718,18 +740,6 @@ globalThis.ANDROID_CATALOG = {
           "description": "Open-source клиент Sunshine/GameStream. В этой подборке используется на **принимающем Android-устройстве**, чтобы видеть и управлять виртуальным дисплеем основного Android-девайса.",
           "source": "[GitHub](https://github.com/moonlight-stream/moonlight-android)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.limelight) · [GitHub Releases](https://github.com/moonlight-stream/moonlight-android/releases)"
-        },
-        {
-          "name": "MagicDesk",
-          "description": "Android workstation и multi-display manager. Ключевая возможность — **перенос уже запущенных Android tasks между дисплеями**, что позволяет обходить ограничения фирменных desktop mode, перехватывающих обычный запуск приложений.",
-          "source": "[GitHub](https://github.com/mekhontsev/magicdesk)",
-          "install": "[GitHub Releases](https://github.com/mekhontsev/magicdesk/releases/latest)"
-        },
-        {
-          "name": "Shizuku",
-          "description": "Даёт совместимым приложениям доступ к привилегированным Android API через ADB/root без необходимости давать каждому приложению полноценный root. Нужен для полного функционала нескольких инструментов из этой подборки.",
-          "source": "[GitHub](https://github.com/RikkaApps/Shizuku) · [Официальная документация](https://shizuku.rikka.app/)",
-          "install": "[Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) · [GitHub Releases](https://github.com/RikkaApps/Shizuku/releases)"
         },
         {
           "name": "scrcpy",
@@ -778,6 +788,12 @@ globalThis.ANDROID_CATALOG = {
       "name": "Магазины приложений и управление пакетами",
       "items": [
         {
+          "name": "⭐ Рекомендуем — Obtainium",
+          "description": "Установка и обновление APK из релизов разработчиков; опционально Shizuku. Проверяйте источник и подпись.",
+          "source": "[GitHub](https://github.com/ImranR98/Obtainium) · [Официальный источник](https://obtainium.imranr.dev/)",
+          "install": "[GitHub Releases](https://github.com/ImranR98/Obtainium/releases)"
+        },
+        {
           "name": "F-Droid",
           "description": "Репозиторий и клиент для свободных/open-source Android-приложений. Полезен для FOSS-софта, которого нет в Google Play, и для community/reproducible builds.",
           "source": "[Официальный сайт](https://f-droid.org/) · [исходники клиента](https://gitlab.com/fdroid/fdroidclient)",
@@ -794,12 +810,6 @@ globalThis.ANDROID_CATALOG = {
           "description": "Очень мощный менеджер приложений: components, permissions, trackers, manifest, установка APK/APKS/APKM/XAPK, backup, debloat, logcat и множество ADB/root-assisted операций.",
           "source": "[GitHub](https://github.com/MuntashirAkon/AppManager) · [Документация](https://muntashirakon.github.io/AppManager/)",
           "install": "[F-Droid](https://f-droid.org/packages/io.github.muntashirakon.AppManager/) · [GitHub Releases](https://github.com/MuntashirAkon/AppManager/releases)"
-        },
-        {
-          "name": "Obtainium",
-          "description": "Установка и обновление APK из релизов разработчиков; опционально Shizuku. Проверяйте источник и подпись.",
-          "source": "[GitHub](https://github.com/ImranR98/Obtainium) · [Официальный источник](https://obtainium.imranr.dev/)",
-          "install": "[GitHub Releases](https://github.com/ImranR98/Obtainium/releases)"
         },
         {
           "name": "Aurora Store",
@@ -819,28 +829,34 @@ globalThis.ANDROID_CATALOG = {
       "name": "Системные настройки и power-user доступ",
       "items": [
         {
+          "name": "⭐ Рекомендуем — Hidden Settings",
+          "description": "Открывает экраны Android-настроек, activities, диагностику и страницы производителя, до которых трудно или невозможно добраться через обычное меню Settings. Есть создание ярлыков и часть действий через Shizuku/root.",
+          "source": "[Официальный сайт](https://www.ceyhanapps.com/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=com.ceyhan.sets)"
+        },
+        {
+          "name": "⭐ Рекомендуем — Shizuku",
+          "description": "Мост к привилегированным API, который используют многие продвинутые Android-утилиты без полноценного root.",
+          "source": "[GitHub](https://github.com/RikkaApps/Shizuku) · [Официальная документация](https://shizuku.rikka.app/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) · [GitHub Releases](https://github.com/RikkaApps/Shizuku/releases)"
+        },
+        {
+          "name": "⭐ Рекомендуем — Chronotif",
+          "description": "Privacy-first форк lgg проекта nagarete/chronotif: панель уведомлений и опциональный экран блокировки Android 11+. Сбор анонимной статистики и автоматическая установка обновлений по умолчанию выключены (opt-in). Форк может отставать от оригинала.",
+          "source": "[Privacy-first форк](https://github.com/lgg/chronotif)",
+          "install": "[Релизы форка](https://github.com/lgg/chronotif/releases)"
+        },
+        {
           "name": "CPU X",
           "description": "Подробная информация и диагностика устройства: SoC/CPU, RAM, камеры, сенсоры, батарея/ток/температура, мониторинг скорости сети и базовые аппаратные тесты.",
           "source": "[Сайт разработчика](https://adalve.com/)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.abs.cpu_z_advance)"
         },
         {
-          "name": "Hidden Settings",
-          "description": "Открывает экраны Android-настроек, activities, диагностику и страницы производителя, до которых трудно или невозможно добраться через обычное меню Settings. Есть создание ярлыков и часть действий через Shizuku/root.",
-          "source": "[Официальный сайт](https://www.ceyhanapps.com/)",
-          "install": "[Google Play](https://play.google.com/store/apps/details?id=com.ceyhan.sets)"
-        },
-        {
           "name": "SetEdit (Settings Database Editor)",
           "description": "Прямой редактор таблиц Android Settings database. Полезен для параметров, которые OEM не показывает в обычном UI. **Используйте осторожно:** неправильные значения могут сломать поведение системы; запись в SECURE/GLOBAL на некоторых Android/ROM требует ADB-разрешения или root.",
           "source": "Закрытые исходники / официальная дистрибуция через Google Play",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=by4a.setedit22)"
-        },
-        {
-          "name": "Shizuku",
-          "description": "Мост к привилегированным API, который используют многие продвинутые Android-утилиты без полноценного root.",
-          "source": "[GitHub](https://github.com/RikkaApps/Shizuku) · [Официальная документация](https://shizuku.rikka.app/)",
-          "install": "[Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api) · [GitHub Releases](https://github.com/RikkaApps/Shizuku/releases)"
         },
         {
           "name": "Canta",
@@ -883,12 +899,6 @@ globalThis.ANDROID_CATALOG = {
           "description": "Просмотр компонентов, нативных библиотек и SDK приложений; дополнение к App Manager.",
           "source": "[GitHub](https://github.com/LibChecker/LibChecker)",
           "install": "[GitHub Releases](https://github.com/LibChecker/LibChecker/releases)"
-        },
-        {
-          "name": "Chronotif",
-          "description": "Privacy-first форк lgg проекта nagarete/chronotif: панель уведомлений и опциональный экран блокировки Android 11+. Сбор анонимной статистики и автоматическая установка обновлений по умолчанию выключены (opt-in). Форк может отставать от оригинала.",
-          "source": "[Privacy-first форк](https://github.com/lgg/chronotif)",
-          "install": "[Релизы форка](https://github.com/lgg/chronotif/releases)"
         }
       ]
     },
@@ -896,7 +906,7 @@ globalThis.ANDROID_CATALOG = {
       "name": "Клавиатуры, ввод и remapping",
       "items": [
         {
-          "name": "Key Mapper",
+          "name": "⭐ Рекомендуем — Key Mapper",
           "description": "Open-source инструмент для переназначения аппаратных клавиш/кнопок и автоматизации: физические клавиатуры, мышь, геймпады, volume/side buttons, гарнитуры и экранные кнопки. Есть гибкие triggers/actions/macros, constraints, app-specific mappings и Expert Mode для более глубокого системного перехвата ввода.",
           "source": "[GitHub](https://github.com/keymapperorg/KeyMapper) · [Официальный сайт / документация](https://keymapper.app/)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=io.github.sds100.keymapper) · [F-Droid](https://f-droid.org/packages/io.github.sds100.keymapper/) · [GitHub Releases](https://github.com/keymapperorg/KeyMapper/releases)"
@@ -940,7 +950,7 @@ globalThis.ANDROID_CATALOG = {
       ]
     },
     {
-      "name": "Автоматизация, терминалы и файловые утилиты",
+      "name": "Автоматизация",
       "items": [
         {
           "name": "MacroDroid",
@@ -955,10 +965,10 @@ globalThis.ANDROID_CATALOG = {
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.llamalab.automate)"
         },
         {
-          "name": "RuleDeck (formerly OpenTasker)",
-          "description": "Локальная FOSS-автоматизация Android. С версии 1.0.0 новое имя и package ID; перенос через экспорт/импорт. Новый основной репозиторий при проверке 02.12.2026 тоже возвращал 404; доступность загрузок не подтверждена.",
-          "source": "[GitHub (новый адрес, доступность не подтверждена)](https://github.com/SysAdminDoc/RuleDeck)",
-          "install": "[Релизы (доступность APK не подтверждена)](https://github.com/SysAdminDoc/RuleDeck/releases)"
+          "name": "ShiroiKuma Jiyūsagyōban",
+          "description": "Open-source Android-автоматизация в стиле Tasker: триггеры, задачи, действия, intents, проекты, переменные и ярлыки. APK последнего релиза — для arm64-v8a; отдельный package ID.",
+          "source": "[GitHub](https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban)",
+          "install": "[GitHub Releases](https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban/releases/latest)"
         },
         {
           "name": "Automation (Jens Schröder)",
@@ -977,7 +987,12 @@ globalThis.ANDROID_CATALOG = {
           "description": "Open-source помощник для автоматизации, который умеет выполнять задачи через Shizuku/UiAutomation или AccessibilityService. Есть постоянные и одноразовые tasks, запись жестов и инспекция UI-tree.",
           "source": "[GitHub](https://github.com/ITAnt/ShizukuAutoTask)",
           "install": "[Ссылка на сборку проекта](https://fir.xcxwo.com/tasker)"
-        },
+        }
+      ]
+    },
+    {
+      "name": "Терминалы, ADB и SSH",
+      "items": [
         {
           "name": "Termius",
           "description": "Удобный кроссплатформенный SSH/Mosh/Telnet/SFTP-клиент для удалённых серверов: сохранённые хосты/ключи, port forwarding, встроенный SFTP, несколько терминальных вкладок и мобильный keyboard addon. Хороший SSH-first вариант, когда нужны серверные сессии без локального Linux-окружения на Android.",
@@ -995,12 +1010,6 @@ globalThis.ANDROID_CATALOG = {
           "description": "Независимый terminal-first Android launcher/форк на базе Termux: нативные sessions/windows, рекурсивные split panes и floating panes, layouts, восстановление workspace, улучшенная работа touch/mouse с TUI, scrollback copy mode и keyboard-first shortcuts. Особенно интересен для планшета и desktop-like работы в терминале. **Экспериментальный личный проект:** автор прямо пишет, что проект vibe-coded, и просит security review. Edition `com.termux` заменяет официальный Termux; Nix и VAJ editions могут ставиться рядом.",
           "source": "[GitHub](https://github.com/PickleHik3/termux-launcher) · [Документация](https://picklehik3.github.io/termux-launcher-site/)",
           "install": "[GitHub Releases](https://github.com/PickleHik3/termux-launcher/releases)"
-        },
-        {
-          "name": "ZArchiver",
-          "description": "Мощный архиватор/файловая утилита с поддержкой 7z, ZIP, RAR и множества других форматов, включая создание, распаковку и просмотр архивов.",
-          "source": "[Официальный сайт](https://zdevs.ru/ru/)",
-          "install": "[Google Play](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver)"
         },
         {
           "name": "aShell You",
@@ -1025,6 +1034,17 @@ globalThis.ANDROID_CATALOG = {
           "description": "Запуск скриптов Termux с виджетов и ярлыков; используйте совместимый канал подписи.",
           "source": "[GitHub](https://github.com/termux/termux-widget)",
           "install": "[F-Droid](https://f-droid.org/packages/com.termux.widget/)"
+        }
+      ]
+    },
+    {
+      "name": "Файловые утилиты и редакторы",
+      "items": [
+        {
+          "name": "ZArchiver",
+          "description": "Мощный архиватор/файловая утилита с поддержкой 7z, ZIP, RAR и множества других форматов, включая создание, распаковку и просмотр архивов.",
+          "source": "[Официальный сайт](https://zdevs.ru/ru/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver)"
         },
         {
           "name": "Leaf (web/PWA)",
@@ -1042,6 +1062,24 @@ globalThis.ANDROID_CATALOG = {
           "description": "Кроссплатформенный proxy-клиент на Xray для импорта своих конфигов/подписок. Поддерживает современные V2Ray/Xray-протоколы; сам **не продаёт и не предоставляет VPN-серверы**.",
           "source": "[Официальный GitHub (roadmap/releases)](https://github.com/LXST-CODE/v2RayTun) · [Сайт разработчика](https://databridges.tech/)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.v2raytun.android) · [GitHub Releases](https://github.com/LXST-CODE/v2RayTun/releases)"
+        },
+        {
+          "name": "⭐ Рекомендуем — Happ — Proxy Utility",
+          "description": "Proxy-клиент на Xray-core с routing и поддержкой VLESS Reality, VMess, Trojan, Shadowsocks, SOCKS и Hysteria2. Проект сам серверы не предоставляет — нужен свой конфиг/подписка.",
+          "source": "[GitHub](https://github.com/Happ-proxy/happ-android) · [Официальный сайт](https://happ.su/)",
+          "install": "[Google Play](https://play.google.com/store/apps/details?id=com.happproxy) · [GitHub APK](https://github.com/Happ-proxy/happ-android/releases/latest)"
+        },
+        {
+          "name": "⭐ Рекомендуем — OneXray",
+          "description": "Открытый Xray-клиент с подписками, маршрутизацией и JSON-конфигами; нужен собственный сервер/конфиг.",
+          "source": "[GitHub](https://github.com/YuanDevTeam/OneXray)",
+          "install": "[GitHub Releases](https://github.com/YuanDevTeam/OneXray/releases)"
+        },
+        {
+          "name": "⭐ Рекомендуем — ByeByeDPI / ByeDPI for Android",
+          "description": "Локально запускает ByeDPI и перенаправляет трафик через него для обхода части DPI-фильтрации. Использует Android VPN interface для локального перенаправления, но **не является удалённым VPN-сервисом**: сам по себе не шифрует трафик и не скрывает публичный IP. Root не нужен, поддерживается split tunneling.",
+          "source": "[Текущий проект](https://github.com/romanvht/ByeByeDPI) · [оригинальная реализация](https://github.com/dovecoteescapee/ByeDPIAndroid) · [Официальный сайт](https://byebyedpi.xyz/)",
+          "install": "[GitHub Releases](https://github.com/romanvht/ByeByeDPI/releases/latest)"
         },
         {
           "name": "sing-box (SFA)",
@@ -1080,12 +1118,6 @@ globalThis.ANDROID_CATALOG = {
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.v2ray.client)"
         },
         {
-          "name": "Happ — Proxy Utility",
-          "description": "Proxy-клиент на Xray-core с routing и поддержкой VLESS Reality, VMess, Trojan, Shadowsocks, SOCKS и Hysteria2. Проект сам серверы не предоставляет — нужен свой конфиг/подписка.",
-          "source": "[GitHub](https://github.com/Happ-proxy/happ-android) · [Официальный сайт](https://happ.su/)",
-          "install": "[Google Play](https://play.google.com/store/apps/details?id=com.happproxy) · [GitHub APK](https://github.com/Happ-proxy/happ-android/releases/latest)"
-        },
-        {
           "name": "Hiddify",
           "description": "Open-source мультиплатформенный клиент на sing-box: TUN mode, auto node selection, remote profiles и поддержка VLESS/VMess/Reality/Hysteria2/TUIC/SSH/WireGuard и популярных форматов подписок.",
           "source": "[GitHub](https://github.com/hiddify/hiddify-app) · [Официальный сайт](https://hiddify.com/)",
@@ -1116,22 +1148,10 @@ globalThis.ANDROID_CATALOG = {
           "install": "[GitHub Releases](https://github.com/guardianproject/orbot-android/releases)"
         },
         {
-          "name": "OneXray",
-          "description": "Открытый Xray-клиент с подписками, маршрутизацией и JSON-конфигами; нужен собственный сервер/конфиг.",
-          "source": "[GitHub](https://github.com/YuanDevTeam/OneXray)",
-          "install": "[GitHub Releases](https://github.com/YuanDevTeam/OneXray/releases)"
-        },
-        {
           "name": "WINGS V",
           "description": "Открытый клиент Xray/VLESS, WireGuard, AmneziaWG и VK TURN; маршрутизация по приложениям, профили, плитки быстрых настроек и раздача VPN. При использовании Guardian учитывайте телеметрию и удалённое управление.",
           "source": "[GitHub](https://github.com/WINGS-N/WINGSV)",
           "install": "[GitHub Releases](https://github.com/WINGS-N/WINGSV/releases)"
-        },
-        {
-          "name": "⭐ Рекомендуем — ByeByeDPI / ByeDPI for Android",
-          "description": "Локально запускает ByeDPI и перенаправляет трафик через него для обхода части DPI-фильтрации. Использует Android VPN interface для локального перенаправления, но **не является удалённым VPN-сервисом**: сам по себе не шифрует трафик и не скрывает публичный IP. Root не нужен, поддерживается split tunneling.",
-          "source": "[Текущий проект](https://github.com/romanvht/ByeByeDPI) · [оригинальная реализация](https://github.com/dovecoteescapee/ByeDPIAndroid) · [Официальный сайт](https://byebyedpi.xyz/)",
-          "install": "[GitHub Releases](https://github.com/romanvht/ByeByeDPI/releases/latest)"
         },
         {
           "name": "RKNHardering",
@@ -1210,6 +1230,12 @@ globalThis.ANDROID_CATALOG = {
       "name": "Медиа, звук и стриминг",
       "items": [
         {
+          "name": "⭐ Рекомендуем — CenturyPlay",
+          "description": "Передача системного звука Android на AirPlay-колонки; захват и совместимость зависят от устройства и версии Android.",
+          "source": "[Оригинал](https://github.com/g8row/centuryplay) · [Форк](https://github.com/lgg/centuryplay)",
+          "install": "[Проект / релизы](https://github.com/g8row/centuryplay/releases)"
+        },
+        {
           "name": "YouTube ReVanced / ReVanced Manager",
           "description": "Open-source платформа для патчинга Android-приложений. Чаще всего используется для сборки кастомизированного YouTube-клиента с нужными патчами. Лучше использовать официальный Manager и патчить совместимый APK самостоятельно, а не скачивать случайные pre-patched APK.",
           "source": "[GitHub](https://github.com/ReVanced/revanced-manager) · [Официальный сайт](https://revanced.app/)",
@@ -1244,12 +1270,6 @@ globalThis.ANDROID_CATALOG = {
           "description": "Передаёт звук ПК на Android, позволяет использовать Android-телефон как микрофон для ПК или отправлять Android-аудио на другое устройство. Работает по Wi-Fi и USB и удобен для самодельной low-latency аудиомаршрутизации.",
           "source": "[Официальный сайт](https://audiorelay.net/)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.azefsw.audioconnect) · [Desktop downloads](https://audiorelay.net/downloads)"
-        },
-        {
-          "name": "CenturyPlay",
-          "description": "Передача системного звука Android на AirPlay-колонки; захват и совместимость зависят от устройства и версии Android.",
-          "source": "[Оригинал](https://github.com/g8row/centuryplay) · [Форк](https://github.com/lgg/centuryplay)",
-          "install": "[Проект / релизы](https://github.com/g8row/centuryplay/releases)"
         },
         {
           "name": "Cider",
