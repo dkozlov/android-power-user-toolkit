@@ -116,6 +116,12 @@ globalThis.ANDROID_CATALOG = {
           "install": "[F-Droid](https://f-droid.org/packages/io.github.muntashirakon.AppManager/) · [GitHub Releases](https://github.com/MuntashirAkon/AppManager/releases)"
         },
         {
+          "name": "AppManagerNG",
+          "description": "Open-source package manager for Android 5+: inspect permissions, signatures and components, install split APKs, debloat, freeze and back up apps. Supports no-root, Shizuku, ADB and root modes; advanced actions depend on privileges. Full and FLOSS builds available.",
+          "source": "[GitHub](https://github.com/SysAdminDoc/AppManagerNG)",
+          "install": "[Full APK](https://github.com/SysAdminDoc/AppManagerNG/releases/latest/download/AppManagerNG-reproducible-full-release.apk) · [FLOSS APK](https://github.com/SysAdminDoc/AppManagerNG/releases/latest/download/AppManagerNG-reproducible-floss-release.apk)"
+        },
+        {
           "name": "Aurora Store",
           "description": "Independent open-source Google Play frontend; not affiliated with Google. API changes can break downloads.",
           "source": "[Official source](https://gitlab.com/AuroraOSS/AuroraStore)",
@@ -355,6 +361,12 @@ globalThis.ANDROID_CATALOG = {
           "description": "Offline-capable Markdown and plain-text editor; installable web app on Android, not a native APK.",
           "source": "[Fork](https://github.com/lgg/leaf)",
           "install": "[Web editor](https://lgg.github.io/leaf/editor.html)"
+        },
+        {
+          "name": "SnapCrop",
+          "description": "Screenshot editor for Android 10+: detects new screenshots, auto-crops system bars and borders, supports annotations, OCR, sensitive-text redaction and scrolling capture. Core editing works offline; some capture features require Accessibility or media permissions.",
+          "source": "[GitHub](https://github.com/SysAdminDoc/SnapCrop)",
+          "install": "[GitHub Releases](https://github.com/SysAdminDoc/SnapCrop/releases/latest)"
         }
       ]
     },
@@ -812,6 +824,12 @@ globalThis.ANDROID_CATALOG = {
           "install": "[F-Droid](https://f-droid.org/packages/io.github.muntashirakon.AppManager/) · [GitHub Releases](https://github.com/MuntashirAkon/AppManager/releases)"
         },
         {
+          "name": "AppManagerNG",
+          "description": "Open-source менеджер пакетов для Android 5+: анализ разрешений, подписей и компонентов, установка split APK, debloat, заморозка и резервное копирование приложений. Поддерживает режимы без root, Shizuku, ADB и root; расширенные операции зависят от привилегий. Есть версии Full и FLOSS.",
+          "source": "[GitHub](https://github.com/SysAdminDoc/AppManagerNG)",
+          "install": "[Full APK](https://github.com/SysAdminDoc/AppManagerNG/releases/latest/download/AppManagerNG-reproducible-full-release.apk) · [FLOSS APK](https://github.com/SysAdminDoc/AppManagerNG/releases/latest/download/AppManagerNG-reproducible-floss-release.apk)"
+        },
+        {
           "name": "Aurora Store",
           "description": "Независимый открытый клиент Google Play; не связан с Google. Изменения API могут нарушать загрузки.",
           "source": "[Официальный источник](https://gitlab.com/AuroraOSS/AuroraStore)",
@@ -1051,6 +1069,12 @@ globalThis.ANDROID_CATALOG = {
           "description": "Офлайн-редактор Markdown и текста; устанавливаемое веб-приложение на Android, не нативный APK.",
           "source": "[Форк](https://github.com/lgg/leaf)",
           "install": "[Веб-редактор](https://lgg.github.io/leaf/editor.html)"
+        },
+        {
+          "name": "SnapCrop",
+          "description": "Редактор скриншотов для Android 10+: обнаруживает новые снимки, автоматически обрезает системные панели и рамки, поддерживает аннотации, OCR, скрытие чувствительных данных и длинные скриншоты. Основное редактирование работает офлайн; отдельные функции требуют Accessibility или разрешений на медиа.",
+          "source": "[GitHub](https://github.com/SysAdminDoc/SnapCrop)",
+          "install": "[GitHub Releases](https://github.com/SysAdminDoc/SnapCrop/releases/latest)"
         }
       ]
     },

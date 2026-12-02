@@ -134,3 +134,6 @@ ExKeyMo and AAStore intentionally retain initials per maintainer decision. `node
 - AAStore retained as deprecated; AAAD is the suggested replacement.
 
 - ShiroiKuma Jiyūsagyōban: https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban/blob/custom/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png and https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban/blob/custom/app/src/main/res/values/ic_launcher_background.xml (original adaptive icon layers composed locally as SVG).
+
+- SnapCrop: https://github.com/SysAdminDoc/SnapCrop/blob/main/app/src/main/res/mipmap-xhdpi/ic_launcher.png (upstream launcher PNG).
+- AppManagerNG: https://github.com/SysAdminDoc/AppManagerNG/blob/main/app/src/main/res/mipmap-xhdpi/ic_launcher.png (upstream launcher PNG).
