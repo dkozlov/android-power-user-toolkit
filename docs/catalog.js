@@ -263,6 +263,12 @@ globalThis.ANDROID_CATALOG = {
       "name": "Automation",
       "items": [
         {
+          "name": "⭐ Recommended — ShiroiKuma Jiyūsagyōban",
+          "description": "Open-source Tasker-style Android automation: triggers, tasks, actions, intents, projects, variables and shortcuts. Latest APK is arm64-v8a; uses a separate package ID.",
+          "source": "[GitHub](https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban)",
+          "install": "[GitHub Releases](https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban/releases/latest)"
+        },
+        {
           "name": "MacroDroid",
           "description": "No-code/low-code Android automation based on triggers, actions and constraints. Great for device routines, connectivity changes, notifications, scheduled actions and custom automation flows.",
           "source": "[Official site](https://macrodroid.com/)",
@@ -273,12 +279,6 @@ globalThis.ANDROID_CATALOG = {
           "description": "Powerful visual automation built from flowcharts/blocks. Especially useful for system-state workflows; it exposes blocks such as hardware-keyboard visibility and input-method switching, and can use privileged/ADB-assisted capabilities for deeper Android automation. Free tier supports flows up to its block limit.",
           "source": "[Official site / docs](https://llamalab.com/automate/)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.llamalab.automate)"
-        },
-        {
-          "name": "ShiroiKuma Jiyūsagyōban",
-          "description": "Open-source Tasker-style Android automation: triggers, tasks, actions, intents, projects, variables and shortcuts. Latest APK is arm64-v8a; uses a separate package ID.",
-          "source": "[GitHub](https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban)",
-          "install": "[GitHub Releases](https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban/releases/latest)"
         },
         {
           "name": "Automation (Jens Schröder)",
@@ -304,6 +304,12 @@ globalThis.ANDROID_CATALOG = {
       "name": "Terminals, ADB & SSH",
       "items": [
         {
+          "name": "⭐ Recommended — Termux Launcher (PickleHik3)",
+          "description": "Independent Termux-based terminal-first Android launcher/fork with native sessions/windows, recursive split and floating panes, layouts, workspace restore, TUI-tuned touch/mouse behavior, scrollback copy mode and keyboard-first shortcuts. Especially interesting for tablets and desktop-like terminal workflows. **Experimental/personal project:** its README says it is vibe-coded and explicitly asks for security review. The `com.termux` edition replaces official Termux; the Nix and VAJ editions can install side-by-side.",
+          "source": "[GitHub](https://github.com/PickleHik3/termux-launcher) · [Docs](https://picklehik3.github.io/termux-launcher-site/)",
+          "install": "[GitHub Releases](https://github.com/PickleHik3/termux-launcher/releases)"
+        },
+        {
           "name": "Termius",
           "description": "Polished cross-platform SSH/Mosh/Telnet/SFTP client for remote hosts, with saved hosts/keys, port forwarding, built-in SFTP, multitabs and a mobile keyboard addon. A strong SSH-first option when you want server sessions without maintaining a local Linux environment on Android.",
           "source": "[Official site](https://termius.com/) · [Android feature page](https://www.termius.com/free-ssh-client-for-android)",
@@ -314,12 +320,6 @@ globalThis.ANDROID_CATALOG = {
           "description": "Full terminal and Linux package environment on Android. Useful for SSH, scripting, Git, Python, local services and command-line tooling without a traditional Linux installation.",
           "source": "[GitHub](https://github.com/termux/termux-app)",
           "install": "[F-Droid](https://f-droid.org/packages/com.termux/) · [GitHub Releases](https://github.com/termux/termux-app/releases)"
-        },
-        {
-          "name": "Termux Launcher (PickleHik3)",
-          "description": "Independent Termux-based terminal-first Android launcher/fork with native sessions/windows, recursive split and floating panes, layouts, workspace restore, TUI-tuned touch/mouse behavior, scrollback copy mode and keyboard-first shortcuts. Especially interesting for tablets and desktop-like terminal workflows. **Experimental/personal project:** its README says it is vibe-coded and explicitly asks for security review. The `com.termux` edition replaces official Termux; the Nix and VAJ editions can install side-by-side.",
-          "source": "[GitHub](https://github.com/PickleHik3/termux-launcher) · [Docs](https://picklehik3.github.io/termux-launcher-site/)",
-          "install": "[GitHub Releases](https://github.com/PickleHik3/termux-launcher/releases)"
         },
         {
           "name": "aShell You",
@@ -971,6 +971,12 @@ globalThis.ANDROID_CATALOG = {
       "name": "Автоматизация",
       "items": [
         {
+          "name": "⭐ Рекомендуем — ShiroiKuma Jiyūsagyōban",
+          "description": "Open-source Android-автоматизация в стиле Tasker: триггеры, задачи, действия, intents, проекты, переменные и ярлыки. APK последнего релиза — для arm64-v8a; отдельный package ID.",
+          "source": "[GitHub](https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban)",
+          "install": "[GitHub Releases](https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban/releases/latest)"
+        },
+        {
           "name": "MacroDroid",
           "description": "No-code/low-code автоматизация Android на базе triggers, actions и constraints. Подходит для системных рутин, сети, уведомлений, расписаний и сложных сценариев без написания полноценного приложения.",
           "source": "[Официальный сайт](https://macrodroid.com/)",
@@ -981,12 +987,6 @@ globalThis.ANDROID_CATALOG = {
           "description": "Мощная визуальная автоматизация на flowchart-блоках. Особенно удобна для сценариев по системным состояниям; есть блоки вроде определения hardware keyboard и смены input method, плюс privileged/ADB-assisted возможности для более глубоких действий. Бесплатной версии хватает для небольших flows в пределах лимита блоков.",
           "source": "[Официальный сайт / документация](https://llamalab.com/automate/)",
           "install": "[Google Play](https://play.google.com/store/apps/details?id=com.llamalab.automate)"
-        },
-        {
-          "name": "ShiroiKuma Jiyūsagyōban",
-          "description": "Open-source Android-автоматизация в стиле Tasker: триггеры, задачи, действия, intents, проекты, переменные и ярлыки. APK последнего релиза — для arm64-v8a; отдельный package ID.",
-          "source": "[GitHub](https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban)",
-          "install": "[GitHub Releases](https://github.com/ShiroiKuma0/shiroikuma-jiyusagyoban/releases/latest)"
         },
         {
           "name": "Automation (Jens Schröder)",
@@ -1012,6 +1012,12 @@ globalThis.ANDROID_CATALOG = {
       "name": "Терминалы, ADB и SSH",
       "items": [
         {
+          "name": "⭐ Рекомендуем — Termux Launcher (PickleHik3)",
+          "description": "Независимый terminal-first Android launcher/форк на базе Termux: нативные sessions/windows, рекурсивные split panes и floating panes, layouts, восстановление workspace, улучшенная работа touch/mouse с TUI, scrollback copy mode и keyboard-first shortcuts. Особенно интересен для планшета и desktop-like работы в терминале. **Экспериментальный личный проект:** автор прямо пишет, что проект vibe-coded, и просит security review. Edition `com.termux` заменяет официальный Termux; Nix и VAJ editions могут ставиться рядом.",
+          "source": "[GitHub](https://github.com/PickleHik3/termux-launcher) · [Документация](https://picklehik3.github.io/termux-launcher-site/)",
+          "install": "[GitHub Releases](https://github.com/PickleHik3/termux-launcher/releases)"
+        },
+        {
           "name": "Termius",
           "description": "Удобный кроссплатформенный SSH/Mosh/Telnet/SFTP-клиент для удалённых серверов: сохранённые хосты/ключи, port forwarding, встроенный SFTP, несколько терминальных вкладок и мобильный keyboard addon. Хороший SSH-first вариант, когда нужны серверные сессии без локального Linux-окружения на Android.",
           "source": "[Официальный сайт](https://termius.com/) · [Возможности Android](https://www.termius.com/free-ssh-client-for-android)",
@@ -1022,12 +1028,6 @@ globalThis.ANDROID_CATALOG = {
           "description": "Полноценный terminal + Linux package environment на Android. Полезен для SSH, скриптов, Git, Python, локальных сервисов и CLI-инструментов без отдельной Linux-системы.",
           "source": "[GitHub](https://github.com/termux/termux-app)",
           "install": "[F-Droid](https://f-droid.org/packages/com.termux/) · [GitHub Releases](https://github.com/termux/termux-app/releases)"
-        },
-        {
-          "name": "Termux Launcher (PickleHik3)",
-          "description": "Независимый terminal-first Android launcher/форк на базе Termux: нативные sessions/windows, рекурсивные split panes и floating panes, layouts, восстановление workspace, улучшенная работа touch/mouse с TUI, scrollback copy mode и keyboard-first shortcuts. Особенно интересен для планшета и desktop-like работы в терминале. **Экспериментальный личный проект:** автор прямо пишет, что проект vibe-coded, и просит security review. Edition `com.termux` заменяет официальный Termux; Nix и VAJ editions могут ставиться рядом.",
-          "source": "[GitHub](https://github.com/PickleHik3/termux-launcher) · [Документация](https://picklehik3.github.io/termux-launcher-site/)",
-          "install": "[GitHub Releases](https://github.com/PickleHik3/termux-launcher/releases)"
         },
         {
           "name": "aShell You",
