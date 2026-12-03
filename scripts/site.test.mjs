@@ -1,0 +1,9 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync,existsSync} from 'node:fs';
+import {runInNewContext} from 'node:vm';
+const read=p=>readFileSync(p,'utf8');
+const sandbox={};runInNewContext(read('docs/catalog.js'),sandbox);runInNewContext(read('docs/metadata.js'),sandbox);
+test('explicit metadata and unknown license',()=>{const tags=app=>Array.from(sandbox.CATALOG_BADGES(app,'en'));assert.deepEqual(tags({name:'Example',description:'Unknown',source:'[GitHub](https://github.com/example/example)',install:''}),[]);assert.ok(tags({name:'Example',description:'Open-source app',source:'',install:''}).includes('Open source'));assert.ok(tags({name:'Example',description:'Closed-source app',source:'',install:''}).includes('Closed source'));assert.ok(tags({name:'Example',description:'Free trial',source:'',install:''}).includes('Trial'));});
+test('bilingual guide routes and sitemap exist',()=>{for(const lang of ['en','ru'])for(const guide of sandbox.ANDROID_CATALOG.guides[lang]){const route=guide.path.replace(/-ru\.md$|\.md$/,lang==='ru'?'/ru/':'/');const page=read('docs/'+route+'index.html');assert.ok(page.includes('<html lang="'+lang+'"'));assert.ok(page.includes('<h1'));assert.ok(page.includes('<table>'));assert.ok(page.includes('<pre><code>'));assert.ok(read('docs/sitemap.xml').includes(route));}assert.ok(existsSync('docs/tools/ru/index.html'));assert.ok(existsSync('docs/tools/index.html'));});
+test('site controls and external tools are present',()=>{const html=read('docs/index.html'),app=read('docs/app.js');assert.ok(html.includes('id="tools-tab"'));assert.ok(html.includes('id="suggest"'));assert.ok(app.includes('navigator.clipboard'));for(const lang of ['','ru/']){const page=read('docs/tools/'+lang+'index.html');assert.ok(page.includes('https://lgg.github.io/toolbox/display/'));assert.ok(page.includes('android-tools'));}});

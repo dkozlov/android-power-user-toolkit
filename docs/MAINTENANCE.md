@@ -137,3 +137,19 @@ ExKeyMo and AAStore intentionally retain initials per maintainer decision. `node
 
 - SnapCrop: https://github.com/SysAdminDoc/SnapCrop/blob/main/app/src/main/res/mipmap-xhdpi/ic_launcher.png (upstream launcher PNG).
 - AppManagerNG: https://github.com/SysAdminDoc/AppManagerNG/blob/main/app/src/main/res/mipmap-xhdpi/ic_launcher.png (upstream launcher PNG).
+
+## Static guide pages, Tools Hub and metadata
+
+After changing either README or an existing guide, regenerate both outputs from the repository root:
+
+```sh
+node scripts/generate-catalog.mjs
+node scripts/generate-pages.mjs
+node scripts/generate-catalog.mjs --check
+node scripts/generate-pages.mjs --check
+node --test scripts/site.test.mjs
+````
+
+Guide Markdown remains authoritative. The static page generator supports the repository's headings, paragraphs, bold/italic, links, lists, tables, blockquotes and fenced code; HTML is escaped. Guide pages use `guides/<slug>/` and `guides/<slug>/ru/`; keep slugs stable. If adding a guide later, add its bilingual README index entries and regenerate. Remove obsolete generated directories explicitly if a guide is retired. Tools Hub uses `tools/` and `tools/ru/`. Universal utilities link to Toolbox; register Android-specific modules in `docs/tools/registry.js` with slug and en/ru name/description, and place a static module at `docs/tools/<slug>/index.html`. Use the shared stylesheet and preference script for modules with the corresponding page controls. Add any new public module routes to the sitemap generator. No duplicate utility implementations.
+
+Badges are conservative and use explicit catalog statements plus narrowly scoped app-specific metadata in `docs/metadata.js`; unverified licensing or pricing is left unlabelled. Do not equate GitHub hosting with open source. The copy buttons use Clipboard API with manual-copy fallback. Suggest an app opens a prefilled GitHub issue; it does not submit automatically. PWA/offline and a unified metadata source are separate issues #6 and #7. No custom CI or automated link checker.

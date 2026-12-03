@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>Use another Android device as a real wireless secondary display | Android Power User Toolkit</title><meta name="description" content="Creates an independent Android virtual display, streams it to another phone/tablet with touch input, and can keep working alongside vendor desktop/PC modes. Includes the Lenovo PC Mode workaround and the Shizuku/MediaTek issue we hit in testing."><link rel="canonical" href="https://lgg.github.io/android-power-user-toolkit/guides/android-wireless-secondary-display/"><link rel="alternate" hreflang="en" href="https://lgg.github.io/android-power-user-toolkit/guides/android-wireless-secondary-display/"><link rel="alternate" hreflang="ru" href="https://lgg.github.io/android-power-user-toolkit/guides/android-wireless-secondary-display/ru/"><link rel="icon" href="../../assets/logo.svg"><script>try{const t=localStorage.getItem("android-toolkit.theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch{}</script><link rel="stylesheet" href="../../style.css"><script defer src="../../page.js"></script></head><body><main><header><a class="brand" href="../../"><img src="../../assets/logo.svg" alt="" width="34" height="34"><span>Android Power User Toolkit</span></a><div class="controls"><a class="icon" id="page-lang" hreflang="ru" href="../../guides/android-wireless-secondary-display/ru/" aria-label="Switch to Russian">🇷🇺</a><button type="button" id="page-theme" aria-label="Switch theme">☾</button><a class="icon" href="https://github.com/lgg/android-power-user-toolkit" aria-label="GitHub">GH</a></div></header><nav class="views" aria-label="Catalog"><a href="../../#apps">Apps</a><a href="../../#guides" aria-current="page">Guides</a><a href="../../tools/">Tools</a></nav><article class="guide-page"><a class="back" href="../../#guides">← All guides</a><h1 id="section-1">Use Another Android Device as a Real Wireless Secondary Display</h1><nav class="guide-toc" aria-label="Contents"><a href="#section-2">Tested setup</a><a href="#section-3">What each app does</a><a href="#section-5">Requirements</a><a href="#section-6">Downloads</a><a href="#section-9">Step 1 — Start Shizuku</a><a href="#section-10">Step 2 — Create the virtual display in Mirror</a><a href="#section-11">Step 3 — Connect Moonlight</a><a href="#section-12">Step 4 — Keep Extend&#39;s Managed Virtual Display Mode OFF</a><a href="#section-13">Step 5 — Give MagicDesk working shell access</a><a href="#section-14">Step 6 — Test task moving before enabling an OEM desktop mode</a><a href="#section-15">Step 7 — Use it together with Lenovo PC Mode or another OEM desktop mode</a><a href="#section-16">Important Lenovo PC Mode behavior we observed</a><a href="#section-19">Shizuku 13.6.0 + MediaTek UserService problem</a><a href="#section-23">Troubleshooting</a><a href="#section-24">Extend vs MagicDesk</a><a href="#section-25">Why this is better than simple screen mirroring</a><a href="#section-26">Related projects</a><a href="#section-27">Tested, not guaranteed</a></nav>
+<p><a href="../../guides/android-wireless-secondary-display/ru/">Русская версия</a></p>
+<p>This guide shows how to turn another Android phone or tablet into a <strong>real independent secondary display</strong> for an Android host device — not just a mirror.</p>
+<p>The result is a setup where:</p>
+<ul><li>the host Android device keeps its own screen;</li><li>a second Android device receives a separate virtual display over Wi-Fi;</li><li>apps can run independently on that virtual display;</li><li>touch input from the receiver can control the remote display;</li><li>vendor desktop modes such as Lenovo PC Mode can remain enabled while selected running apps are moved to the wireless display.</li></ul>
+<p>This is the setup we arrived at after testing several Android multi-display approaches.</p>
+<h2 id="section-2">Tested setup</h2>
+<p>The complete workflow was verified on <strong>2026-10-01</strong> with:</p>
+<ul><li><strong>Host:</strong> Lenovo Xiaoxin Pad Pro 12.7 (2025)</li><li><strong>Model:</strong> TB375FC</li><li><strong>SoC:</strong> MediaTek Dimensity 8300</li><li><strong>OS:</strong> Android 15</li><li><strong>Firmware:</strong> ZUXOS 1.1.04.287</li><li><strong>Vendor desktop mode:</strong> Lenovo PC Mode</li><li><strong>MagicDesk:</strong> 1.13 (build 214)</li><li><strong>Working Shizuku version after troubleshooting:</strong> 13.5.4</li><li><strong>Receiver:</strong> Android phone running Moonlight</li></ul>
+<p>It should not be treated as Lenovo-only. The core mechanism uses standard Android virtual-display/task APIs through Shizuku and should be useful on other compatible Android devices as well. OEM firmware can still change multi-display behavior, so some devices may need additional troubleshooting.</p>
+<h2 id="section-3">What each app does</h2>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th scope="col">App</th><th scope="col">Role</th></tr></thead><tbody><tr><td><a href="https://github.com/RikkaApps/Shizuku">Shizuku</a></td><td>Provides privileged Android system API access without requiring full root.</td></tr><tr><td><a href="https://github.com/jqssun/android-display-mirror">Mirror</a></td><td>Creates the virtual display and exposes it through a built-in Sunshine server. Display creation/streaming can work without Shizuku, but <strong>remote input requires Shizuku</strong>.</td></tr><tr><td><a href="https://github.com/jqssun/android-display-extend">Extend</a></td><td>Optional but useful display manager for resolution/DPI, app placement and input/display controls.</td></tr><tr><td><a href="https://github.com/moonlight-stream/moonlight-android">Moonlight</a></td><td>Runs on the second Android device and displays/controls the Sunshine stream.</td></tr><tr><td><a href="https://github.com/mekhontsev/magicdesk">MagicDesk</a></td><td>Moves <strong>already-running Android tasks</strong> from one display to another. This is the important workaround for OEM desktop modes that intercept normal app launches.</td></tr></tbody></table></div>
+<h3 id="section-4">Why MagicDesk matters</h3>
+<p>A normal &quot;launch this app on display X&quot; request can be intercepted by an OEM desktop environment.</p>
+<p>That is exactly what happened in our Lenovo PC Mode test: when PC Mode was already running, <strong>Extend → Cast Applications</strong> caused Lenovo to open the application as a PC Mode window on the main tablet instead of placing it on the virtual Sunshine display.</p>
+<p>MagicDesk solves a different problem: it can take an <strong>existing running Android task</strong> and move that task to another display. That avoided Lenovo&#39;s new-launch interception in our test.</p>
+<h2 id="section-5">Requirements</h2>
+<p>For the exact workflow below:</p>
+<ul><li>host device running <strong>Android 14+</strong> for current MagicDesk builds;</li><li>Developer Options enabled;</li><li>Shizuku started through Wireless Debugging, USB debugging or root <strong>if you want remote input and the MagicDesk task-moving workflow</strong>;</li><li>host and receiver on the same local network for the easiest Moonlight setup;</li><li>Moonlight installed on the receiver;</li><li>Mirror, Extend and MagicDesk installed on the host.</li></ul>
+<p>If you use a VPN on either device, temporarily disable it during initial setup if Moonlight discovery or pairing does not work. A VPN can work later if local-LAN traffic is bypassed correctly.</p>
+<h2 id="section-6">Downloads</h2>
+<h3 id="section-7">Host Android device</h3>
+<ul><li>Shizuku: <a href="https://github.com/RikkaApps/Shizuku/releases">https://github.com/RikkaApps/Shizuku/releases</a><ul><li>If you hit the specific UserService timeout described below on Shizuku 13.6.0, tested fallback: <a href="https://github.com/RikkaApps/Shizuku/releases/tag/v13.5.4">https://github.com/RikkaApps/Shizuku/releases/tag/v13.5.4</a></li></ul></li><li>Mirror: <a href="https://github.com/jqssun/android-display-mirror/releases/latest">https://github.com/jqssun/android-display-mirror/releases/latest</a></li><li>Extend: <a href="https://github.com/jqssun/android-display-extend/releases/latest">https://github.com/jqssun/android-display-extend/releases/latest</a></li><li>MagicDesk: <a href="https://github.com/mekhontsev/magicdesk/releases/latest">https://github.com/mekhontsev/magicdesk/releases/latest</a></li></ul>
+<h3 id="section-8">Receiver Android device</h3>
+<ul><li>Moonlight: <a href="https://play.google.com/store/apps/details?id=com.limelight">https://play.google.com/store/apps/details?id=com.limelight</a></li><li>Source/releases: <a href="https://github.com/moonlight-stream/moonlight-android">https://github.com/moonlight-stream/moonlight-android</a></li></ul>
+<h2 id="section-9">Step 1 — Start Shizuku</h2>
+<p>On Android 11+ the easiest non-root method is usually Wireless Debugging:</p>
+<ol><li>Enable <strong>Developer options</strong>.</li><li>Enable <strong>Wireless debugging</strong>.</li><li>Open Shizuku.</li><li>Pair Shizuku with Android using <strong>Pair device with pairing code</strong>.</li><li>Start Shizuku.</li><li>Confirm that Shizuku reports that the service is running.</li></ol>
+<p>Authorize Mirror, Extend and MagicDesk when they request Shizuku access. Mirror can create/stream a virtual display without Shizuku, but its upstream documentation states that <strong>remote input requires Shizuku</strong>; MagicDesk also needs privileged access for global running-task queries and task transfers.</p>
+<h2 id="section-10">Step 2 — Create the virtual display in Mirror</h2>
+<p>Open <strong>Mirror</strong> on the host and start a virtual display using the built-in Sunshine path.</p>
+<p>Recommended starting settings from our test:</p>
+<ul><li><strong>Send input to external display:</strong> ON</li><li><strong>Use H.265:</strong> OFF initially for maximum compatibility; enable later if both devices handle it well</li><li><strong>Show cursor location:</strong> OFF</li><li><strong>Auto connect Moonlight beta:</strong> OFF while setting up manually</li></ul>
+<p>Mirror should create an Android display named something similar to:</p>
+<pre><code>Sunshine [13]</code></pre>
+<p>The numeric display ID is temporary and can change whenever the virtual display is recreated.</p>
+<h2 id="section-11">Step 3 — Connect Moonlight</h2>
+<p>On the receiver:</p>
+<ol><li>Open Moonlight.</li><li>Pair/connect to the Sunshine server exposed by Mirror.</li><li>Start the stream.</li></ol>
+<p>At this stage Moonlight may display:</p>
+<blockquote>Please select application to cast via the managed display or use mirror only mode.</blockquote>
+<p>That is <strong>normal</strong>. It means the virtual display exists and is being streamed, but Android has not placed an application on it yet.</p>
+<p>For direct touchscreen-style interaction rather than relative trackpad behavior, disable:</p>
+<p><strong>Moonlight → Use touchscreen as a trackpad</strong></p>
+<p>if that option is enabled on your receiver.</p>
+<h2 id="section-12">Step 4 — Keep Extend&#39;s Managed Virtual Display Mode OFF</h2>
+<p>Extend can see the display created by Mirror and is useful for inspecting/configuring it.</p>
+<p>However, in our tested configuration, enabling:</p>
+<p><strong>Managed Virtual Display Mode</strong></p>
+<p>caused Moonlight to disconnect and broke the working Mirror/Sunshine display lifecycle until the stream was restarted.</p>
+<p>For this setup, leave <strong>Managed Virtual Display Mode OFF</strong>.</p>
+<p>The virtual display should remain owned by Mirror/Sunshine.</p>
+<h2 id="section-13">Step 5 — Give MagicDesk working shell access</h2>
+<p>Open MagicDesk.</p>
+<p>The important state is:</p>
+<pre><code>Access: shell
+Service UID: 2000</code></pre>
+<p>Typical configuration:</p>
+<ul><li><strong>Settings → Integrations → Privileged service:</strong> Shizuku</li><li><strong>Settings → Limits → Maximum access:</strong> Shell</li></ul>
+<p>After changing MagicDesk startup/integration settings, use <strong>Exit MagicDesk</strong> and reopen it rather than only swiping it away from Recents.</p>
+<p>Do <strong>not</strong> start MagicDesk Desktop just for this guide. We only need its independent display/task tools.</p>
+<h2 id="section-14">Step 6 — Test task moving before enabling an OEM desktop mode</h2>
+<p>Before involving Lenovo PC Mode, DeX, or another vendor desktop shell:</p>
+<ol><li>Make sure Mirror/Sunshine is running.</li><li>Make sure Moonlight is connected.</li><li>Open an app such as Chrome on the host.</li><li>Open MagicDesk.</li><li>Select the <strong>Sunshine [X]</strong> display.</li><li>Open <strong>Apps</strong>.</li><li>Switch to <strong>Running applications</strong>.</li><li>Select Chrome.</li></ol>
+<p>MagicDesk should show an action similar to:</p>
+<pre><code>Move from display 0 (task 123)</code></pre>
+<p>Select it.</p>
+<p>Chrome should disappear from the host display and appear on the Moonlight receiver without a cold restart.</p>
+<p>If this works, the core Android-to-Android extended-display setup is working.</p>
+<h2 id="section-15">Step 7 — Use it together with Lenovo PC Mode or another OEM desktop mode</h2>
+<p>Now test the vendor desktop environment.</p>
+<ol><li>Keep Mirror/Sunshine and Moonlight running.</li><li>Enable the vendor desktop mode — for our tested device, <strong>Lenovo PC Mode</strong>.</li><li>Open the application you want on the host/PC Mode desktop.</li><li>Return to MagicDesk.</li><li>Select the virtual <strong>Sunshine [X]</strong> display.</li><li>Open <strong>Apps → Running applications</strong>.</li><li>Find the already-running application.</li><li>Choose <strong>Move from display 0 ...</strong>.</li></ol>
+<p>On our Lenovo TB375FC, this successfully moved the existing Chrome task from Lenovo PC Mode to the Sunshine virtual display while PC Mode remained active.</p>
+<p>That gives you:</p>
+<pre><code>Host tablet
+├── Main physical display → Lenovo PC Mode
+└── Virtual Sunshine display → independent Android app
+                                  │
+                                  └── Wi-Fi → Moonlight → second phone/tablet</code></pre>
+<h2 id="section-16">Important Lenovo PC Mode behavior we observed</h2>
+<h3 id="section-17">What did not work</h3>
+<p>With Lenovo PC Mode already enabled:</p>
+<p><strong>Extend → Cast Applications → app</strong></p>
+<p>was intercepted by Lenovo and the app opened as a window on the main PC Mode desktop instead of on the Sunshine virtual display.</p>
+<h3 id="section-18">What did work</h3>
+<p>Two approaches worked:</p>
+<ol><li><strong>Pre-cast an app before enabling PC Mode.</strong>  <br>The app already living on the virtual display survived after PC Mode was enabled.</li></ol>
+<ol><li><strong>Better: move an already-running task with MagicDesk.</strong>  <br>This allows PC Mode to be enabled first, then lets you move selected live tasks to Sunshine afterwards.</li></ol>
+<p>The second approach is the most useful workflow.</p>
+<h2 id="section-19">Shizuku 13.6.0 + MediaTek UserService problem</h2>
+<p>This was the hardest issue in our test.</p>
+<h3 id="section-20">Symptoms</h3>
+<p>Shizuku itself looked healthy and Mirror/Extend could use it, but MagicDesk stayed at:</p>
+<pre><code>Access: none
+Privileged service is connecting</code></pre>
+<p>MagicDesk Diagnostics showed:</p>
+<pre><code>Privileged runtime: unavailable
+WARN [SHELL-001] Privileged command service: Privileged service is connecting
+Timed out waiting for privileged service binding</code></pre>
+<p>The tested device was a <strong>MediaTek Dimensity 8300</strong> device running <strong>Shizuku 13.6.0.r1086</strong>.</p>
+<h3 id="section-21">Fix that worked for us</h3>
+<p>Downgrading Shizuku to:</p>
+<p><strong>13.5.4</strong></p>
+<p>immediately fixed MagicDesk&#39;s privileged UserService binding after Shizuku and MagicDesk were restarted and permissions were granted again.</p>
+<p>After that MagicDesk reported shell access and task moving worked.</p>
+<p>At the time of this test (<strong>2026-10-01</strong>), Shizuku 13.6.0 was the latest release and there were multiple open upstream reports relevant to this failure mode:</p>
+<ul><li><a href="https://github.com/RikkaApps/Shizuku/issues/1198">#1198 — User services don&#39;t work on MediaTek devices</a></li><li><a href="https://github.com/RikkaApps/Shizuku/issues/2443">#2443 — Shizuku hangs / stops responding to shell commands after Wi-Fi state changes (regression in 13.6.0)</a></li><li><a href="https://github.com/RikkaApps/Shizuku/issues/2463">#2463 — Had to downgrade from 13.6.0 to 13.5.4 after encountering problems</a></li></ul>
+<p>Issue #2463 also reports the unusual situation where the <strong>13.6.0 app UI still shows “Version 13.5, adb”</strong>. We observed the same mismatch on the tested Lenovo before downgrading.</p>
+<h3 id="section-22">Recommendation</h3>
+<p>Do <strong>not</strong> blindly pin every device forever to Shizuku 13.5.4.</p>
+<p>Start with the current Shizuku release. If all of these are true:</p>
+<ul><li>Shizuku says it is running;</li><li>MagicDesk permission has been granted;</li><li>MagicDesk remains stuck on <code>Privileged service is connecting</code>;</li><li>Diagnostics show a privileged service binding timeout;</li><li>especially if the device uses a MediaTek SoC;</li></ul>
+<p>then testing the official <a href="https://github.com/RikkaApps/Shizuku/releases/tag/v13.5.4">Shizuku 13.5.4 release</a> is a very worthwhile troubleshooting step.</p>
+<p>Because this is version- and firmware-sensitive, do not downgrade unless the symptoms match. Future Shizuku releases may fix the regression; check the upstream issues and current release notes first.</p>
+<h2 id="section-23">Troubleshooting</h2>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th scope="col">Problem</th><th scope="col">What to check</th></tr></thead><tbody><tr><td>Moonlight sees the host but only shows the &quot;select application&quot; message</td><td>Normal until a task is placed on the virtual display. Move/cast an app to Sunshine.</td></tr><tr><td>Touch acts like a laptop touchpad instead of direct touch</td><td>Disable <strong>Use touchscreen as a trackpad</strong> in Moonlight.</td></tr><tr><td>Moonlight cannot discover/pair</td><td>Put both devices on the same LAN; temporarily disable VPNs/firewalls; connect manually if needed.</td></tr><tr><td>Virtual display disappears/reappears with another number</td><td>Normal. Display IDs such as 8, 13, 14 are not permanent. Re-select the current Sunshine display in MagicDesk/Extend.</td></tr><tr><td>Extend casts back into Lenovo PC Mode instead of Sunshine</td><td>Use MagicDesk <strong>Running applications</strong> to move the already-running task instead of launching a new one.</td></tr><tr><td>Moonlight disconnects after enabling Extend Managed Virtual Display Mode</td><td>Disable Managed Virtual Display Mode and let Mirror own the virtual display. Restart Mirror/Sunshine if necessary.</td></tr><tr><td>MagicDesk says <code>Access: none</code> even though Shizuku permission was granted</td><td>Check Shizuku is running, MagicDesk integration is set to Shizuku, Maximum access is Shell, then <strong>Exit MagicDesk</strong> and reopen.</td></tr><tr><td>MagicDesk Diagnostics says <code>Timed out waiting for privileged service binding</code> on MediaTek</td><td>If using Shizuku 13.6.x, test 13.5.4. This fixed the exact issue on our TB375FC.</td></tr><tr><td>App refuses to move or crashes on secondary display</td><td>Some apps/OEM frameworks do not behave correctly on secondary displays. Test another app to separate app-specific behavior from display-stack problems.</td></tr></tbody></table></div>
+<h2 id="section-24">Extend vs MagicDesk</h2>
+<p>These tools overlap, but they are not identical.</p>
+<p><strong>Extend</strong> is excellent for:</p>
+<ul><li>selecting displays;</li><li>launching/casting apps to a target display;</li><li>resolution/DPI/orientation management;</li><li>touchpad/touchscreen/input tools.</li></ul>
+<p><strong>MagicDesk</strong> is especially useful here because it can:</p>
+<ul><li>enumerate live running tasks;</li><li><strong>move a specific existing task to another display</strong>.</li></ul>
+<p>That distinction is what made the Lenovo PC Mode setup work.</p>
+<h2 id="section-25">Why this is better than simple screen mirroring</h2>
+<p>Traditional screen mirroring shows the same content twice.</p>
+<p>This setup creates a separate Android <code>VirtualDisplay</code>, so the receiver can show an application that is not visible on the host&#39;s physical screen.</p>
+<p>That means a tablet can effectively become:</p>
+<ul><li>display 1: OEM desktop/PC mode;</li><li>display 2: another Android tablet;</li><li>display 3: potentially another virtual/physical display, subject to device/firmware limits.</li></ul>
+<h2 id="section-26">Related projects</h2>
+<ul><li>Mirror: <a href="https://github.com/jqssun/android-display-mirror">https://github.com/jqssun/android-display-mirror</a></li><li>Extend: <a href="https://github.com/jqssun/android-display-extend">https://github.com/jqssun/android-display-extend</a></li><li>Shizuku: <a href="https://github.com/RikkaApps/Shizuku">https://github.com/RikkaApps/Shizuku</a></li><li>Moonlight Android: <a href="https://github.com/moonlight-stream/moonlight-android">https://github.com/moonlight-stream/moonlight-android</a></li><li>MagicDesk: <a href="https://github.com/mekhontsev/magicdesk">https://github.com/mekhontsev/magicdesk</a></li></ul>
+<h2 id="section-27">Tested, not guaranteed</h2>
+<p>Android multi-display behavior is heavily affected by:</p>
+<ul><li>OEM firmware;</li><li>Android version;</li><li>desktop-mode implementation;</li><li>application support for secondary displays;</li><li>Shizuku/system API changes.</li></ul>
+<p>The Lenovo TB375FC result proves the workflow can work even when the OEM&#39;s own desktop mode does not expose the desired extended-display behavior, but other devices may behave differently.</p>
+<p>If you confirm another device/ROM combination, please open a PR or issue with the model, Android version, firmware, Shizuku version, and what worked.</p><aside class="guide-related"><h2>Related tools</h2><a href="https://lgg.github.io/toolbox/display/">Display PPI / DPI in Toolbox</a></aside><p><a href="https://github.com/lgg/android-power-user-toolkit/blob/master/guides/android-wireless-secondary-display.md">View original Markdown</a></p></article><footer><a href="https://github.com/lgg/android-power-user-toolkit">GitHub source</a><a href="https://github.com/lgg/android-power-user-toolkit/blob/master/LICENSE">CC BY-NC 4.0</a></footer></main></body></html>

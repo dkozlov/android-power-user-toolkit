@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>Использовать другое Android-устройство как настоящий беспроводной второй экран | Android Power User Toolkit</title><meta name="description" content="Создаёт независимый Android virtual display, стримит его на другой телефон/планшет с тач-управлением и может работать одновременно с фирменными desktop/PC mode. Включает найденный workaround для Lenovo PC Mode и проблему Shizuku/MediaTek, с которой мы столкнулись."><link rel="canonical" href="https://lgg.github.io/android-power-user-toolkit/guides/android-wireless-secondary-display/ru/"><link rel="alternate" hreflang="en" href="https://lgg.github.io/android-power-user-toolkit/guides/android-wireless-secondary-display/"><link rel="alternate" hreflang="ru" href="https://lgg.github.io/android-power-user-toolkit/guides/android-wireless-secondary-display/ru/"><link rel="icon" href="../../../assets/logo.svg"><script>try{const t=localStorage.getItem("android-toolkit.theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch{}</script><link rel="stylesheet" href="../../../style.css"><script defer src="../../../page.js"></script></head><body><main><header><a class="brand" href="../../../"><img src="../../../assets/logo.svg" alt="" width="34" height="34"><span>Android Power User Toolkit</span></a><div class="controls"><a class="icon" id="page-lang" hreflang="en" href="../../../guides/android-wireless-secondary-display/" aria-label="Переключить на английский">🇬🇧</a><button type="button" id="page-theme" aria-label="Переключить тему">☾</button><a class="icon" href="https://github.com/lgg/android-power-user-toolkit" aria-label="GitHub">GH</a></div></header><nav class="views" aria-label="Каталог"><a href="../../../#apps">Приложения</a><a href="../../../#guides" aria-current="page">Гайды</a><a href="../../../tools/ru/">Инструменты</a></nav><article class="guide-page"><a class="back" href="../../../#guides">← Все гайды</a><h1 id="section-1">Как использовать другое Android-устройство как настоящий беспроводной второй экран</h1><nav class="guide-toc" aria-label="Содержание"><a href="#section-2">Проверенная конфигурация</a><a href="#section-3">За что отвечает каждое приложение</a><a href="#section-5">Требования</a><a href="#section-6">Скачивание</a><a href="#section-9">Шаг 1 — Запускаем Shizuku</a><a href="#section-10">Шаг 2 — Создаём виртуальный дисплей в Mirror</a><a href="#section-11">Шаг 3 — Подключаем Moonlight</a><a href="#section-12">Шаг 4 — Не включаем Managed Virtual Display Mode в Extend</a><a href="#section-13">Шаг 5 — Даём MagicDesk нормальный shell-доступ</a><a href="#section-14">Шаг 6 — Проверяем перенос task до включения OEM desktop mode</a><a href="#section-15">Шаг 7 — Используем вместе с Lenovo PC Mode или другим OEM desktop mode</a><a href="#section-16">Поведение Lenovo PC Mode, которое мы обнаружили</a><a href="#section-19">Проблема Shizuku 13.6.0 + MediaTek UserService</a><a href="#section-23">Troubleshooting</a><a href="#section-24">Extend и MagicDesk — не одно и то же</a><a href="#section-25">Почему это лучше обычного screen mirroring</a><a href="#section-26">Связанные проекты</a><a href="#section-27">Проверено, но не гарантировано на каждом Android</a></nav>
+<p><a href="../../../guides/android-wireless-secondary-display/">English version</a></p>
+<p>Этот гайд показывает, как превратить другой Android-телефон или планшет в <strong>настоящий независимый второй экран</strong> для Android-устройства — не просто зеркалирование.</p>
+<p>В результате:</p>
+<ul><li>основной Android-девайс продолжает использовать свой экран;</li><li>второй Android-девайс получает отдельный виртуальный дисплей по Wi-Fi;</li><li>приложения могут независимо работать на этом виртуальном дисплее;</li><li>тач на принимающем устройстве может управлять удалённым экраном;</li><li>фирменные desktop/PC-режимы вроде Lenovo PC Mode могут оставаться включёнными, а отдельные уже запущенные приложения можно переносить на беспроводной экран.</li></ul>
+<p>Это рабочая схема, к которой мы пришли после тестирования нескольких вариантов Android multi-display.</p>
+<h2 id="section-2">Проверенная конфигурация</h2>
+<p>Полная схема была проверена <strong>2026-10-01</strong> на:</p>
+<ul><li><strong>Основное устройство:</strong> Lenovo Xiaoxin Pad Pro 12.7 (2025)</li><li><strong>Модель:</strong> TB375FC</li><li><strong>SoC:</strong> MediaTek Dimensity 8300</li><li><strong>ОС:</strong> Android 15</li><li><strong>Прошивка:</strong> ZUXOS 1.1.04.287</li><li><strong>Фирменный desktop mode:</strong> Lenovo PC Mode</li><li><strong>MagicDesk:</strong> 1.13 (build 214)</li><li><strong>Рабочая версия Shizuku после troubleshooting:</strong> 13.5.4</li><li><strong>Приёмник:</strong> Android-телефон с Moonlight</li></ul>
+<p>Это не Lenovo-only решение. Основной механизм использует стандартные Android virtual-display/task API через Shizuku и должен быть применим к другим совместимым Android-устройствам. Но OEM-прошивки могут по-разному вмешиваться в multi-display, поэтому на отдельных устройствах возможны дополнительные нюансы.</p>
+<h2 id="section-3">За что отвечает каждое приложение</h2>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th scope="col">Приложение</th><th scope="col">Роль</th></tr></thead><tbody><tr><td><a href="https://github.com/RikkaApps/Shizuku">Shizuku</a></td><td>Даёт приложениям доступ к привилегированным Android API без полноценного root.</td></tr><tr><td><a href="https://github.com/jqssun/android-display-mirror">Mirror</a></td><td>Создаёт виртуальный дисплей и отдаёт его через встроенный Sunshine-сервер. Создание/стрим дисплея может работать без Shizuku, но <strong>удалённый input требует Shizuku</strong>.</td></tr><tr><td><a href="https://github.com/jqssun/android-display-extend">Extend</a></td><td>Необязательный, но полезный менеджер дисплеев: DPI/разрешение, размещение приложений, ввод и управление дисплеями.</td></tr><tr><td><a href="https://github.com/moonlight-stream/moonlight-android">Moonlight</a></td><td>Работает на втором Android-девайсе и показывает/управляет Sunshine-стримом.</td></tr><tr><td><a href="https://github.com/mekhontsev/magicdesk">MagicDesk</a></td><td>Умеет переносить <strong>уже запущенные Android tasks</strong> между дисплеями. Это ключевой обход для OEM desktop mode, который перехватывает обычный запуск приложений.</td></tr></tbody></table></div>
+<h3 id="section-4">Почему MagicDesk здесь критичен</h3>
+<p>Обычный запрос «запусти приложение на display X» может быть перехвачен фирменной desktop-оболочкой.</p>
+<p>Именно это произошло у нас с Lenovo PC Mode: когда PC Mode уже был включён, <strong>Extend → Cast Applications</strong> приводил к тому, что Lenovo открывал приложение окном на основном экране PC Mode вместо виртуального Sunshine-дисплея.</p>
+<p>MagicDesk решает другую задачу: он может взять <strong>уже существующий живой Android task</strong> и перенести его на другой дисплей. В нашем тесте это обошло перехват нового запуска со стороны Lenovo.</p>
+<h2 id="section-5">Требования</h2>
+<p>Для схемы ниже:</p>
+<ul><li>основной Android-девайс с <strong>Android 14+</strong> для актуальных сборок MagicDesk;</li><li>включённые Developer Options;</li><li>Shizuku, запущенный через Wireless Debugging, USB debugging или root, <strong>если нужен удалённый input и перенос tasks через MagicDesk</strong>;</li><li>основной и принимающий девайс в одной локальной сети для самого простого подключения Moonlight;</li><li>Moonlight на принимающем устройстве;</li><li>Mirror, Extend и MagicDesk на основном устройстве.</li></ul>
+<p>Если на одном из устройств включён VPN и Moonlight не находит хост или не подключается, временно отключите VPN на этапе настройки. Позже VPN может работать нормально, если локальная сеть корректно исключена из туннеля.</p>
+<h2 id="section-6">Скачивание</h2>
+<h3 id="section-7">Основной Android-девайс</h3>
+<ul><li>Shizuku: <a href="https://github.com/RikkaApps/Shizuku/releases">https://github.com/RikkaApps/Shizuku/releases</a><ul><li>Если на Shizuku 13.6.0 возникает описанный ниже UserService timeout, проверенный fallback: <a href="https://github.com/RikkaApps/Shizuku/releases/tag/v13.5.4">https://github.com/RikkaApps/Shizuku/releases/tag/v13.5.4</a></li></ul></li><li>Mirror: <a href="https://github.com/jqssun/android-display-mirror/releases/latest">https://github.com/jqssun/android-display-mirror/releases/latest</a></li><li>Extend: <a href="https://github.com/jqssun/android-display-extend/releases/latest">https://github.com/jqssun/android-display-extend/releases/latest</a></li><li>MagicDesk: <a href="https://github.com/mekhontsev/magicdesk/releases/latest">https://github.com/mekhontsev/magicdesk/releases/latest</a></li></ul>
+<h3 id="section-8">Принимающий Android-девайс</h3>
+<ul><li>Moonlight: <a href="https://play.google.com/store/apps/details?id=com.limelight">https://play.google.com/store/apps/details?id=com.limelight</a></li><li>Исходники/релизы: <a href="https://github.com/moonlight-stream/moonlight-android">https://github.com/moonlight-stream/moonlight-android</a></li></ul>
+<h2 id="section-9">Шаг 1 — Запускаем Shizuku</h2>
+<p>На Android 11+ самый удобный вариант без root обычно — Wireless Debugging:</p>
+<ol><li>Включите <strong>Developer options</strong>.</li><li>Включите <strong>Wireless debugging</strong>.</li><li>Откройте Shizuku.</li><li>Выполните pairing через <strong>Pair device with pairing code</strong>.</li><li>Запустите Shizuku.</li><li>Убедитесь, что Shizuku сообщает, что сервис работает.</li></ol>
+<p>Когда Mirror, Extend и MagicDesk попросят доступ к Shizuku — разрешите его. Mirror умеет создавать и стримить virtual display без Shizuku, но upstream-документация прямо указывает, что <strong>удалённый input требует Shizuku</strong>; MagicDesk также требует privileged access для глобального списка running tasks и их переноса между дисплеями.</p>
+<h2 id="section-10">Шаг 2 — Создаём виртуальный дисплей в Mirror</h2>
+<p>Откройте <strong>Mirror</strong> на основном устройстве и запустите виртуальный дисплей через встроенный Sunshine.</p>
+<p>Стартовые настройки, которые сработали у нас:</p>
+<ul><li><strong>Send input to external display:</strong> ON</li><li><strong>Use H.265:</strong> сначала OFF ради максимальной совместимости; потом можно включить</li><li><strong>Show cursor location:</strong> OFF</li><li><strong>Auto connect Moonlight beta:</strong> OFF на этапе ручной настройки</li></ul>
+<p>Mirror должен создать Android-дисплей с именем примерно:</p>
+<pre><code>Sunshine [13]</code></pre>
+<p>Числовой ID дисплея временный и может меняться при каждом пересоздании виртуального экрана.</p>
+<h2 id="section-11">Шаг 3 — Подключаем Moonlight</h2>
+<p>На принимающем устройстве:</p>
+<ol><li>Откройте Moonlight.</li><li>Выполните pairing/подключение к Sunshine-серверу, который поднял Mirror.</li><li>Запустите стрим.</li></ol>
+<p>На этом этапе Moonlight может показать:</p>
+<blockquote>Please select application to cast via the managed display or use mirror only mode.</blockquote>
+<p>Это <strong>нормально</strong>. Виртуальный дисплей уже существует и стримится, но Android пока не разместил на нём приложение.</p>
+<p>Если нужен прямой тач по координатам, а не режим тачпада, выключите на принимающем устройстве:</p>
+<p><strong>Moonlight → Use touchscreen as a trackpad</strong></p>
+<p>если эта опция включена.</p>
+<h2 id="section-12">Шаг 4 — Не включаем Managed Virtual Display Mode в Extend</h2>
+<p>Extend видит созданный Mirror дисплей и полезен для его настройки/диагностики.</p>
+<p>Но в нашей проверенной конфигурации включение:</p>
+<p><strong>Managed Virtual Display Mode</strong></p>
+<p>приводило к отключению Moonlight и ломало рабочий lifecycle Mirror/Sunshine до перезапуска стрима.</p>
+<p>Для этой схемы оставляйте <strong>Managed Virtual Display Mode выключенным</strong>.</p>
+<p>Виртуальным дисплеем должен владеть Mirror/Sunshine.</p>
+<h2 id="section-13">Шаг 5 — Даём MagicDesk нормальный shell-доступ</h2>
+<p>Откройте MagicDesk.</p>
+<p>Нужное состояние:</p>
+<pre><code>Access: shell
+Service UID: 2000</code></pre>
+<p>Типовая настройка:</p>
+<ul><li><strong>Settings → Integrations → Privileged service:</strong> Shizuku</li><li><strong>Settings → Limits → Maximum access:</strong> Shell</li></ul>
+<p>После изменения startup/integration-настроек MagicDesk используйте именно <strong>Exit MagicDesk</strong>, а затем откройте приложение заново. Простого свайпа из Recents может быть недостаточно.</p>
+<p><strong>Не нужно</strong> запускать собственный MagicDesk Desktop ради этого гайда. Нам нужны только его независимые display/task tools.</p>
+<h2 id="section-14">Шаг 6 — Проверяем перенос task до включения OEM desktop mode</h2>
+<p>Сначала проверяем базовую механику без Lenovo PC Mode, DeX и других фирменных оболочек:</p>
+<ol><li>Убедитесь, что Mirror/Sunshine запущен.</li><li>Убедитесь, что Moonlight подключён.</li><li>Откройте на основном устройстве приложение, например Chrome.</li><li>Откройте MagicDesk.</li><li>Выберите дисплей <strong>Sunshine [X]</strong>.</li><li>Откройте <strong>Apps</strong>.</li><li>Перейдите во вкладку <strong>Running applications</strong>.</li><li>Выберите Chrome.</li></ol>
+<p>MagicDesk должен показать действие примерно такого вида:</p>
+<pre><code>Move from display 0 (task 123)</code></pre>
+<p>Нажмите его.</p>
+<p>Chrome должен исчезнуть с основного экрана и появиться на Moonlight-приёмнике без холодного перезапуска.</p>
+<p>Если это сработало — базовый Android-to-Android extended display уже работает.</p>
+<h2 id="section-15">Шаг 7 — Используем вместе с Lenovo PC Mode или другим OEM desktop mode</h2>
+<p>Теперь подключаем фирменный desktop mode.</p>
+<ol><li>Оставьте Mirror/Sunshine и Moonlight запущенными.</li><li>Включите фирменный desktop mode — в нашей конфигурации это <strong>Lenovo PC Mode</strong>.</li><li>Откройте нужное приложение внутри PC Mode.</li><li>Вернитесь в MagicDesk.</li><li>Выберите виртуальный дисплей <strong>Sunshine [X]</strong>.</li><li>Откройте <strong>Apps → Running applications</strong>.</li><li>Найдите уже запущенное приложение.</li><li>Выберите <strong>Move from display 0 ...</strong>.</li></ol>
+<p>На Lenovo TB375FC это успешно перенесло уже существующий Chrome task из Lenovo PC Mode на виртуальный Sunshine-дисплей, при этом сам PC Mode продолжил работать.</p>
+<p>В итоге схема выглядит так:</p>
+<pre><code>Основной планшет
+├── Физический экран → Lenovo PC Mode
+└── Виртуальный Sunshine display → отдельное Android-приложение
+                                         │
+                                         └── Wi-Fi → Moonlight → второй телефон/планшет</code></pre>
+<h2 id="section-16">Поведение Lenovo PC Mode, которое мы обнаружили</h2>
+<h3 id="section-17">Что не сработало</h3>
+<p>При уже включённом Lenovo PC Mode:</p>
+<p><strong>Extend → Cast Applications → приложение</strong></p>
+<p>перехватывался Lenovo, и приложение открывалось окном на основном PC Mode desktop вместо Sunshine.</p>
+<h3 id="section-18">Что сработало</h3>
+<p>Сработали два подхода:</p>
+<ol><li><strong>Закастить приложение до включения PC Mode.</strong>  <br>Уже размещённое на виртуальном экране приложение продолжало там работать после включения PC Mode.</li></ol>
+<ol><li><strong>Лучший вариант: перенести уже запущенный task через MagicDesk.</strong>  <br>Это позволяет сначала включить PC Mode, а потом переносить нужные живые приложения на Sunshine.</li></ol>
+<p>Второй вариант оказался наиболее удобным.</p>
+<h2 id="section-19">Проблема Shizuku 13.6.0 + MediaTek UserService</h2>
+<p>Это был самый сложный затык в нашем тесте.</p>
+<h3 id="section-20">Симптомы</h3>
+<p>Сам Shizuku выглядел полностью рабочим, Mirror/Extend могли его использовать, но MagicDesk оставался в состоянии:</p>
+<pre><code>Access: none
+Privileged service is connecting</code></pre>
+<p>В MagicDesk Diagnostics было:</p>
+<pre><code>Privileged runtime: unavailable
+WARN [SHELL-001] Privileged command service: Privileged service is connecting
+Timed out waiting for privileged service binding</code></pre>
+<p>Тестовое устройство использовало <strong>MediaTek Dimensity 8300</strong> и <strong>Shizuku 13.6.0.r1086</strong>.</p>
+<h3 id="section-21">Что исправило проблему</h3>
+<p>Откат Shizuku на:</p>
+<p><strong>13.5.4</strong></p>
+<p>сразу исправил binding привилегированного UserService в MagicDesk после перезапуска Shizuku/MagicDesk и повторной выдачи разрешений.</p>
+<p>После этого MagicDesk получил shell-доступ, и перенос tasks заработал.</p>
+<p>На момент нашего теста (<strong>2026-10-01</strong>) Shizuku 13.6.0 был актуальным релизом, и в upstream уже было несколько открытых issue, совпадающих с нашим сценарием:</p>
+<ul><li><a href="https://github.com/RikkaApps/Shizuku/issues/1198">#1198 — User services don&#39;t work on MediaTek devices</a></li><li><a href="https://github.com/RikkaApps/Shizuku/issues/2443">#2443 — Shizuku hangs / stops responding to shell commands after Wi-Fi state changes (regression in 13.6.0)</a></li><li><a href="https://github.com/RikkaApps/Shizuku/issues/2463">#2463 — Had to downgrade from 13.6.0 to 13.5.4 after encountering problems</a></li></ul>
+<p>В issue #2463 отдельно описан странный симптом, когда приложение <strong>13.6.0 продолжает показывать “Version 13.5, adb”</strong>. На нашем Lenovo перед откатом мы наблюдали тот же рассинхрон.</p>
+<h3 id="section-22">Рекомендация</h3>
+<p><strong>Не нужно</strong> навсегда ставить Shizuku 13.5.4 на все устройства.</p>
+<p>Начинайте с актуальной версии Shizuku. Но если одновременно выполняется следующее:</p>
+<ul><li>Shizuku пишет, что работает;</li><li>доступ MagicDesk к Shizuku уже выдан;</li><li>MagicDesk висит на <code>Privileged service is connecting</code>;</li><li>Diagnostics показывает timeout при privileged service binding;</li><li>особенно если устройство на MediaTek;</li></ul>
+<p>то проверка официального релиза <a href="https://github.com/RikkaApps/Shizuku/releases/tag/v13.5.4">Shizuku 13.5.4</a> — очень логичный troubleshooting step.</p>
+<p>Поскольку проблема зависит от версии и прошивки, не стоит откатываться без совпадающих симптомов. В будущих версиях Shizuku регрессия может быть исправлена — сначала проверяйте актуальные upstream issues и release notes.</p>
+<h2 id="section-23">Troubleshooting</h2>
+<div class="table-scroll" tabindex="0"><table><thead><tr><th scope="col">Проблема</th><th scope="col">Что проверить</th></tr></thead><tbody><tr><td>Moonlight видит хост, но показывает только сообщение &quot;select application&quot;</td><td>Это нормально, пока на виртуальный дисплей не помещён task. Перенесите/закастите приложение на Sunshine.</td></tr><tr><td>Тач работает как тачпад ноутбука, а не как прямое касание</td><td>Выключите <strong>Use touchscreen as a trackpad</strong> в Moonlight.</td></tr><tr><td>Moonlight не находит хост / не выполняет pairing</td><td>Устройства должны быть в одной LAN; временно отключите VPN/firewall; при необходимости используйте ручное подключение.</td></tr><tr><td>Виртуальный экран пересоздался с другим номером</td><td>Нормально. ID вроде 8/13/14 не постоянные. Выберите актуальный Sunshine display в MagicDesk/Extend.</td></tr><tr><td>Extend снова открывает приложение внутри Lenovo PC Mode</td><td>Используйте MagicDesk <strong>Running applications</strong> и переносите уже запущенный task вместо нового запуска.</td></tr><tr><td>Moonlight отключается после Managed Virtual Display Mode</td><td>Выключите этот режим и оставьте владение дисплеем за Mirror. При необходимости перезапустите Mirror/Sunshine.</td></tr><tr><td>MagicDesk показывает <code>Access: none</code>, хотя разрешение Shizuku дано</td><td>Проверьте, что Shizuku запущен, в MagicDesk выбран Shizuku, Maximum access = Shell, затем <strong>Exit MagicDesk</strong> и повторный запуск.</td></tr><tr><td>Diagnostics показывает <code>Timed out waiting for privileged service binding</code> на MediaTek</td><td>Если стоит Shizuku 13.6.x, попробуйте 13.5.4. На TB375FC это полностью исправило проблему.</td></tr><tr><td>Отдельное приложение не переносится или падает</td><td>Некоторые приложения/OEM-фреймворки плохо работают с secondary display. Проверьте другое приложение, чтобы отделить app-specific проблему от display stack.</td></tr></tbody></table></div>
+<h2 id="section-24">Extend и MagicDesk — не одно и то же</h2>
+<p>Функции пересекаются, но роль разная.</p>
+<p><strong>Extend</strong> особенно удобен для:</p>
+<ul><li>выбора дисплеев;</li><li>запуска/каста приложений на выбранный дисплей;</li><li>DPI/разрешения/ориентации;</li><li>touchpad/touchscreen/input tools.</li></ul>
+<p><strong>MagicDesk</strong> особенно важен здесь, потому что умеет:</p>
+<ul><li>получать список живых running tasks;</li><li><strong>переносить конкретный уже существующий task на другой display</strong>.</li></ul>
+<p>Именно это различие позволило обойти Lenovo PC Mode.</p>
+<h2 id="section-25">Почему это лучше обычного screen mirroring</h2>
+<p>Обычное зеркалирование показывает одно и то же содержимое два раза.</p>
+<p>Эта схема создаёт отдельный Android <code>VirtualDisplay</code>, поэтому на втором устройстве может быть приложение, которого вообще нет на физическом экране основного девайса.</p>
+<p>То есть Android-планшет потенциально превращается в:</p>
+<ul><li>display 1: OEM desktop/PC mode;</li><li>display 2: второй Android-планшет;</li><li>display 3: ещё один виртуальный/физический экран — если железо и прошивка это позволяют.</li></ul>
+<h2 id="section-26">Связанные проекты</h2>
+<ul><li>Mirror: <a href="https://github.com/jqssun/android-display-mirror">https://github.com/jqssun/android-display-mirror</a></li><li>Extend: <a href="https://github.com/jqssun/android-display-extend">https://github.com/jqssun/android-display-extend</a></li><li>Shizuku: <a href="https://github.com/RikkaApps/Shizuku">https://github.com/RikkaApps/Shizuku</a></li><li>Moonlight Android: <a href="https://github.com/moonlight-stream/moonlight-android">https://github.com/moonlight-stream/moonlight-android</a></li><li>MagicDesk: <a href="https://github.com/mekhontsev/magicdesk">https://github.com/mekhontsev/magicdesk</a></li></ul>
+<h2 id="section-27">Проверено, но не гарантировано на каждом Android</h2>
+<p>Android multi-display сильно зависит от:</p>
+<ul><li>OEM-прошивки;</li><li>версии Android;</li><li>реализации desktop mode;</li><li>поддержки secondary display конкретным приложением;</li><li>изменений системных API и Shizuku.</li></ul>
+<p>Результат на Lenovo TB375FC подтверждает, что схема может работать даже тогда, когда фирменный desktop mode производителя сам не даёт нужного extended-display поведения. Но другие устройства могут вести себя иначе.</p>
+<p>Если вы подтвердили работу на другом устройстве/ROM — PR или issue с моделью, Android-версией, прошивкой, версией Shizuku и результатом теста будет очень полезен.</p><aside class="guide-related"><h2>Связанные инструменты</h2><a href="https://lgg.github.io/toolbox/display/">PPI / DPI экрана в Toolbox</a></aside><p><a href="https://github.com/lgg/android-power-user-toolkit/blob/master/guides/android-wireless-secondary-display-ru.md">Исходный Markdown</a></p></article><footer><a href="https://github.com/lgg/android-power-user-toolkit">Исходники на GitHub</a><a href="https://github.com/lgg/android-power-user-toolkit/blob/master/LICENSE">CC BY-NC 4.0</a></footer></main></body></html>
