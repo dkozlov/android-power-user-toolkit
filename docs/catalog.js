@@ -555,7 +555,7 @@ globalThis.ANDROID_CATALOG = {
           "name": "YouTube ReVanced / ReVanced Manager",
           "description": "Open-source patching platform for Android apps. Commonly used to build a customized YouTube client with selected patches. Use the official Manager and patch your own supported APK rather than downloading random pre-patched APKs.",
           "source": "[GitHub](https://github.com/ReVanced/revanced-manager) · [Official site](https://revanced.app/)",
-          "install": "[Official download](https://revanced.app/download) · [GitHub Releases](https://github.com/ReVanced/revanced-manager/releases/latest)"
+          "install": "[Official download](https://revanced.app/download) · [GitHub Releases](https://github.com/ReVanced/revanced-manager/releases/latest) · [Vanced.to APK (third-party)](https://vanced.to/revanced-manager#download-apk)"
         },
         {
           "name": "ReVanced GmsCore",
@@ -1263,7 +1263,7 @@ globalThis.ANDROID_CATALOG = {
           "name": "YouTube ReVanced / ReVanced Manager",
           "description": "Open-source платформа для патчинга Android-приложений. Чаще всего используется для сборки кастомизированного YouTube-клиента с нужными патчами. Лучше использовать официальный Manager и патчить совместимый APK самостоятельно, а не скачивать случайные pre-patched APK.",
           "source": "[GitHub](https://github.com/ReVanced/revanced-manager) · [Официальный сайт](https://revanced.app/)",
-          "install": "[Официальная загрузка](https://revanced.app/download) · [GitHub Releases](https://github.com/ReVanced/revanced-manager/releases/latest)"
+          "install": "[Официальная загрузка](https://revanced.app/download) · [GitHub Releases](https://github.com/ReVanced/revanced-manager/releases/latest) · [Vanced.to APK (сторонний источник)](https://vanced.to/revanced-manager#download-apk)"
         },
         {
           "name": "ReVanced GmsCore",
