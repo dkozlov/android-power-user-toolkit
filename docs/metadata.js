@@ -132,6 +132,10 @@ const verifiedCatalogLicenses={
     "lgg/centuryplay",
     "AGPL-3.0"
   ],
+  "Universal Patch Manager": [
+    "Jman-Github/Universal-Patch-Manager",
+    "GPL-3.0"
+  ],
   "ReVanced GmsCore": [
     "ReVanced/GmsCore",
     "Apache-2.0"

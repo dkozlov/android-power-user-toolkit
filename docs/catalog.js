@@ -558,6 +558,12 @@ globalThis.ANDROID_CATALOG = {
           "install": "[Official download](https://revanced.app/download) · [GitHub Releases](https://github.com/ReVanced/revanced-manager/releases/latest) · [Vanced.to APK (third-party)](https://vanced.to/revanced-manager#download-apk)"
         },
         {
+          "name": "Universal Patch Manager",
+          "description": "Open-source alternative to ReVanced Manager for on-device patching with ReVanced, Morphe and Reseam. Saves patch profiles, supports APK downloader plugins, batch patching and automatic repatching of opted-in apps when patch bundles change, with optional Shizuku installation. Initial configuration is required; use trusted APK and patch sources.",
+          "source": "[GitHub](https://github.com/Jman-Github/Universal-Patch-Manager)",
+          "install": "[GitHub Releases](https://github.com/Jman-Github/Universal-Patch-Manager/releases/latest)"
+        },
+        {
           "name": "ReVanced GmsCore",
           "description": "ReVanced's microG fork for **non-root patched Google apps**. It is designed to coexist with normal Google Play Services and is the relevant GmsCore package when a ReVanced patch explicitly requires “GmsCore support”.",
           "source": "[GitHub](https://github.com/ReVanced/GmsCore)",
@@ -1264,6 +1270,12 @@ globalThis.ANDROID_CATALOG = {
           "description": "Open-source платформа для патчинга Android-приложений. Чаще всего используется для сборки кастомизированного YouTube-клиента с нужными патчами. Лучше использовать официальный Manager и патчить совместимый APK самостоятельно, а не скачивать случайные pre-patched APK.",
           "source": "[GitHub](https://github.com/ReVanced/revanced-manager) · [Официальный сайт](https://revanced.app/)",
           "install": "[Официальная загрузка](https://revanced.app/download) · [GitHub Releases](https://github.com/ReVanced/revanced-manager/releases/latest) · [Vanced.to APK (сторонний источник)](https://vanced.to/revanced-manager#download-apk)"
+        },
+        {
+          "name": "Universal Patch Manager",
+          "description": "Open-source альтернатива ReVanced Manager для патчинга на устройстве с ReVanced, Morphe и Reseam. Сохраняет профили патчей, поддерживает плагины загрузки APK, пакетный патчинг и автоматический повторный патчинг выбранных приложений при обновлении наборов патчей, с опциональной установкой через Shizuku. Требуется первоначальная настройка; используйте доверенные источники APK и патчей.",
+          "source": "[GitHub](https://github.com/Jman-Github/Universal-Patch-Manager)",
+          "install": "[GitHub Releases](https://github.com/Jman-Github/Universal-Patch-Manager/releases/latest)"
         },
         {
           "name": "ReVanced GmsCore",
